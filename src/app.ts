@@ -1,27 +1,25 @@
-import { NgTemplateOutlet } from '@angular/common';
 import { Component, computed, effect, HostListener, signal } from '@angular/core';
-import { Catalog, Character, House, characterName, houseLabel, loadCatalog, resourceId } from './catalog';
-import { Session, newSession, optionsFor, quizName, restoreSession } from './game';
-import type { Hierarchy } from './house-relations';
+import { Catalog, Character, House, characterName, houseLabel, houseSigil, loadCatalog, resourceId } from './catalog';
+import { Session, directHouseFor, newSession, optionsFor, quizName, restoreSession } from './game';
+import { HouseTree } from './house-tree';
 
 type View = 'play' | 'characters' | 'houses' | 'tree' | 'audit';
 const pageSize = 24;
 const storageKey = 'westeros.quiz.v1';
-const advanceDelay = 5_000;
+const advanceDelay = 2_000;
 
 @Component({
   selector: 'app-root',
   templateUrl: './app.html',
-  imports: [NgTemplateOutlet],
+  imports: [HouseTree],
 })
 export class App {
   protected readonly catalog = signal<Catalog | null>(null);
   protected readonly failed = signal(false);
   protected readonly route = signal(this.readRoute());
-  protected readonly treeKind = signal<Hierarchy>('cadet');
   protected readonly advanceDelay = advanceDelay;
   protected readonly untilNext = signal(advanceDelay);
-  protected readonly countdownSeconds = computed(() => Math.ceil(this.untilNext() / 1_000));
+  protected readonly countdownSeconds = computed(() => Math.ceil(this.untilNext() / 500) / 2);
   protected readonly session = signal<Session | null>(null);
   protected readonly search = signal('');
   protected readonly region = signal('');
@@ -49,7 +47,8 @@ export class App {
       const house = data.housesById.get(houseId);
       return house ? [house] : [];
     });
-    const correct = houses.find((house) => data.memberships.get(id)?.has(resourceId(house.url)));
+    const answer = directHouseFor(data, id);
+    const correct = houses.find((house) => resourceId(house.url) === answer);
     return { id, name: quizName(character, this.familyNames()), houses, correct };
   });
 
@@ -260,13 +259,13 @@ export class App {
   }
 
   protected portrait(id: number): string | null {
-    const path = this.catalog()?.art.portraits[id]?.path;
-    return path && !this.missingImages().has(path) ? path : null;
+    const art = this.catalog()?.art.portraits[id];
+    return art?.kind === 'photo' && !this.missingImages().has(art.path) ? art.path : null;
   }
 
-  protected sigil(id: number): string | null {
-    const path = this.catalog()?.art.sigils[id]?.path;
-    return path && !this.missingImages().has(path) ? path : null;
+  protected sigil(id: number) {
+    const catalog = this.catalog();
+    return catalog ? houseSigil(catalog, id, this.missingImages()) : null;
   }
 
   protected imageFailed(path: string): void {

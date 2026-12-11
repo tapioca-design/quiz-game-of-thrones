@@ -23,6 +23,7 @@ export interface House {
   coatOfArms: string;
   words: string;
   seats: string[];
+  founder: string;
   overlord: string;
   cadetBranches: string[];
   swornMembers: string[];
@@ -34,7 +35,10 @@ interface Artwork {
 }
 
 export interface ArtIndex {
-  portraits: Record<number, Artwork & { kind: 'photo' | 'illustration' }>;
+  portraits: Record<number, Artwork & {
+    kind: 'photo' | 'illustration';
+    photoContext?: 'in-character' | 'cast';
+  }>;
   sigils: Record<number, Artwork>;
 }
 
@@ -136,9 +140,9 @@ export async function loadCatalog() {
     art,
     audit,
     regionMap,
-    mappedRegions: new Set(regionMap.regions.map(({ name }) => name)),
+    mappedRegions: new Set(regionMap.regions.filter(({ path }) => path).map(({ name }) => name)),
     portraitIds: characters.map((character) => resourceId(character.url))
-      .filter((id) => art.portraits[id] && memberships.has(id)),
+      .filter((id) => art.portraits[id]?.kind === 'photo' && memberships.has(id)),
     ...buildHouseRelations(housesById, audit),
     ambiguousNames: new Set(audit.duplicateCharacterNames.flatMap((group) => group.ids)),
     sigilIds: houses.map((house) => resourceId(house.url)).filter((id) => art.sigils[id]),
@@ -146,3 +150,15 @@ export async function loadCatalog() {
 }
 
 export type Catalog = Awaited<ReturnType<typeof loadCatalog>>;
+
+export function houseSigil(catalog: Catalog, id: number, unavailable: ReadonlySet<string>) {
+  // Set iteration visits ancestors in order of distance and skips repeat visits.
+  const candidates = new Set([id]);
+  for (const candidate of candidates) {
+    const art = catalog.art.sigils[candidate];
+    const house = catalog.housesById.get(candidate);
+    if (art && house && !unavailable.has(art.path)) return { ...art, house };
+    for (const parent of catalog.houseParents.get(candidate) ?? []) candidates.add(parent);
+  }
+  return null;
+}

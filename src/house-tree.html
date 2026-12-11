@@ -1,0 +1,69 @@
+<section class="intro">
+  <h1>House tree</h1>
+  <div class="tree-tabs" role="group" aria-label="House relationship">
+    <button type="button" [attr.aria-pressed]="kind() === 'cadet'" (click)="switchKind('cadet')">Cadet branches</button>
+    <button type="button" [attr.aria-pressed]="kind() === 'overlord'" (click)="switchKind('overlord')">Overlords</button>
+  </div>
+  <p class="intro-copy">{{ kind() === 'cadet' ? 'Follow the houses created as branches of an older house.' : 'Follow which houses answer to each overlord.' }}</p>
+  @if ((kind() === 'cadet' ? catalog().audit.cadetBranchCycles : catalog().audit.overlordCycles).length) {
+    <p class="tree-note">Circular links are listed in the <a href="#audit">data audit</a>.</p>
+  }
+</section>
+
+@if (diagram(); as chart) {
+  <div class="tree-controls">
+    <label for="tree-root">Starting house</label>
+    <select id="tree-root" (change)="startAt(+$any($event.target).value)">
+      <optgroup label="Root houses">
+        @for (root of roots(); track root.house.url) {
+          <option [value]="idOf(root.house.url)" [selected]="root.house.url === chart.root.house.url">{{ root.house.name }}</option>
+        }
+      </optgroup>
+      @if (nestedRoots().length) {
+        <optgroup label="Branches with descendants">
+          @for (node of nestedRoots(); track node.house.url) {
+            <option [value]="idOf(node.house.url)" [selected]="node.house.url === chart.root.house.url">{{ node.house.name }}</option>
+          }
+        </optgroup>
+      }
+    </select>
+  </div>
+  <section class="tree-card" aria-label="House hierarchy diagram">
+    @if (visibleDot(); as dot) {
+      @let id = idOf(dot.house.url);
+      <div class="tree-house">
+        @if (visibleSigil(); as sigil) {
+          <img [src]="sigil.path" alt="" [attr.title]="sigil.house.url !== dot.house.url ? 'Sigil of ' + sigil.house.name : null" width="39" height="45" (error)="sigilFailed.emit(sigil.path)">
+        } @else {
+          <svg class="icon" aria-hidden="true"><use href="#shield"/></svg>
+        }
+        <div>
+          <strong>{{ dot.house.name }}</strong>
+          <a [href]="'#houses/' + id">View house <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    }
+    <div class="tree-viewport" #viewport>
+      <svg class="tree-diagram" [class.overlord-diagram]="kind() === 'overlord'" [attr.viewBox]="'0 0 ' + chart.width + ' ' + chart.height"
+        role="group" [attr.aria-label]="kind() === 'cadet' ? 'Cadet-branch hierarchy' : 'Overlord hierarchy'">
+        <g class="tree-wires" aria-hidden="true">
+          @for (link of chart.links; track $index) {
+            <path [attr.d]="link" vector-effect="non-scaling-stroke"/>
+          }
+        </g>
+        @for (dot of chart.dots; track dot.key) {
+          <g class="tree-dot" [class.has-branches]="dot.children.length > 0" [class.active-dot]="visibleDot()?.key === dot.key"
+            [attr.transform]="'translate(' + dot.x + ' ' + dot.y + ')'" tabindex="0" role="button"
+            [attr.aria-label]="dot.house.name"
+            (pointerenter)="preview(dot.key)" (pointerleave)="preview(null)" (focus)="preview(dot.key)" (blur)="preview(null)"
+            (click)="selectDot(dot.key)" (keydown.enter)="selectDot(dot.key, $event)" (keydown.space)="selectDot(dot.key, $event)">
+            <circle class="dot-hit" r="16"/>
+            <circle class="dot-mark" [attr.r]="dot.key === 0 ? 7 : 5" vector-effect="non-scaling-stroke"/>
+          </g>
+        }
+      </svg>
+    </div>
+  </section>
+} @else {
+  <p class="empty">This hierarchy has no recorded links.</p>
+}

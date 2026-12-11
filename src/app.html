@@ -37,7 +37,6 @@
 <header class="topbar">
   <div class="topbar-inner">
     <a class="wordmark" href="#play" aria-label="Game of Houses home">
-      <svg class="wordmark-crest"><use href="#crest"/></svg>
       <span>Game <i>of</i> Houses</span>
     </a>
     <nav aria-label="Main navigation">
@@ -57,33 +56,21 @@
         @if (session(); as game) {
           @if (round(); as current) {
             <section class="quiz" aria-label="House quiz">
-              <div class="scorebar">
-                <div class="score-metric">
-                  <span class="eyebrow">Round</span>
-                  <span class="score-value">{{ game.index + 1 }} <span class="score-total">/ {{ format.format(game.ids.length) }}</span></span>
-                </div>
-                <div class="score-track">
-                  <div class="progress" role="progressbar" aria-label="Rounds answered" [attr.aria-valuenow]="score().answered" [attr.aria-valuemax]="game.ids.length">
-                    <span [style.width.%]="score().progress"></span>
-                  </div>
-                </div>
-                <div class="score-metric score-accuracy" aria-live="polite">
-                  <span class="eyebrow">Success</span>
-                  <span class="score-value">{{ score().percentage === null ? '—' : score().percentage + '%' }}</span>
-                </div>
-              </div>
               <div class="round-frame">
-                <div class="character-panel" [class.illustrated]="data.art.portraits[current.id]?.kind === 'illustration'">
+                <div class="character-panel">
                   @if (data.art.portraits[current.id]; as art) {
                     <img class="character-image" [src]="art.path" [alt]="'Portrait of ' + current.name" (error)="roundPortraitFailed(current.id, art.path)">
                   }
                   <div class="portrait-inset" aria-hidden="true"></div>
                   <div class="character-caption">
                     <h2 id="round-heading" tabindex="-1">{{ current.name }}</h2>
+                    @if (data.art.portraits[current.id]?.photoContext === 'cast') {
+                      <span class="photo-context">Cast photo</span>
+                    }
                   </div>
                 </div>
                 <div class="answers-panel">
-                  <h2>Which house do they belong to?</h2>
+                  <h2>Belongs to house :</h2>
                   <div class="options">
                     @for (house of current.houses; track house.url; let index = $index) {
                       @let id = idOf(house.url);
@@ -97,8 +84,8 @@
                         (click)="choose(id)">
                         <span class="option-number" aria-hidden="true">{{ index + 1 }}</span>
                         <span class="option-sigil">
-                          @if (sigil(id); as crestPath) {
-                            <img [src]="crestPath" alt="" (error)="imageFailed(crestPath)">
+                          @if (sigil(id); as crest) {
+                            <img [src]="crest.path" alt="" [attr.title]="crest.house.url !== house.url ? 'Sigil of ' + crest.house.name : null" (error)="imageFailed(crest.path)">
                           } @else {
                             <svg class="icon" aria-hidden="true"><use href="#shield"/></svg>
                           }
@@ -108,7 +95,6 @@
                           @if (houseLabel(house)[1] || location) {
                             <span>{{ houseLabel(house)[1] }}{{ houseLabel(house)[1] && location ? ' · ' : '' }}{{ location }}</span>
                           }
-                          @if (!sigil(id) && house.coatOfArms) { <small>{{ house.coatOfArms }}</small> }
                         </span>
                         @if (mapped) {
                           <svg class="region-map" [attr.viewBox]="data.regionMap.viewBox" aria-hidden="true" focusable="false">
@@ -149,6 +135,21 @@
                   }
                 </div>
               </div>
+              <div class="scorebar">
+                <div class="score-metric">
+                  <span class="eyebrow">Round</span>
+                  <span class="score-value">{{ game.index + 1 }} <span class="score-total">/ {{ format.format(game.ids.length) }}</span></span>
+                </div>
+                <div class="score-track">
+                  <div class="progress" role="progressbar" aria-label="Rounds answered" [attr.aria-valuenow]="score().answered" [attr.aria-valuemax]="game.ids.length">
+                    <span [style.width.%]="score().progress"></span>
+                  </div>
+                </div>
+                <div class="score-metric score-accuracy" aria-live="polite">
+                  <span class="eyebrow">Success</span>
+                  <span class="score-value">{{ score().percentage === null ? '—' : score().percentage + '%' }}</span>
+                </div>
+              </div>
             </section>
             <div class="game-tools">
               <span>{{ score().correct }} correct <span class="middle-dot">·</span> {{ score().answered }} answered</span>
@@ -174,7 +175,7 @@
             </section>
           } @else {
             <section class="result">
-              <h2>No portrait rounds available</h2>
+              <h2>No photo rounds available</h2>
               <a class="primary" href="#characters">Browse characters</a>
             </section>
           }
@@ -213,7 +214,7 @@
               }
               <div class="detail-links">
                 <a [href]="character.url" target="_blank" rel="noopener">API record <svg class="icon"><use href="#external"/></svg></a>
-                @if (data.art.portraits[id]; as art) { <a [href]="art.source" target="_blank" rel="noopener">Portrait source <svg class="icon"><use href="#external"/></svg></a> }
+                @if (portrait(id) && data.art.portraits[id]; as art) { <a [href]="art.source" target="_blank" rel="noopener">Portrait source <svg class="icon"><use href="#external"/></svg></a> }
               </div>
             </div>
             <a class="close-detail" href="#characters" aria-label="Close character details"><svg class="icon"><use href="#cross"/></svg></a>
@@ -255,9 +256,10 @@
         </section>
         @if (data.housesById.get(route().id); as house) {
           @let id = idOf(house.url);
+          @let crest = sigil(id);
           <section class="archive-detail" aria-label="House details">
-            @if (sigil(id); as path) {
-              <img class="detail-sigil" [src]="path" [alt]="'Coat of arms of ' + house.name" (error)="imageFailed(path)">
+            @if (crest) {
+              <img class="detail-sigil" [src]="crest.path" [alt]="'Coat of arms of ' + crest.house.name" (error)="imageFailed(crest.path)">
             }
             <div>
               <p class="eyebrow">{{ house.region || 'House' }} · #{{ id }}</p>
@@ -291,7 +293,7 @@
               }
               <div class="detail-links">
                 <a [href]="house.url" target="_blank" rel="noopener">API record <svg class="icon"><use href="#external"/></svg></a>
-                @if (data.art.sigils[id]; as art) { <a [href]="art.source" target="_blank" rel="noopener">Sigil source <svg class="icon"><use href="#external"/></svg></a> }
+                @if (crest) { <a [href]="crest.source" target="_blank" rel="noopener">Sigil source{{ crest.house.url !== house.url ? ' for ' + crest.house.name : '' }} <svg class="icon"><use href="#external"/></svg></a> }
               </div>
             </div>
             <a class="close-detail" href="#houses" aria-label="Close house details"><svg class="icon"><use href="#cross"/></svg></a>
@@ -317,7 +319,7 @@
             @let id = idOf(house.url);
             <a class="archive-entry" [href]="'#houses/' + id">
               <div class="archive-art archive-sigil">
-                @if (sigil(id); as path) { <img [src]="path" alt="" loading="lazy" (error)="imageFailed(path)"> }
+                @if (sigil(id); as crest) { <img [src]="crest.path" alt="" [attr.title]="crest.house.url !== house.url ? 'Sigil of ' + crest.house.name : null" loading="lazy" (error)="imageFailed(crest.path)"> }
                 @else { <svg class="icon" aria-hidden="true"><use href="#shield"/></svg> }
               </div>
               <div class="archive-entry-copy">
@@ -333,35 +335,7 @@
         }
       }
       @case ('tree') {
-        <section class="intro">
-          <h1>House tree</h1>
-          <div class="tree-tabs" role="group" aria-label="House relationship">
-            <button type="button" [attr.aria-pressed]="treeKind() === 'cadet'" (click)="treeKind.set('cadet')">Cadet branches</button>
-            <button type="button" [attr.aria-pressed]="treeKind() === 'overlord'" (click)="treeKind.set('overlord')">Overlords</button>
-          </div>
-          <p class="intro-copy">{{ treeKind() === 'cadet' ? 'Branch houses sit beneath the houses they descend from.' : 'Vassal houses sit beneath the houses they answer to.' }}</p>
-          @if ((treeKind() === 'cadet' ? data.audit.cadetBranchCycles : data.audit.overlordCycles).length) {
-            <p class="tree-note">Circular links are listed in the <a href="#audit">data audit</a>.</p>
-          }
-        </section>
-        <ng-container [ngTemplateOutlet]="treeNodes" [ngTemplateOutletContext]="{ $implicit: data.trees[treeKind()], level: 0 }"/>
-        <ng-template #treeNodes let-nodes let-level="level">
-          <ul class="house-tree" [class.tree-roots]="level === 0">
-            @for (node of nodes; track node.house.url; let first = $first) {
-              <li>
-                @if (node.children.length) {
-                  <details [open]="level === 0 && first">
-                    <summary>{{ node.house.name }} <span>{{ node.children.length }}</span></summary>
-                    <a class="tree-record" [href]="'#houses/' + idOf(node.house.url)">House record <svg class="icon"><use href="#arrow"/></svg></a>
-                    <ng-container [ngTemplateOutlet]="treeNodes" [ngTemplateOutletContext]="{ $implicit: node.children, level: level + 1 }"/>
-                  </details>
-                } @else {
-                  <a class="tree-leaf" [href]="'#houses/' + idOf(node.house.url)">{{ node.house.name }} <svg class="icon"><use href="#chevron"/></svg></a>
-                }
-              </li>
-            }
-          </ul>
-        </ng-template>
+        <app-house-tree [catalog]="data" [missingImages]="missingImages()" (sigilFailed)="imageFailed($event)"/>
       }
       @case ('audit') {
         <section class="intro">
@@ -421,7 +395,7 @@
 
 <footer class="site-footer">
   <div class="footer-inner">
-    <span class="footer-mark"><svg class="icon"><use href="#crest"/></svg> Game of Houses</span>
+    <span class="footer-mark">Game of Houses</span>
     <a href="https://anapioficeandfire.com/" target="_blank" rel="noopener">An API of Ice and Fire <svg class="icon"><use href="#external"/></svg></a>
     <a href="#audit">Data audit</a>
   </div>

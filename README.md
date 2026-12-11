@@ -15,17 +15,18 @@ Open [localhost:4200](http://localhost:4200/). Run `npm run build` to build the 
 
 To open the game on another device on your Wi-Fi, run `npm run dev -- --host <Wi-Fi IP>` and open `http://<Wi-Fi IP>:4200/` on that device.
 
-Pick one of three houses by tapping it or pressing **1**, **2**, or **3**. The game marks the correct house and any incorrect guess, then advances after five seconds. Use **Next round** or **Enter** to advance immediately. Accuracy is the percentage of answered rounds you got right. Each character appears once per run. Your browser saves your progress.
+Pick one of three houses by tapping it or pressing **1**, **2**, or **3**. The game marks the correct house and any incorrect guess, then advances after two seconds. Use **Next round** or **Enter** to advance immediately. Accuracy is the percentage of answered rounds you got right. Each character appears once per run. Your browser saves your progress.
 
 ## Characters and houses
 
-The bundled snapshot fetched on 2026-12-11 contains all **2,134 characters** and **444 houses** returned by the paginated [An API of Ice and Fire endpoints](https://github.com/joakimskoog/AnApiOfIceAndFire/wiki). Both collections are searchable in the game. The app uses the snapshot and local artwork while playing. Run `npm run data:refresh` to fetch every API page again and regenerate the audit.
+The bundled snapshot fetched on 2026-12-11 contains all **2,134 characters** and **444 houses** returned by the paginated [An API of Ice and Fire endpoints](https://github.com/joakimskoog/AnApiOfIceAndFire/wiki). Both collections are searchable in the game and take about 1.2 MB together. The game loads the snapshot and artwork locally. Run `npm run data:refresh` to update the character and house snapshots and regenerate the audit.
 
-- The quiz has **140 rounds** with matched show photos or book illustrations. Surnames shared with a house are hidden during play. The character archive keeps the full API names and records.
-- Each round offers one recorded allegiance. Other allegiances, their cadet relatives, and their overlords are excluded from the distractors.
-- Character portraits and house sigils are stored in `public/assets`. They were sourced separately from the Ice and Fire API and matched to record IDs. The [artwork index](public/data/artwork.json) lists individual sources.
-- The regional mini-maps share the same [Westeros region geometry](https://github.com/Edchy/gotmap/blob/main/public/data/regions.geojson). A map appears when the API's region matches a boundary in that data.
-- **Tree** shows cadet branches and overlord–vassal relationships in separate expandable views. The audit records circular relationships.
+- The quiz has **140 photo rounds**. It uses live-action stills where available and labels out-of-character cast photographs. Surnames shared with a house are hidden during play. The character archive keeps the full API names and records, and the original illustrations remain in the assets and artwork index.
+- Each round has one direct house as its answer. The quiz uses family names, overlord links, and recorded founders to resolve multiple allegiances. Other allegiances, their cadet relatives, and their overlords stay out of the choices. Characters without a clear direct house stay in the archive.
+- Character portraits and house sigils are stored in `public/assets`. Photo sources include [TVmaze cast credits](https://www.tvmaze.com/api) and published HBO stills. The [artwork index](public/data/artwork.json) lists individual sources.
+- A house without its own sigil uses the closest available sigil along its recorded cadet or overlord links. A plain shield appears when there is no sigil in that hierarchy.
+- The regional mini-maps share the same [Westeros region geometry](https://github.com/Edchy/gotmap/blob/main/public/data/regions.geojson). A map appears when the API's house region matches a boundary in that data. Dothraki characters such as Irri and Rakharo can appear through their recorded Targaryen allegiance. The map highlights the location of the house.
+- **Tree** shows cadet branches and overlord–vassal relationships in separate SVG diagrams. Select a starting house, then hover over, focus, or tap any dot for its house. The audit records circular relationships.
 
 ## Data audit
 

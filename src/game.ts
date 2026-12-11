@@ -40,21 +40,43 @@ export function shuffle<T>(items: readonly T[]): T[] {
   return shuffled;
 }
 
+function overlordsOf(catalog: Catalog, id: number): Set<number> {
+  const overlords = new Set<number>();
+  let lord = resourceId(catalog.housesById.get(id)?.overlord ?? '');
+  while (lord && lord !== id && !overlords.has(lord)) {
+    overlords.add(lord);
+    lord = resourceId(catalog.housesById.get(lord)?.overlord ?? '');
+  }
+  return overlords;
+}
+
+export function directHouseFor(catalog: Catalog, characterId: number): number | undefined {
+  const character = catalog.charactersById.get(characterId);
+  const members = catalog.memberships.get(characterId);
+  if (!character || !members?.size) return undefined;
+  if (members.size === 1) return members.values().next().value;
+
+  const name = characterName(character);
+  const familyMatches = [...members].filter((id) => {
+    const [family] = houseLabel(catalog.housesById.get(id)!);
+    return quizName(character, [family]) !== name;
+  });
+  const candidates = familyMatches.length ? familyMatches : [...members];
+  const overlords = new Set(candidates.flatMap((id) => [...overlordsOf(catalog, id)]));
+  const specific = candidates.filter((id) => !overlords.has(id));
+  if (specific.length === 1) return specific[0];
+
+  // A recorded founder distinguishes the character's own branch from its parent family.
+  const founded = specific.filter((id) => resourceId(catalog.housesById.get(id)?.founder ?? '') === characterId);
+  return founded.length === 1 ? founded[0] : undefined;
+}
+
 function unavailableDistractors(catalog: Catalog, members: Set<number>): Set<number> {
   const excluded = new Set(members);
   const memberNames = new Set([...members].map((id) => normalize(houseLabel(catalog.housesById.get(id)!)[0])));
   for (const id of members) {
     for (const related of catalog.cadetFamily.get(id) ?? []) excluded.add(related);
-    // Swearing to a vassal can also imply service to its overlord.
-    const visited = new Set([id]);
-    let lord = catalog.housesById.get(id)?.overlord;
-    while (lord) {
-      const lordId = resourceId(lord);
-      if (visited.has(lordId)) break;
-      visited.add(lordId);
-      excluded.add(lordId);
-      lord = catalog.housesById.get(lordId)?.overlord;
-    }
+    for (const lord of overlordsOf(catalog, id)) excluded.add(lord);
   }
   for (const house of catalog.houses) {
     if (memberNames.has(normalize(houseLabel(house)[0]))) excluded.add(resourceId(house.url));
@@ -62,19 +84,22 @@ function unavailableDistractors(catalog: Catalog, members: Set<number>): Set<num
   return excluded;
 }
 
-function allowedOptions(catalog: Catalog, members: Set<number>, options: number[]): boolean {
-  if (options.length !== 3 || new Set(options).size !== 3 || options.filter((id) => members.has(id)).length !== 1) return false;
+function allowedOptions(catalog: Catalog, characterId: number, options: number[]): boolean {
+  const members = catalog.memberships.get(characterId);
+  const answer = directHouseFor(catalog, characterId);
+  if (!members || answer === undefined || options.length !== 3
+      || new Set(options).size !== 3 || !options.includes(answer)) return false;
   const excluded = unavailableDistractors(catalog, members);
   const families = options.map((id) => catalog.housesById.get(id));
-  return families.every((house, index) => house && (members.has(options[index]) || !excluded.has(options[index])))
+  return families.every((house, index) => house && (options[index] === answer || !excluded.has(options[index])))
     && new Set(families.map((house) => normalize(houseLabel(house!)[0]))).size === 3;
 }
 
 export function optionsFor(catalog: Catalog, characterId: number | undefined): number[] {
-  const members = characterId === undefined ? undefined : catalog.memberships.get(characterId);
-  if (!members?.size) return [];
-  const matches = shuffle([...members]);
-  const answer = matches.find((id) => catalog.art.sigils[id]) ?? matches[0];
+  if (characterId === undefined) return [];
+  const members = catalog.memberships.get(characterId);
+  const answer = directHouseFor(catalog, characterId);
+  if (!members || answer === undefined) return [];
   const excluded = unavailableDistractors(catalog, members);
   const others = shuffle(catalog.houses.map((house) => resourceId(house.url))).filter((id) => !catalog.art.sigils[id]);
   const choices = [answer];
@@ -90,12 +115,15 @@ export function optionsFor(catalog: Catalog, characterId: number | undefined): n
   return shuffle(choices);
 }
 
+function playableCharacters(catalog: Catalog): number[] {
+  return catalog.portraitIds.filter((id) => directHouseFor(catalog, id) !== undefined);
+}
+
 export function newSession(catalog: Catalog, opening = false): Session {
-  const ids = shuffle(catalog.portraitIds);
+  const ids = shuffle(playableCharacters(catalog));
   const first = 1303;
   const initialOptions = [362, 378, 229];
-  const members = catalog.memberships.get(first);
-  if (opening && ids.includes(first) && members && allowedOptions(catalog, members, initialOptions)) {
+  if (opening && ids.includes(first) && allowedOptions(catalog, first, initialOptions)) {
     ids.splice(ids.indexOf(first), 1);
     ids.unshift(first);
     return { ids, index: 0, options: initialOptions, answers: [], choice: null };
@@ -106,23 +134,30 @@ export function newSession(catalog: Catalog, opening = false): Session {
 export function restoreSession(value: unknown, catalog: Catalog): Session | null {
   try {
     const session = value as Session;
-    const pool = new Set(catalog.portraitIds);
-    if (!Array.isArray(session.ids) || session.ids.length !== pool.size
-        || new Set(session.ids).size !== pool.size || !session.ids.every((id) => pool.has(id))
+    if (!Array.isArray(session.ids) || new Set(session.ids).size !== session.ids.length
+        || !session.ids.every(Number.isInteger)
         || !Number.isInteger(session.index) || session.index < 0 || session.index > session.ids.length
         || !Array.isArray(session.answers) || !session.answers.every((answer) => typeof answer === 'boolean')
-        || session.answers.length !== session.index + Number(session.choice !== null)) return null;
+        || session.answers.length !== session.index + Number(session.choice !== null)
+        || !Array.isArray(session.options)) return null;
+    if (session.choice !== null && (!Number.isInteger(session.choice)
+        || !session.ids[session.index] || !session.options.includes(session.choice))) return null;
 
-    const members = catalog.memberships.get(session.ids[session.index]);
-    if (!members) return session.options?.length === 0 && session.choice === null ? session : null;
-    if (!Array.isArray(session.options)) return null;
-    if (session.choice !== null && (!session.options.includes(session.choice)
-        || session.answers[session.index] !== members.has(session.choice))) return null;
-    if (allowedOptions(catalog, members, session.options)) return session;
+    const pool = new Set(playableCharacters(catalog));
+    const seen = new Set(session.ids);
+    const ids = [...session.ids.filter((id) => pool.has(id)), ...shuffle([...pool].filter((id) => !seen.has(id)))];
+    const answers = session.answers.filter((_, index) => pool.has(session.ids[index]));
+    const currentId = session.ids[session.index];
+    if (pool.has(currentId) && allowedOptions(catalog, currentId, session.options)) {
+      const correct = session.choice === directHouseFor(catalog, currentId);
+      if (session.choice !== null && session.answers[session.index] !== correct) return null;
+      return { ...session, ids, answers, index: answers.length - Number(session.choice !== null) };
+    }
 
-    // Keep the score from older saves while replacing a round that used looser answer rules.
-    const index = session.index + Number(session.choice !== null);
-    return { ...session, index, choice: null, options: optionsFor(catalog, session.ids[index]) };
+    // Replay the current round if it was saved with outdated choices.
+    if (pool.has(currentId) && session.choice !== null) answers.pop();
+    const index = answers.length;
+    return { ids, answers, index, choice: null, options: optionsFor(catalog, ids[index]) };
   } catch {
     return null;
   }

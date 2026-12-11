@@ -1,5 +1,11 @@
 {
   "portraits": {
+    "2": {
+      "path": "assets/portraits/2-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15637/game-of-thrones-hodor",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "12": {
       "path": "assets/portraits/12.jpg",
       "source": "https://m.media-amazon.com/images/M/MV5BMTUxNjkwODczN15BMl5BanBnXkFtZTcwODMwNTgzNw@@._V1_SY1000_CR0,0,637,1000_AL_.jpg",
@@ -10,15 +16,28 @@
       "source": "https://thronesapi.com/assets/images/margaery-tyrell.jpg",
       "kind": "photo"
     },
+    "20": {
+      "path": "assets/portraits/20-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15639/game-of-thrones-septa-mordane",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "27": {
       "path": "assets/portraits/27.jpg",
       "source": "https://thronesapi.com/assets/images/tywin-lannister.jpg",
       "kind": "photo"
     },
+    "28": {
+      "path": "assets/portraits/28-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/121756/game-of-thrones-septa-unella",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "33": {
-      "path": "assets/portraits/33.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/addam.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/33-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1269906/house-of-the-dragon-addam-of-hull",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "35": {
       "path": "assets/portraits/35.jpg",
@@ -31,9 +50,10 @@
       "kind": "illustration"
     },
     "39": {
-      "path": "assets/portraits/39.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aegon2.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/39-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1038307/house-of-the-dragon-prince-aegon-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "40": {
       "path": "assets/portraits/40.jpg",
@@ -46,9 +66,10 @@
       "kind": "illustration"
     },
     "46": {
-      "path": "assets/portraits/46.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aegon5.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/46-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1237297/a-knight-of-the-seven-kingdoms-egg",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "47": {
       "path": "assets/portraits/47.jpg",
@@ -61,9 +82,10 @@
       "kind": "illustration"
     },
     "49": {
-      "path": "assets/portraits/49.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aemma.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/49-photo.jpg",
+      "source": "https://www.thedigitalfix.com/game-of-thrones/house-of-the-dragon-cast",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "50": {
       "path": "assets/portraits/50.jpg",
@@ -71,14 +93,21 @@
       "kind": "illustration"
     },
     "55": {
-      "path": "assets/portraits/55.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aemond.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/55-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1038308/house-of-the-dragon-prince-aemond-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "57": {
       "path": "assets/portraits/57.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aenys1.jpg",
       "kind": "illustration"
+    },
+    "58": {
+      "path": "assets/portraits/58-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1490163/a-knight-of-the-seven-kingdoms-prince-aerion-brightflame-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "61": {
       "path": "assets/portraits/61.jpg",
@@ -96,9 +125,10 @@
       "kind": "illustration"
     },
     "76": {
-      "path": "assets/portraits/76.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alicent.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/76-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/817627/house-of-the-dragon-lady-alicent-hightower",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "79": {
       "path": "assets/portraits/79.jpg",
@@ -106,9 +136,10 @@
       "kind": "photo"
     },
     "91": {
-      "path": "assets/portraits/91.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alyn.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/91-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1267702/house-of-the-dragon-alyn-of-hull",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "105": {
       "path": "assets/portraits/105.jpg",
@@ -125,6 +156,12 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alyssa_v.jpg",
       "kind": "illustration"
     },
+    "115": {
+      "path": "assets/portraits/115-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14213/fintan-mckeown",
+      "kind": "photo",
+      "photoContext": "cast"
+    },
     "128": {
       "path": "assets/portraits/128.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/argella.jpg",
@@ -134,6 +171,18 @@
       "path": "assets/portraits/130.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/arianne.jpg",
       "kind": "illustration"
+    },
+    "132": {
+      "path": "assets/portraits/132-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1366220/a-knight-of-the-seven-kingdoms-ser-arlan-of-pennytree",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "142": {
+      "path": "assets/portraits/142-photo.jpg",
+      "source": "https://kinoinside.ru/news/serialy/igra-prestolov-mech-zari-artur-deyn/",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "148": {
       "path": "assets/portraits/148.jpg",
@@ -146,9 +195,10 @@
       "kind": "photo"
     },
     "154": {
-      "path": "assets/portraits/154.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/baela.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/154-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1038309/house-of-the-dragon-lady-baela-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "160": {
       "path": "assets/portraits/160.jpg",
@@ -156,9 +206,10 @@
       "kind": "illustration"
     },
     "161": {
-      "path": "assets/portraits/161.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/baelor_bs.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/161-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1490160/a-knight-of-the-seven-kingdoms-prince-baelor-breakspear-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "165": {
       "path": "assets/portraits/165.jpg",
@@ -170,6 +221,12 @@
       "source": "https://m.media-amazon.com/images/M/MV5BMTUyMTE0NjUxNV5BMl5BanBnXkFtZTcwOTA1ODg5NA@@._V1_SX1500_CR0,0,1500,999_AL_.jpg",
       "kind": "photo"
     },
+    "181": {
+      "path": "assets/portraits/181-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/49535/game-of-thrones-benjen-stark",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "190": {
       "path": "assets/portraits/190.jpg",
       "source": "https://m.media-amazon.com/images/M/MV5BMjQwMTEwNTg2MF5BMl5BanBnXkFtZTgwNTAxODYxOTE@._V1_SY1000_CR0,0,665,1000_AL_.jpg",
@@ -179,6 +236,12 @@
       "path": "assets/portraits/195.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/betha.jpg",
       "kind": "illustration"
+    },
+    "203": {
+      "path": "assets/portraits/203-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/105016/game-of-thrones-bowen-marsh",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "208": {
       "path": "assets/portraits/208.jpg",
@@ -216,14 +279,16 @@
       "kind": "illustration"
     },
     "253": {
-      "path": "assets/portraits/253.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/corlys.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/253-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/839380/house-of-the-dragon-lord-corlys-velaryon",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "259": {
-      "path": "assets/portraits/259.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/cregan_stark.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/259-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1267703/house-of-the-dragon-lord-cregan-stark",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "267": {
       "path": "assets/portraits/267.jpg",
@@ -236,9 +301,10 @@
       "kind": "illustration"
     },
     "269": {
-      "path": "assets/portraits/269.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/daemon.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/269-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/817629/house-of-the-dragon-prince-daemon-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "270": {
       "path": "assets/portraits/270.jpg",
@@ -260,6 +326,42 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/daeron2.jpg",
       "kind": "illustration"
     },
+    "275": {
+      "path": "assets/portraits/275-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1545101/house-of-the-dragon-prince-daeron-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "276": {
+      "path": "assets/portraits/276-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1366217/a-knight-of-the-seven-kingdoms-prince-daeron-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "313": {
+      "path": "assets/portraits/313-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/292291/game-of-thrones-dickon-tarly",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "325": {
+      "path": "assets/portraits/325-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15724/game-of-thrones-dontos-hollard",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "326": {
+      "path": "assets/portraits/326-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/105036/game-of-thrones-prince-doran-martell",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "329": {
+      "path": "assets/portraits/329-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1237293/a-knight-of-the-seven-kingdoms-ser-duncan-dunk-the-tall",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "330": {
       "path": "assets/portraits/330.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/duncan_small.jpg",
@@ -274,6 +376,12 @@
       "path": "assets/portraits/339.jpg",
       "source": "https://thronesapi.com/assets/images/ned-stark.jpg",
       "kind": "photo"
+    },
+    "346": {
+      "path": "assets/portraits/346-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/49569/game-of-thrones-lord-edmure-tully",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "351": {
       "path": "assets/portraits/351.jpg",
@@ -295,6 +403,12 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/euron.jpg",
       "kind": "illustration"
     },
+    "400": {
+      "path": "assets/portraits/400-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/49537/game-of-thrones-gared",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "401": {
       "path": "assets/portraits/401.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/garlan.jpg",
@@ -315,30 +429,58 @@
       "source": "https://m.media-amazon.com/images/M/MV5BMzkzOTI0NjM3MV5BMl5BanBnXkFtZTcwMTY3ODg4OQ@@._V1_.jpg",
       "kind": "photo"
     },
+    "449": {
+      "path": "assets/portraits/449-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1272577/house-of-the-dragon-ser-gwayne-hightower",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "479": {
+      "path": "assets/portraits/479-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/912102/house-of-the-dragon-ser-harrold-westerling",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "481": {
-      "path": "assets/portraits/481.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/harwin.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/481-photo.jpg",
+      "source": "https://www.teenvogue.com/story/house-of-the-dragon-finale-secondary-characters-suffered-most-from-scattered-timeline",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "488": {
-      "path": "assets/portraits/488.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/helaena.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/488-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1038311/house-of-the-dragon-princess-helaena-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "503": {
       "path": "assets/portraits/503.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/hoster.jpg",
       "kind": "illustration"
     },
+    "513": {
+      "path": "assets/portraits/513-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1487814/a-knight-of-the-seven-kingdoms-ser-humfrey-beesbury",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "514": {
-      "path": "assets/portraits/514.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/humfrey_h.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/514-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1366222/a-knight-of-the-seven-kingdoms-ser-humfrey-hardyng",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "521": {
+      "path": "assets/portraits/521-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15650/game-of-thrones-ser-ilyn-payne",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "526": {
-      "path": "assets/portraits/526.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jaehaerys1.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/526-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1019808/house-of-the-dragon-king-jaehaerys-i-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "527": {
       "path": "assets/portraits/527.jpg",
@@ -349,6 +491,24 @@
       "path": "assets/portraits/529.jpg",
       "source": "https://thronesapi.com/assets/images/jaime-lannister.jpg",
       "kind": "photo"
+    },
+    "533": {
+      "path": "assets/portraits/533-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/16596/game-of-thrones-lord-janos-slynt",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "538": {
+      "path": "assets/portraits/538-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/912098/house-of-the-dragon-lord-jason-lannister",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "543": {
+      "path": "assets/portraits/543-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1033069/house-of-the-dragon-lord-jasper-wylde",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "546": {
       "path": "assets/portraits/546.jpg",
@@ -361,9 +521,10 @@
       "kind": "photo"
     },
     "548": {
-      "path": "assets/portraits/548.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jeyne_arryn.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/548-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1277254/house-of-the-dragon-lady-jeyne-arryn",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "562": {
       "path": "assets/portraits/562.jpg",
@@ -375,6 +536,12 @@
       "source": "https://thronesapi.com/assets/images/joffrey.jpg",
       "kind": "photo"
     },
+    "567": {
+      "path": "assets/portraits/567-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1025608/house-of-the-dragon-joffrey-lonmouth",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "571": {
       "path": "assets/portraits/571.jpg",
       "source": "https://m.media-amazon.com/images/M/MV5BMTg0OTU4MTk4M15BMl5BanBnXkFtZTcwMTE4MTE5OQ@@._V1_.jpg",
@@ -385,20 +552,34 @@
       "source": "https://thronesapi.com/assets/images/jon-snow.jpg",
       "kind": "photo"
     },
+    "595": {
+      "path": "assets/portraits/595-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15636/game-of-thrones-jory-cassel",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "600": {
       "path": "assets/portraits/600.jpg",
       "source": "https://m.media-amazon.com/images/M/MV5BMjA4MTU5NDQzM15BMl5BanBnXkFtZTcwNjQxNDM2OQ@@._V1_SY1000_CR0,0,1503,1000_AL_.jpg",
       "kind": "photo"
     },
+    "605": {
+      "path": "assets/portraits/605-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15759/game-of-thrones-ser-kevan-lannister",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "610": {
-      "path": "assets/portraits/610.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/laena.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/610-photo.jpg",
+      "source": "https://www.inverse.com/entertainment/house-of-the-dragon-episode-6-special-effects",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "611": {
-      "path": "assets/portraits/611.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/laenor.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/611-photo.jpg",
+      "source": "https://www.bustle.com/entertainment/laenor-fate-in-house-of-the-dragon-different-from-book",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "613": {
       "path": "assets/portraits/613.jpg",
@@ -406,24 +587,69 @@
       "kind": "photo"
     },
     "618": {
-      "path": "assets/portraits/618.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/larys.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/618-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/912103/house-of-the-dragon-lord-larys-strong",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "640": {
+      "path": "assets/portraits/640-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/16035/game-of-thrones-ser-loras-tyrell",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "641": {
+      "path": "assets/portraits/641-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1490167/a-knight-of-the-seven-kingdoms-lord-ashford",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "646": {
+      "path": "assets/portraits/646-photo.jpg",
+      "source": "https://www.tvmaze.com/people/30779/max-wrottesley",
+      "kind": "photo",
+      "photoContext": "cast"
+    },
+    "649": {
+      "path": "assets/portraits/649-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/49588/game-of-thrones-lothar-frey",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "667": {
+      "path": "assets/portraits/667-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/294973/game-of-thrones-lyanna-mormont",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "668": {
       "path": "assets/portraits/668.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/lyarra.jpg",
       "kind": "illustration"
     },
+    "671": {
+      "path": "assets/portraits/671-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/912104/house-of-the-dragon-lord-lyman-beesbury",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "679": {
-      "path": "assets/portraits/679.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/lyonel_bar.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/679-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1365524/a-knight-of-the-seven-kingdoms-ser-lyonel-the-laughing-storm-baratheon",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "684": {
-      "path": "assets/portraits/684.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/lyonel_s.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/684-photo.jpg",
+      "source": "https://www.tz.de/leben/serien/house-of-the-dragon-wer-spielt-lyonel-strong-zr-91805043.html",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "691": {
+      "path": "assets/portraits/691-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/16036/game-of-thrones-lord-mace-tyrell",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "694": {
       "path": "assets/portraits/694.jpg",
@@ -431,29 +657,49 @@
       "kind": "illustration"
     },
     "695": {
-      "path": "assets/portraits/695.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/maekar.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/695-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1490161/a-knight-of-the-seven-kingdoms-prince-maekar-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "696": {
       "path": "assets/portraits/696.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/maelor.jpg",
       "kind": "illustration"
     },
+    "701": {
+      "path": "assets/portraits/701-photo.jpg",
+      "source": "https://www.tvmaze.com/people/33100/james-doran",
+      "kind": "photo",
+      "photoContext": "cast"
+    },
     "702": {
-      "path": "assets/portraits/702.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/manfred_d.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/702-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1487807/a-knight-of-the-seven-kingdoms-ser-manfred-dondarrion",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "718": {
       "path": "assets/portraits/718.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/maron_g.jpg",
       "kind": "illustration"
     },
+    "725": {
+      "path": "assets/portraits/725-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14404/dean-charles-chapman",
+      "kind": "photo",
+      "photoContext": "cast"
+    },
     "729": {
       "path": "assets/portraits/729.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/matarys.jpg",
       "kind": "illustration"
+    },
+    "733": {
+      "path": "assets/portraits/733-photo.jpg",
+      "source": "https://www.tvmaze.com/people/150937/russell-simpson",
+      "kind": "photo",
+      "photoContext": "cast"
     },
     "735": {
       "path": "assets/portraits/735.jpg",
@@ -469,6 +715,12 @@
       "path": "assets/portraits/744.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/melissa_bw.jpg",
       "kind": "illustration"
+    },
+    "752": {
+      "path": "assets/portraits/752-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15698/game-of-thrones-ser-meryn-trant",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "755": {
       "path": "assets/portraits/755.jpg",
@@ -501,9 +753,10 @@
       "kind": "illustration"
     },
     "808": {
-      "path": "assets/portraits/808.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/otto.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/808-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/839381/house-of-the-dragon-otto-hightower",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "823": {
       "path": "assets/portraits/823.jpg",
@@ -536,9 +789,10 @@
       "kind": "photo"
     },
     "853": {
-      "path": "assets/portraits/853.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/raymun_f.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/853-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1366218/a-knight-of-the-seven-kingdoms-raymun-fossoway",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "862": {
       "path": "assets/portraits/862.jpg",
@@ -551,9 +805,10 @@
       "kind": "illustration"
     },
     "867": {
-      "path": "assets/portraits/867.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaegar.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/867-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/456115/game-of-thrones-rhaegar-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "868": {
       "path": "assets/portraits/868.jpg",
@@ -570,15 +825,35 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaelle.jpg",
       "kind": "illustration"
     },
+    "871": {
+      "path": "assets/portraits/871-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1038310/house-of-the-dragon-lady-rhaena-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "874": {
-      "path": "assets/portraits/874.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaenyra.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/874-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/817628/house-of-the-dragon-princess-rhaenyra-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "875": {
+      "path": "assets/portraits/875-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/839382/house-of-the-dragon-princess-rhaenys-velaryon",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "878": {
-      "path": "assets/portraits/878.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhea_royce.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/878-photo.jpg",
+      "source": "https://www.whattowatch.com/features/who-is-daemon-targaryens-wife-who-plays-prince-daemons-wife-in-house-of-the-dragon",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "888": {
+      "path": "assets/portraits/888-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1272581/house-of-the-dragon-ser-rickard-thorne",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "891": {
       "path": "assets/portraits/891.jpg",
@@ -589,6 +864,18 @@
       "path": "assets/portraits/901.jpeg",
       "source": "https://thronesapi.com/assets/images/robert-baratheon.jpeg",
       "kind": "photo"
+    },
+    "903": {
+      "path": "assets/portraits/903-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/294971/game-of-thrones-lord-robett-glover",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "910": {
+      "path": "assets/portraits/910-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1492723/a-knight-of-the-seven-kingdoms-ser-robyn-rhysling",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "912": {
       "path": "assets/portraits/912.jpg",
@@ -604,6 +891,18 @@
       "path": "assets/portraits/933.jpg",
       "source": "https://thronesapi.com/assets/images/roose-bolton.jpg",
       "kind": "photo"
+    },
+    "937": {
+      "path": "assets/portraits/937-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/16013/game-of-thrones-roslin-frey",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "945": {
+      "path": "assets/portraits/945-photo.jpg",
+      "source": "https://www.tvmaze.com/people/40125/garry-cooper",
+      "kind": "photo",
+      "photoContext": "cast"
     },
     "951": {
       "path": "assets/portraits/951.jpg",
@@ -630,15 +929,40 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/shaera.jpg",
       "kind": "illustration"
     },
+    "975": {
+      "path": "assets/portraits/975-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15998/game-of-thrones-shireen-baratheon",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "982": {
+      "path": "assets/portraits/982-photo.jpg",
+      "source": "https://www.tvmaze.com/people/33642/michael-elwyn",
+      "kind": "photo",
+      "photoContext": "cast"
+    },
     "986": {
       "path": "assets/portraits/986.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/steffon_bar.jpg",
       "kind": "illustration"
     },
+    "987": {
+      "path": "assets/portraits/987-photo.jpg",
+      "source": "https://www.tvmaze.com/people/50286/anthony-flanagan",
+      "kind": "photo",
+      "photoContext": "cast"
+    },
     "988": {
-      "path": "assets/portraits/988.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/steffon_f.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/988-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1366219/a-knight-of-the-seven-kingdoms-ser-steffon-fossoway",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1008": {
+      "path": "assets/portraits/1008-photo.jpg",
+      "source": "https://www.tvmaze.com/people/32018/rebecca-benson",
+      "kind": "photo",
+      "photoContext": "cast"
     },
     "1022": {
       "path": "assets/portraits/1022.jpg",
@@ -660,6 +984,12 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/tygett.jpg",
       "kind": "illustration"
     },
+    "1050": {
+      "path": "assets/portraits/1050-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/912099/house-of-the-dragon-ser-tyland-lannister",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "1052": {
       "path": "assets/portraits/1052.jpg",
       "source": "https://thronesapi.com/assets/images/tyrion-lannister.jpg",
@@ -675,10 +1005,17 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/urrigon.jpg",
       "kind": "illustration"
     },
+    "1066": {
+      "path": "assets/portraits/1066-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/915149/house-of-the-dragon-ser-vaemond-velaryon",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "1067": {
-      "path": "assets/portraits/1067.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/valarr.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/1067-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1490169/a-knight-of-the-seven-kingdoms-valarr-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "1074": {
       "path": "assets/portraits/1074.jpg",
@@ -686,9 +1023,10 @@
       "kind": "illustration"
     },
     "1076": {
-      "path": "assets/portraits/1076.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/viserys1.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/1076-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/790981/house-of-the-dragon-viserys-targaryen",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "1077": {
       "path": "assets/portraits/1077.jpg",
@@ -699,6 +1037,18 @@
       "path": "assets/portraits/1079.jpg",
       "source": "https://thronesapi.com/assets/images/viserys-targaryan.jpg",
       "kind": "photo"
+    },
+    "1093": {
+      "path": "assets/portraits/1093-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15708/game-of-thrones-lord-walder-frey",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1104": {
+      "path": "assets/portraits/1104-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15643/game-of-thrones-waymar-royce",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "1109": {
       "path": "assets/portraits/1109.jpg",
@@ -714,6 +1064,36 @@
       "path": "assets/portraits/1116.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/willem_l.jpg",
       "kind": "illustration"
+    },
+    "1131": {
+      "path": "assets/portraits/1131-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/105014/game-of-thrones-lord-yohn-royce",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1132": {
+      "path": "assets/portraits/1132-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15656/game-of-thrones-yoren",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1165": {
+      "path": "assets/portraits/1165-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15980/game-of-thrones-anguy",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1166": {
+      "path": "assets/portraits/1166-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/105037/game-of-thrones-areo-hotah",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1222": {
+      "path": "assets/portraits/1222-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14211/gerard-jordan",
+      "kind": "photo",
+      "photoContext": "cast"
     },
     "1293": {
       "path": "assets/portraits/1293.jpg",
@@ -739,6 +1119,12 @@
       "path": "assets/portraits/1319.png",
       "source": "https://thronesapi.com/assets/images/davos-seaworth.png",
       "kind": "photo"
+    },
+    "1340": {
+      "path": "assets/portraits/1340-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15649/game-of-thrones-doreah",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "1355": {
       "path": "assets/portraits/1355.jpg",
@@ -775,10 +1161,40 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/haegon_bf.jpg",
       "kind": "illustration"
     },
+    "1501": {
+      "path": "assets/portraits/1501-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/16060/game-of-thrones-hizdahr-zo-loraq",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "1508": {
       "path": "assets/portraits/1508.jpg",
       "source": "https://m.media-amazon.com/images/M/MV5BOTQyNTI4NDg4M15BMl5BanBnXkFtZTcwNDk4NDk4OQ@@._V1_.jpg",
       "kind": "photo"
+    },
+    "1511": {
+      "path": "assets/portraits/1511-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/912093/house-of-the-dragon-ser-criston-cole",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1513": {
+      "path": "assets/portraits/1513-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1267701/house-of-the-dragon-hugh-hammer",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1520": {
+      "path": "assets/portraits/1520-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15678/game-of-thrones-illyrio-mopatis",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1523": {
+      "path": "assets/portraits/1523-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15647/game-of-thrones-irri",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "1527": {
       "path": "assets/portraits/1527.jpg",
@@ -800,15 +1216,39 @@
       "source": "https://thronesapi.com/assets/images/jorah-mormont.jpg",
       "kind": "photo"
     },
+    "1594": {
+      "path": "assets/portraits/1594-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15972/game-of-thrones-kraznys-mo-nakloz",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "1608": {
       "path": "assets/portraits/1608.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/larra.jpg",
       "kind": "illustration"
     },
+    "1649": {
+      "path": "assets/portraits/1649-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15634/game-of-thrones-maester-luwin",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "1666": {
       "path": "assets/portraits/1666.jpg",
       "source": "https://m.media-amazon.com/images/M/MV5BMTU3NzQyNjAwNF5BMl5BanBnXkFtZTcwODcyMTEwOQ@@._V1_SY1000_CR0,0,666,1000_AL_.jpg",
       "kind": "photo"
+    },
+    "1667": {
+      "path": "assets/portraits/1667-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15990/game-of-thrones-marei",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1683": {
+      "path": "assets/portraits/1683-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15722/game-of-thrones-matthos-seaworth",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "1709": {
       "path": "assets/portraits/1709.jpeg",
@@ -820,20 +1260,87 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/mya_stone.jpg",
       "kind": "illustration"
     },
+    "1749": {
+      "path": "assets/portraits/1749-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/49541/game-of-thrones-old-nan",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1766": {
+      "path": "assets/portraits/1766-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/105058/game-of-thrones-nymeria-sand",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1768": {
+      "path": "assets/portraits/1768-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/105056/game-of-thrones-obara-sand",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1770": {
+      "path": "assets/portraits/1770-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/16024/game-of-thrones-prince-oberyn-martell",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1781": {
+      "path": "assets/portraits/1781-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15982/game-of-thrones-orell",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "1787": {
       "path": "assets/portraits/1787.jpg",
       "source": "https://m.media-amazon.com/images/M/MV5BMjI4NjY0ODY2OV5BMl5BanBnXkFtZTcwMzU5ODg4OQ@@._V1_.jpg",
       "kind": "photo"
     },
     "1812": {
-      "path": "assets/portraits/1812.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/plummer.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/1812-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1366221/a-knight-of-the-seven-kingdoms-plummer",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1825": {
+      "path": "assets/portraits/1825-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/49549/game-of-thrones-pyat-pree",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1826": {
+      "path": "assets/portraits/1826-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15658/game-of-thrones-grand-maester-pycelle",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1833": {
+      "path": "assets/portraits/1833-photo.jpg",
+      "source": "https://www.tvmaze.com/people/233091/arty-froushan",
+      "kind": "photo",
+      "photoContext": "cast"
+    },
+    "1838": {
+      "path": "assets/portraits/1838-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15633/game-of-thrones-qotho",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
+    "1839": {
+      "path": "assets/portraits/1839-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15743/game-of-thrones-quaithe",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "1848": {
       "path": "assets/portraits/1848.jpg",
       "source": "https://thronesapi.com/assets/images/qyburn.jpg",
       "kind": "photo"
+    },
+    "1856": {
+      "path": "assets/portraits/1856-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15654/game-of-thrones-rakharo",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "1873": {
       "path": "assets/portraits/1873.jpg",
@@ -850,6 +1357,18 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rodrik_arryn.jpg",
       "kind": "illustration"
     },
+    "1903": {
+      "path": "assets/portraits/1903-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14207/andy-beckwith",
+      "kind": "photo",
+      "photoContext": "cast"
+    },
+    "1925": {
+      "path": "assets/portraits/1925-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15973/game-of-thrones-salladhor-saan",
+      "kind": "photo",
+      "photoContext": "in-character"
+    },
     "1938": {
       "path": "assets/portraits/1938.jpg",
       "source": "https://thronesapi.com/assets/images/shae.jpg",
@@ -864,6 +1383,12 @@
       "path": "assets/portraits/1963.jpg",
       "source": "https://thronesapi.com/assets/images/stannis.jpg",
       "kind": "photo"
+    },
+    "1966": {
+      "path": "assets/portraits/1966-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1490162/a-knight-of-the-seven-kingdoms-steely-pate",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "1972": {
       "path": "assets/portraits/1972.jpg",
@@ -880,10 +1405,22 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/tanselle.jpg",
       "kind": "illustration"
     },
+    "1994": {
+      "path": "assets/portraits/1994-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14217/anthony-morris",
+      "kind": "photo",
+      "photoContext": "cast"
+    },
     "2002": {
       "path": "assets/portraits/2002.jpg",
       "source": "https://m.media-amazon.com/images/M/MV5BMTYwNzc0MDUzNF5BMl5BanBnXkFtZTcwMDc1NzE5OQ@@._V1_.jpg",
       "kind": "photo"
+    },
+    "2041": {
+      "path": "assets/portraits/2041-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/105057/game-of-thrones-tyene-sand",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "2069": {
       "path": "assets/portraits/2069.jpg",
@@ -894,6 +1431,12 @@
       "path": "assets/portraits/2071.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/visenya_d.jpg",
       "kind": "illustration"
+    },
+    "2118": {
+      "path": "assets/portraits/2118-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/121762/game-of-thrones-wun-weg-wun-dar-wun",
+      "kind": "photo",
+      "photoContext": "in-character"
     },
     "2122": {
       "path": "assets/portraits/2122.jpg",
@@ -1070,6 +1613,173 @@
     "425": {
       "path": "assets/sigils/425.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/westerlands/westerling.png"
+    }
+  },
+  "illustrations": {
+    "867": {
+      "path": "assets/portraits/867.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaegar.jpg",
+      "kind": "illustration"
+    },
+    "269": {
+      "path": "assets/portraits/269.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/daemon.jpg",
+      "kind": "illustration"
+    },
+    "874": {
+      "path": "assets/portraits/874.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaenyra.jpg",
+      "kind": "illustration"
+    },
+    "253": {
+      "path": "assets/portraits/253.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/corlys.jpg",
+      "kind": "illustration"
+    },
+    "76": {
+      "path": "assets/portraits/76.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alicent.jpg",
+      "kind": "illustration"
+    },
+    "618": {
+      "path": "assets/portraits/618.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/larys.jpg",
+      "kind": "illustration"
+    },
+    "39": {
+      "path": "assets/portraits/39.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aegon2.jpg",
+      "kind": "illustration"
+    },
+    "55": {
+      "path": "assets/portraits/55.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aemond.jpg",
+      "kind": "illustration"
+    },
+    "154": {
+      "path": "assets/portraits/154.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/baela.jpg",
+      "kind": "illustration"
+    },
+    "488": {
+      "path": "assets/portraits/488.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/helaena.jpg",
+      "kind": "illustration"
+    },
+    "91": {
+      "path": "assets/portraits/91.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alyn.jpg",
+      "kind": "illustration"
+    },
+    "808": {
+      "path": "assets/portraits/808.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/otto.jpg",
+      "kind": "illustration"
+    },
+    "1076": {
+      "path": "assets/portraits/1076.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/viserys1.jpg",
+      "kind": "illustration"
+    },
+    "33": {
+      "path": "assets/portraits/33.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/addam.jpg",
+      "kind": "illustration"
+    },
+    "548": {
+      "path": "assets/portraits/548.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jeyne_arryn.jpg",
+      "kind": "illustration"
+    },
+    "259": {
+      "path": "assets/portraits/259.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/cregan_stark.jpg",
+      "kind": "illustration"
+    },
+    "684": {
+      "path": "assets/portraits/684.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/lyonel_s.jpg",
+      "kind": "illustration"
+    },
+    "49": {
+      "path": "assets/portraits/49.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aemma.jpg",
+      "kind": "illustration"
+    },
+    "610": {
+      "path": "assets/portraits/610.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/laena.jpg",
+      "kind": "illustration"
+    },
+    "611": {
+      "path": "assets/portraits/611.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/laenor.jpg",
+      "kind": "illustration"
+    },
+    "526": {
+      "path": "assets/portraits/526.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jaehaerys1.jpg",
+      "kind": "illustration"
+    },
+    "481": {
+      "path": "assets/portraits/481.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/harwin.jpg",
+      "kind": "illustration"
+    },
+    "878": {
+      "path": "assets/portraits/878.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhea_royce.jpg",
+      "kind": "illustration"
+    },
+    "46": {
+      "path": "assets/portraits/46.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aegon5.jpg",
+      "kind": "illustration"
+    },
+    "679": {
+      "path": "assets/portraits/679.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/lyonel_bar.jpg",
+      "kind": "illustration"
+    },
+    "853": {
+      "path": "assets/portraits/853.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/raymun_f.jpg",
+      "kind": "illustration"
+    },
+    "702": {
+      "path": "assets/portraits/702.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/manfred_d.jpg",
+      "kind": "illustration"
+    },
+    "514": {
+      "path": "assets/portraits/514.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/humfrey_h.jpg",
+      "kind": "illustration"
+    },
+    "988": {
+      "path": "assets/portraits/988.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/steffon_f.jpg",
+      "kind": "illustration"
+    },
+    "1812": {
+      "path": "assets/portraits/1812.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/plummer.jpg",
+      "kind": "illustration"
+    },
+    "695": {
+      "path": "assets/portraits/695.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/maekar.jpg",
+      "kind": "illustration"
+    },
+    "161": {
+      "path": "assets/portraits/161.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/baelor_bs.jpg",
+      "kind": "illustration"
+    },
+    "1067": {
+      "path": "assets/portraits/1067.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/valarr.jpg",
+      "kind": "illustration"
     }
   }
 }
