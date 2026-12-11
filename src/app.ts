@@ -1,25 +1,31 @@
-import { Component, computed, effect, HostListener, signal } from '@angular/core';
+import { NgTemplateOutlet } from '@angular/common';
+import { Component, computed, effect, ElementRef, HostListener, signal, untracked, viewChild } from '@angular/core';
 import { Catalog, Character, House, characterName, houseLabel, houseSigil, loadCatalog, resourceId } from './catalog';
-import { Session, directHouseFor, newSession, optionsFor, quizName, restoreSession } from './game';
+import { Session, answerFor, directHouseFor, newSession, questionFor, quizName, relationshipFamilies, restoreSession } from './game';
 import { HouseTree } from './house-tree';
 
 type View = 'play' | 'characters' | 'houses' | 'tree' | 'audit';
+type AnswerChoice = { kind: 'house'; id: number; house: House } | { kind: 'character'; id: number; name: string };
 const pageSize = 24;
 const storageKey = 'westeros.quiz.v1';
-const advanceDelay = 2_000;
+// const advanceDelay = 2_000;
+const advanceDelay = 20_000;
+export const APP_TITLE = 'Game of Game of thrones';
 
 @Component({
   selector: 'app-root',
   templateUrl: './app.html',
-  imports: [HouseTree],
+  imports: [HouseTree, NgTemplateOutlet],
 })
 export class App {
+  protected readonly appTitle = APP_TITLE;
+  protected readonly imagePreview = signal<{ path: string; alt: string } | null>(null);
+  private readonly previewDialog = viewChild.required<ElementRef<HTMLDialogElement>>('previewDialog');
   protected readonly catalog = signal<Catalog | null>(null);
   protected readonly failed = signal(false);
   protected readonly route = signal(this.readRoute());
-  protected readonly advanceDelay = advanceDelay;
-  protected readonly untilNext = signal(advanceDelay);
-  protected readonly countdownSeconds = computed(() => Math.ceil(this.untilNext() / 500) / 2);
+  private readonly untilNext = signal(advanceDelay);
+  protected readonly advanceProgress = computed(() => 100 * (advanceDelay - this.untilNext()) / advanceDelay);
   protected readonly session = signal<Session | null>(null);
   protected readonly search = signal('');
   protected readonly region = signal('');
@@ -31,25 +37,65 @@ export class App {
   protected readonly nameOf = characterName;
   protected readonly houseLabel = houseLabel;
   protected readonly nextPage = (page: number) => page + 1;
-  private readonly familyNames = computed(() => {
-    const names = this.catalog()?.houses.map((house) => houseLabel(house)[0]) ?? [];
-    return [...new Set(names)].sort((a, b) => b.length - a.length);
-  });
-
+  private timedSession: Session | null = null;
   protected readonly round = computed(() => {
     const data = this.catalog();
     const session = this.session();
     if (!data || !session) return null;
     const id = session.ids[session.index];
     const character = data.charactersById.get(id);
-    if (!character) return null;
-    const houses = session.options.flatMap((houseId) => {
-      const house = data.housesById.get(houseId);
-      return house ? [house] : [];
+    const house = data.housesById.get(directHouseFor(data, id) ?? 0);
+    const answer = answerFor(data, id, session);
+    if (!character || !house || answer === undefined) return null;
+    const families = session.kind === 'characterToCharacter'
+      ? (session.choice === null ? relationshipFamilies(data, character, session.options) : [])
+      : data.houseFamilyNames;
+    const options = session.choice === null ? session.options : [answer];
+    const choices = options.flatMap<AnswerChoice>((candidate) => {
+      if (session.kind !== 'characterToHouse') {
+        const option = data.charactersById.get(candidate);
+        return option ? [{ kind: 'character', id: candidate, name: quizName(option, families) }] : [];
+      }
+      const option = data.housesById.get(candidate);
+      return option ? [{ kind: 'house', id: candidate, house: option }] : [];
     });
-    const answer = directHouseFor(data, id);
-    const correct = houses.find((house) => resourceId(house.url) === answer);
-    return { id, name: quizName(character, this.familyNames()), houses, correct };
+    return { id, kind: session.kind, house, answer, name: quizName(character, families), choices };
+  });
+
+  protected readonly roundRelations = computed(() => {
+    const data = this.catalog();
+    const round = this.round();
+    const session = this.session();
+    if (!data || !round || session?.choice == null) return [];
+    if (round.kind !== 'houseToCharacter') {
+      return (data.characterRelations.get(round.id) ?? []).flatMap(({ label, character, family }) => {
+        const id = resourceId(character.url);
+        if (round.kind === 'characterToCharacter' && id === session.relation?.answer) return [];
+        return [{
+          label, name: characterName(character), link: `#characters/${id}`, path: this.portrait(id),
+          sigil: false, imageTitle: null, family,
+        }];
+      }).sort((a, b) => Number(!!b.path) - Number(!!a.path) || Number(a.family) - Number(b.family)).slice(0, 2);
+    }
+
+    const houseId = resourceId(round.house.url);
+    const lordId = resourceId(round.house.overlord);
+    const lord = data.vassals.get(lordId)?.has(houseId) ? data.housesById.get(lordId) : undefined;
+    const lesser = data.vassals.get(houseId)?.values().next().value;
+    const vassal = lesser === undefined ? undefined : data.housesById.get(lesser);
+    const relationships = [
+      { label: 'Is Vassal of', house: lord },
+      { label: 'Is Suzerain of', house: vassal },
+    ];
+    return relationships.flatMap(({ label, house }) => {
+      if (!house) return [];
+      const id = resourceId(house.url);
+      const crest = this.sigil(id);
+      return [{
+        label, name: house.name, link: `#houses/${id}`, path: crest?.path ?? null,
+        sigil: true, imageTitle: crest && crest.house !== house ? `Sigil of ${crest.house.name}` : null,
+      }];
+    });
   });
 
   protected readonly score = computed(() => {
@@ -134,18 +180,23 @@ export class App {
   constructor() {
     effect((onCleanup) => {
       const session = this.session();
-      this.untilNext.set(advanceDelay);
-      if (!session || session.choice === null || this.route().view !== 'play' || this.restartPending()) return;
-      const deadline = performance.now() + advanceDelay;
+      if (session !== this.timedSession) {
+        this.timedSession = session;
+        this.untilNext.set(advanceDelay);
+      }
+      if (!session || session.choice === null || this.route().view !== 'play' || this.restartPending() || this.imagePreview()) return;
+      const remaining = untracked(this.untilNext);
+      const deadline = performance.now() + remaining;
       const ticker = window.setInterval(() => {
         this.untilNext.set(Math.max(0, deadline - performance.now()));
       }, 75);
       const advance = window.setTimeout(() => {
-        if (this.session() === session && this.route().view === 'play' && !this.restartPending()) this.next();
-      }, advanceDelay);
+        if (this.session() === session && this.route().view === 'play' && !this.restartPending() && !this.imagePreview()) this.next();
+      }, remaining);
       onCleanup(() => {
         window.clearInterval(ticker);
         window.clearTimeout(advance);
+        if (this.session() === session) this.untilNext.set(Math.max(0, deadline - performance.now()));
       });
     });
     void this.load();
@@ -178,6 +229,7 @@ export class App {
   @HostListener('window:hashchange')
   protected routeChanged(): void {
     const next = this.readRoute();
+    if (next.view !== 'play' && this.imagePreview()) this.closeImage();
     if (next.view !== this.route().view) {
       this.search.set('');
       this.region.set('');
@@ -190,27 +242,18 @@ export class App {
 
   @HostListener('window:keydown', ['$event'])
   protected keyPressed(event: KeyboardEvent): void {
-    if (event.defaultPrevented || event.repeat || event.altKey || event.ctrlKey || event.metaKey
-        || this.route().view !== 'play' || this.restartPending()
-        || (event.target instanceof HTMLElement && event.target.closest('input, select, textarea, a, [contenteditable]'))) return;
-    const session = this.session();
-    if (!session || !this.round()) return;
-    const key = ['1', '2', '3'].indexOf(event.key);
-    if (key !== -1 && session.choice === null) {
-      event.preventDefault();
-      this.choose(session.options[key]);
-    } else if (event.key === 'Enter' && session.choice !== null
-        && (!(event.target instanceof HTMLElement) || !event.target.closest('button:not(.option)'))) {
-      event.preventDefault();
-      this.next();
-    }
+    if (event.key !== 'Enter' || event.defaultPrevented || event.repeat || event.altKey || event.ctrlKey || event.metaKey
+        || this.route().view !== 'play' || this.restartPending() || this.imagePreview() || this.session()?.choice == null
+        || (event.target instanceof HTMLElement && event.target.closest('button, input, select, textarea, a, [contenteditable]'))) return;
+    event.preventDefault();
+    this.next();
   }
 
   protected choose(id: number): void {
     const session = this.session();
     const round = this.round();
     if (!session || session.choice !== null || !round || !session.options.includes(id)) return;
-    const correct = id === resourceId(round.correct?.url ?? '');
+    const correct = id === round.answer;
     this.save({ ...session, choice: id, answers: [...session.answers, correct] });
     requestAnimationFrame(() => document.getElementById('round-feedback')?.scrollIntoView({ block: 'nearest' }));
   }
@@ -220,8 +263,17 @@ export class App {
     const catalog = this.catalog();
     if (!session || !catalog || session.choice === null) return;
     const index = session.index + 1;
-    this.save({ ...session, index, choice: null, options: optionsFor(catalog, session.ids[index]) });
+    this.save({ ...session, index, choice: null, ...questionFor(catalog, session.ids[index]) });
     this.focusRound();
+  }
+
+  protected openImage(path: string, alt: string): void {
+    this.imagePreview.set({ path, alt });
+    this.previewDialog().nativeElement.showModal();
+  }
+
+  protected closeImage(): void {
+    this.previewDialog().nativeElement.close();
   }
 
   protected restart(): void {
@@ -260,7 +312,10 @@ export class App {
 
   protected portrait(id: number): string | null {
     const art = this.catalog()?.art.portraits[id];
-    return art?.kind === 'photo' && !this.missingImages().has(art.path) ? art.path : null;
+    if (art?.kind !== 'photo') return null;
+    const missing = this.missingImages();
+    if (art.croppedPath && !missing.has(art.croppedPath)) return art.croppedPath;
+    return missing.has(art.path) ? null : art.path;
   }
 
   protected sigil(id: number) {
@@ -277,13 +332,14 @@ export class App {
     const catalog = this.catalog();
     const session = this.session();
     if (!catalog || !session || session.ids[session.index] !== id) return;
+    if (path !== catalog.art.portraits[id]?.path) return;
     this.catalog.set({ ...catalog, portraitIds: catalog.portraitIds.filter((character) => character !== id) });
     if (session.choice !== null) {
       this.next();
       return;
     }
     const ids = session.ids.filter((character) => character !== id);
-    this.save({ ...session, ids, options: optionsFor(catalog, ids[session.index]) });
+    this.save({ ...session, ids, ...questionFor(catalog, ids[session.index]) });
   }
 
   protected houseLinks(id: number): House[] {

@@ -1,9 +1,15 @@
 import { Catalog, Character, characterName, houseLabel, resourceId } from './catalog';
 
-export interface Session {
+type RoundKind = 'characterToHouse' | 'houseToCharacter' | 'characterToCharacter';
+type Question = {
+  kind: RoundKind;
+  options: number[];
+  relation?: { label: string; answer: number };
+};
+
+export interface Session extends Question {
   ids: number[];
   index: number;
-  options: number[];
   answers: boolean[];
   choice: number | null;
 }
@@ -29,6 +35,16 @@ export function quizName(character: Character, families: readonly string[]): str
     return name.slice(0, parts[start].index).trimEnd();
   }
   return name;
+}
+
+export function relationshipFamilies(catalog: Catalog, subject: Character, options: readonly number[]): readonly string[] {
+  const family = catalog.houseFamilyNames.find((name) => quizName(subject, [name]) !== characterName(subject));
+  const shared = family && options.some((id) => {
+    const character = catalog.charactersById.get(id);
+    return character && quizName(character, [family]) !== characterName(character);
+  });
+  // Hide surnames uniformly so a missing surname does not identify a relative.
+  return shared ? catalog.houseFamilyNames : [];
 }
 
 export function shuffle<T>(items: readonly T[]): T[] {
@@ -84,22 +100,70 @@ function unavailableDistractors(catalog: Catalog, members: Set<number>): Set<num
   return excluded;
 }
 
-function allowedOptions(catalog: Catalog, characterId: number, options: number[]): boolean {
+function isCharacterDistractor(catalog: Catalog, candidate: number, houseId: number): boolean {
+  if (!catalog.portraitIds.includes(candidate) || directHouseFor(catalog, candidate) === undefined) return false;
+  const family = normalize(houseLabel(catalog.housesById.get(houseId)!)[0]);
+  for (const linked of catalog.memberships.get(candidate) ?? []) {
+    if (linked === houseId || catalog.cadetFamily.get(linked)?.has(houseId) || overlordsOf(catalog, linked).has(houseId)
+        || normalize(houseLabel(catalog.housesById.get(linked)!)[0]) === family) return false;
+  }
+  return true;
+}
+
+function characterOptionName(catalog: Catalog, id: number): string {
+  return normalize(quizName(catalog.charactersById.get(id)!, catalog.houseFamilyNames));
+}
+
+function relationshipOptions(catalog: Catalog, characterId: number): Question | null {
+  const relationships = catalog.characterRelations.get(characterId) ?? [];
+  const related = new Set(relationships.map(({ character }) => resourceId(character.url)));
+  const photos = new Set(catalog.photoIds);
+  const subjectName = characterOptionName(catalog, characterId);
+  const match = shuffle(relationships).find(({ character }) => photos.has(resourceId(character.url))
+    && characterOptionName(catalog, resourceId(character.url)) !== subjectName);
+  if (!match) return null;
+  const answer = resourceId(match.character.url);
+  const choices = [answer];
+  const names = new Set([characterOptionName(catalog, answer), subjectName]);
+  for (const id of shuffle(catalog.photoIds)) {
+    if (id === characterId || related.has(id)) continue;
+    const name = characterOptionName(catalog, id);
+    if (names.has(name)) continue;
+    names.add(name);
+    choices.push(id);
+    if (choices.length === 3) return { kind: 'characterToCharacter', options: shuffle(choices), relation: { label: match.label, answer } };
+  }
+  return null;
+}
+
+function allowedOptions(catalog: Catalog, characterId: number, { kind, options, relation }: Question): boolean {
+  if (options.length !== 3 || new Set(options).size !== 3) return false;
+  if (kind === 'characterToCharacter') {
+    const links = catalog.characterRelations.get(characterId) ?? [];
+    const related = new Set(links.map(({ character }) => resourceId(character.url)));
+    return !!relation && options.includes(relation.answer)
+      && links.some((link) => link.label === relation.label && resourceId(link.character.url) === relation.answer)
+      && options.every((id) => catalog.photoIds.includes(id) && id !== characterId && (id === relation.answer || !related.has(id)))
+      && new Set([...options, characterId].map((id) => characterOptionName(catalog, id))).size === 4;
+  }
+  const houseId = directHouseFor(catalog, characterId);
+  if (houseId === undefined) return false;
+  if (kind === 'houseToCharacter') {
+    return options.includes(characterId)
+      && options.every((id) => id === characterId || isCharacterDistractor(catalog, id, houseId))
+      && new Set(options.map((id) => characterOptionName(catalog, id))).size === 3;
+  }
   const members = catalog.memberships.get(characterId);
-  const answer = directHouseFor(catalog, characterId);
-  if (!members || answer === undefined || options.length !== 3
-      || new Set(options).size !== 3 || !options.includes(answer)) return false;
+  if (!members || !options.includes(houseId)) return false;
   const excluded = unavailableDistractors(catalog, members);
   const families = options.map((id) => catalog.housesById.get(id));
-  return families.every((house, index) => house && (options[index] === answer || !excluded.has(options[index])))
+  return families.every((house, index) => house && (options[index] === houseId || !excluded.has(options[index])))
     && new Set(families.map((house) => normalize(houseLabel(house!)[0]))).size === 3;
 }
 
-export function optionsFor(catalog: Catalog, characterId: number | undefined): number[] {
-  if (characterId === undefined) return [];
+function houseOptions(catalog: Catalog, characterId: number, answer: number): number[] {
   const members = catalog.memberships.get(characterId);
-  const answer = directHouseFor(catalog, characterId);
-  if (!members || answer === undefined) return [];
+  if (!members) return [];
   const excluded = unavailableDistractors(catalog, members);
   const others = shuffle(catalog.houses.map((house) => resourceId(house.url))).filter((id) => !catalog.art.sigils[id]);
   const choices = [answer];
@@ -115,6 +179,35 @@ export function optionsFor(catalog: Catalog, characterId: number | undefined): n
   return shuffle(choices);
 }
 
+export function questionFor(catalog: Catalog, characterId: number | undefined): Question {
+  const houseId = characterId === undefined ? undefined : directHouseFor(catalog, characterId);
+  if (characterId === undefined || houseId === undefined) return { kind: 'characterToHouse', options: [], relation: undefined };
+  const roll = Math.random();
+  if (roll < 1 / 3) {
+    const question = relationshipOptions(catalog, characterId);
+    if (question) return question;
+  }
+  if (roll < 2 / 3) {
+    const choices = [characterId];
+    const names = new Set([characterOptionName(catalog, characterId)]);
+    for (const id of shuffle(catalog.portraitIds)) {
+      if (!isCharacterDistractor(catalog, id, houseId)) continue;
+      const name = characterOptionName(catalog, id);
+      if (names.has(name)) continue;
+      names.add(name);
+      choices.push(id);
+      if (choices.length === 3) return { kind: 'houseToCharacter', options: shuffle(choices), relation: undefined };
+    }
+  }
+  return { kind: 'characterToHouse', options: houseOptions(catalog, characterId, houseId), relation: undefined };
+}
+
+export function answerFor(catalog: Catalog, characterId: number, question: Question): number | undefined {
+  if (question.kind === 'houseToCharacter') return characterId;
+  if (question.kind === 'characterToCharacter') return question.relation?.answer;
+  return directHouseFor(catalog, characterId);
+}
+
 function playableCharacters(catalog: Catalog): number[] {
   return catalog.portraitIds.filter((id) => directHouseFor(catalog, id) !== undefined);
 }
@@ -122,13 +215,13 @@ function playableCharacters(catalog: Catalog): number[] {
 export function newSession(catalog: Catalog, opening = false): Session {
   const ids = shuffle(playableCharacters(catalog));
   const first = 1303;
-  const initialOptions = [362, 378, 229];
-  if (opening && ids.includes(first) && allowedOptions(catalog, first, initialOptions)) {
+  const initial: Question = { kind: 'characterToHouse', options: [362, 378, 229] };
+  if (opening && ids.includes(first) && allowedOptions(catalog, first, initial)) {
     ids.splice(ids.indexOf(first), 1);
     ids.unshift(first);
-    return { ids, index: 0, options: initialOptions, answers: [], choice: null };
+    return { ids, index: 0, ...initial, answers: [], choice: null };
   }
-  return { ids, index: 0, options: optionsFor(catalog, ids[0]), answers: [], choice: null };
+  return { ids, index: 0, ...questionFor(catalog, ids[0]), answers: [], choice: null };
 }
 
 export function restoreSession(value: unknown, catalog: Catalog): Session | null {
@@ -142,22 +235,27 @@ export function restoreSession(value: unknown, catalog: Catalog): Session | null
         || !Array.isArray(session.options)) return null;
     if (session.choice !== null && (!Number.isInteger(session.choice)
         || !session.ids[session.index] || !session.options.includes(session.choice))) return null;
+    const savedKind = (value as { kind?: string }).kind;
+    const kind = savedKind === 'house' || savedKind === undefined ? 'characterToHouse'
+      : savedKind === 'character' ? 'houseToCharacter' : savedKind;
+    if (kind !== 'characterToHouse' && kind !== 'houseToCharacter' && kind !== 'characterToCharacter') return null;
 
     const pool = new Set(playableCharacters(catalog));
     const seen = new Set(session.ids);
     const ids = [...session.ids.filter((id) => pool.has(id)), ...shuffle([...pool].filter((id) => !seen.has(id)))];
     const answers = session.answers.filter((_, index) => pool.has(session.ids[index]));
     const currentId = session.ids[session.index];
-    if (pool.has(currentId) && allowedOptions(catalog, currentId, session.options)) {
-      const correct = session.choice === directHouseFor(catalog, currentId);
+    const question: Question = { ...session, kind };
+    if (pool.has(currentId) && allowedOptions(catalog, currentId, question)) {
+      const correct = session.choice === answerFor(catalog, currentId, question);
       if (session.choice !== null && session.answers[session.index] !== correct) return null;
-      return { ...session, ids, answers, index: answers.length - Number(session.choice !== null) };
+      return { ...session, kind, ids, answers, index: answers.length - Number(session.choice !== null) };
     }
 
     // Replay the current round if it was saved with outdated choices.
     if (pool.has(currentId) && session.choice !== null) answers.pop();
     const index = answers.length;
-    return { ids, answers, index, choice: null, options: optionsFor(catalog, ids[index]) };
+    return { ids, answers, index, choice: null, ...questionFor(catalog, ids[index]) };
   } catch {
     return null;
   }

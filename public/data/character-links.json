@@ -1,0 +1,1671 @@
+{
+  "sources": {
+    "tv": "https://github.com/jeffreylancaster/game-of-thrones/blob/master/data/characters.json",
+    "genealogy": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/data.json",
+    "syrio": "https://awoiaf.westeros.org/index.php/Syrio_Forel",
+    "tutors": "https://awoiaf.westeros.org/index.php/Tutor",
+    "mordane": "https://awoiaf.westeros.org/index.php/Mordane",
+    "criston": "https://awoiaf.westeros.org/index.php/Criston_Cole",
+    "dragonCast": "https://www.sky.com/watch/house-of-the-dragon/cast-and-characters",
+    "dragonPress": "https://press.wbd.com/gb/bio/house-dragon-character-descriptions?language_content_entity=en",
+    "dragonPress2": "https://press.wbd.com/us/na/bio/house-dragon-s2-character-descriptions",
+    "sworn": "https://awoiaf.westeros.org/index.php/Sworn_swords",
+    "queensguard": "https://awoiaf.westeros.org/index.php/Queensguard",
+    "kingsguard": "https://awoiaf.westeros.org/index.php/Kingsguard",
+    "smallCouncil": "https://awoiaf.westeros.org/index.php/Small_council",
+    "ashford": "https://awoiaf.westeros.org/index.php/Tourney_of_Ashford",
+    "raymun": "https://awoiaf.westeros.org/index.php/Raymun_Fossoway",
+    "baelor": "https://awoiaf.westeros.org/index.php/Baelor_Breakspear",
+    "ardaeron": "https://awoiaf.westeros.org/index.php/Daeron_Targaryen_(son_of_Maekar_I)",
+    "plummer": "https://awoiaf.westeros.org/index.php/Plummer",
+    "guardians": "https://awoiaf.westeros.org/index.php/Osha",
+    "hodor": "https://awoiaf.westeros.org/index.php/Hodor",
+    "nan": "https://awoiaf.westeros.org/index.php/Old_Nan",
+    "cousins": "https://awoiaf.westeros.org/index.php/House_Mormont",
+    "lorch": "https://awoiaf.westeros.org/index.php/Amory_Lorch",
+    "payne": "https://awoiaf.westeros.org/index.php/A_Clash_of_Kings-Appendix",
+    "tickler": "https://awoiaf.westeros.org/index.php/Tickler",
+    "illyrio": "https://awoiaf.westeros.org/index.php/Illyrio_Mopatis",
+    "handmaids": "https://awoiaf.westeros.org/index.php/Handmaid",
+    "rakharo": "https://awoiaf.westeros.org/index.php/Rakharo",
+    "saan": "https://awoiaf.westeros.org/index.php/Salla_Saan",
+    "baelish": "https://awoiaf.westeros.org/index.php/House_Baelish_of_Harrenhal",
+    "bronn": "https://awoiaf.westeros.org/index.php/Bronn",
+    "beric": "https://awoiaf.westeros.org/index.php/Beric_Dondarrion",
+    "jeyne": "https://awoiaf.westeros.org/index.php/Jeyne_Arryn",
+    "rhaena": "https://awoiaf.westeros.org/index.php/Rhaena_Targaryen_(daughter_of_Daemon)",
+    "lonmouth": "https://awoiaf.westeros.org/index.php/Joffrey_Lonmouth",
+    "qarl": "https://awoiaf.westeros.org/index.php/Qarl_Correy",
+    "rickardThorne": "https://awoiaf.westeros.org/index.php/Rickard_Thorne",
+    "simon": "https://awoiaf.westeros.org/index.php/Simon_Staunton",
+    "robett": "https://awoiaf.westeros.org/index.php/Robett_Glover",
+    "dayne": "https://awoiaf.westeros.org/index.php/Arthur_Dayne",
+    "alliser": "https://awoiaf.westeros.org/index.php/Alliser_Thorne",
+    "daeron": "https://awoiaf.westeros.org/index.php/Daeron_Targaryen_(son_of_Viserys_I)",
+    "manfred": "https://awoiaf.westeros.org/index.php/Manfred_Dondarrion",
+    "medgar": "https://awoiaf.westeros.org/index.php/Medgar_Tully",
+    "cregan": "https://awoiaf.westeros.org/index.php/House_Stark"
+  },
+  "links": [
+    {
+      "kind": "parent",
+      "fromId": 62,
+      "toId": 1303,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 62,
+      "toId": 867,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 62,
+      "toId": 1079,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 142,
+      "toId": 62,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 529,
+      "toId": 62,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1166,
+      "toId": 326,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 339,
+      "toId": 148,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 232,
+      "toId": 148,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 148,
+      "toId": 1880,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 148,
+      "toId": 957,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 148,
+      "toId": 208,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 148,
+      "toId": 891,
+      "source": "tv"
+    },
+    {
+      "kind": "protects",
+      "fromId": 782,
+      "toId": 148,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 12,
+      "toId": 150,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 12,
+      "toId": 1022,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 168,
+      "toId": 1303,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 887,
+      "toId": 181,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 181,
+      "toId": 211,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 181,
+      "toId": 1650,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 181,
+      "toId": 339,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1093,
+      "toId": 1090,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 211,
+      "toId": 339,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 339,
+      "toId": 208,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 232,
+      "toId": 208,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 208,
+      "toId": 1880,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 208,
+      "toId": 957,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 208,
+      "toId": 891,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 216,
+      "toId": 862,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 216,
+      "toId": 232,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 216,
+      "toId": 957,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 216,
+      "toId": 208,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 827,
+      "toId": 216,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 503,
+      "toId": 232,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 232,
+      "toId": 1880,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 232,
+      "toId": 957,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 232,
+      "toId": 891,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 232,
+      "toId": 688,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 232,
+      "toId": 346,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 27,
+      "toId": 238,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 238,
+      "toId": 565,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 238,
+      "toId": 775,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 238,
+      "toId": 1029,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 238,
+      "toId": 529,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 238,
+      "toId": 1052,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1298,
+      "toId": 1303,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 869,
+      "toId": 1303,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1303,
+      "toId": 1873,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 867,
+      "toId": 1303,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 1079,
+      "toId": 1303,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1445,
+      "toId": 1303,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1560,
+      "toId": 1303,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1709,
+      "toId": 1303,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1052,
+      "toId": 1303,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1319,
+      "toId": 1683,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1319,
+      "toId": 1963,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1319,
+      "toId": 583,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 850,
+      "toId": 313,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 313,
+      "toId": 954,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 313,
+      "toId": 1008,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 326,
+      "toId": 1043,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 326,
+      "toId": 361,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 326,
+      "toId": 1770,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 887,
+      "toId": 339,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 339,
+      "toId": 1880,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 339,
+      "toId": 957,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 339,
+      "toId": 891,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 339,
+      "toId": 1650,
+      "source": "tv"
+    },
+    {
+      "kind": "protects",
+      "fromId": 339,
+      "toId": 583,
+      "source": "tv"
+    },
+    {
+      "kind": "protects",
+      "fromId": 572,
+      "toId": 339,
+      "source": "tv"
+    },
+    {
+      "kind": "ally",
+      "fromId": 339,
+      "toId": 506,
+      "source": "tv"
+    },
+    {
+      "kind": "ally",
+      "fromId": 339,
+      "toId": 901,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 346,
+      "toId": 688,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 364,
+      "toId": 2041,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 361,
+      "toId": 1770,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1442,
+      "toId": 27,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1442,
+      "toId": 238,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 506,
+      "toId": 571,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 506,
+      "toId": 735,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 27,
+      "toId": 529,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 529,
+      "toId": 565,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 529,
+      "toId": 775,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 529,
+      "toId": 1029,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 529,
+      "toId": 1052,
+      "source": "tv"
+    },
+    {
+      "kind": "protects",
+      "fromId": 529,
+      "toId": 62,
+      "source": "tv"
+    },
+    {
+      "kind": "protects",
+      "fromId": 529,
+      "toId": 901,
+      "source": "tv"
+    },
+    {
+      "kind": "protects",
+      "fromId": 529,
+      "toId": 565,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 547,
+      "toId": 1560,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 565,
+      "toId": 775,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 571,
+      "toId": 735,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 867,
+      "toId": 583,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1650,
+      "toId": 583,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 595,
+      "toId": 339,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 605,
+      "toId": 613,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 605,
+      "toId": 725,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 605,
+      "toId": 1116,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 27,
+      "toId": 605,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 613,
+      "toId": 725,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 613,
+      "toId": 1116,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 691,
+      "toId": 640,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 16,
+      "toId": 640,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1093,
+      "toId": 649,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 691,
+      "toId": 16,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 725,
+      "toId": 1116,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 901,
+      "toId": 775,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 775,
+      "toId": 1029,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1770,
+      "toId": 1766,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1770,
+      "toId": 1768,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1770,
+      "toId": 2041,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 784,
+      "toId": 691,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 827,
+      "toId": 1052,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 827,
+      "toId": 208,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1848,
+      "toId": 238,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 933,
+      "toId": 849,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 850,
+      "toId": 954,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 850,
+      "toId": 1008,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 862,
+      "toId": 901,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 862,
+      "toId": 1963,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 869,
+      "toId": 867,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 867,
+      "toId": 876,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 867,
+      "toId": 1079,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 869,
+      "toId": 1079,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 583,
+      "toId": 876,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 891,
+      "toId": 1880,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 891,
+      "toId": 957,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 957,
+      "toId": 1880,
+      "source": "tv"
+    },
+    {
+      "kind": "ally",
+      "fromId": 27,
+      "toId": 901,
+      "source": "tv"
+    },
+    {
+      "kind": "serves",
+      "fromId": 912,
+      "toId": 339,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1093,
+      "toId": 937,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1093,
+      "toId": 1916,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 954,
+      "toId": 1008,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 955,
+      "toId": 1442,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1963,
+      "toId": 975,
+      "source": "tv"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 150,
+      "toId": 1022,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 27,
+      "toId": 1052,
+      "source": "tv"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1131,
+      "toId": 1104,
+      "source": "tv"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 49,
+      "toId": 1076,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 76,
+      "toId": 1076,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 39,
+      "toId": 488,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 611,
+      "toId": 874,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 269,
+      "toId": 610,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 269,
+      "toId": 874,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 269,
+      "toId": 878,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 91,
+      "toId": 154,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 161,
+      "toId": 546,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 361,
+      "toId": 867,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 867,
+      "toId": 1650,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 346,
+      "toId": 937,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 16,
+      "toId": 862,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 16,
+      "toId": 565,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 16,
+      "toId": 1029,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 957,
+      "toId": 1052,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 775,
+      "toId": 1043,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 57,
+      "toId": 1079,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 110,
+      "toId": 1079,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 109,
+      "toId": 269,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1884,
+      "toId": 49,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 253,
+      "toId": 610,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 253,
+      "toId": 611,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 808,
+      "toId": 76,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1076,
+      "toId": 874,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 49,
+      "toId": 874,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1076,
+      "toId": 488,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1076,
+      "toId": 55,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 76,
+      "toId": 39,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 76,
+      "toId": 488,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 76,
+      "toId": 55,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 488,
+      "toId": 1528,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 488,
+      "toId": 1527,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 488,
+      "toId": 696,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 684,
+      "toId": 481,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 684,
+      "toId": 618,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 269,
+      "toId": 154,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 610,
+      "toId": 154,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 269,
+      "toId": 40,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 269,
+      "toId": 1077,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 269,
+      "toId": 2071,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 874,
+      "toId": 40,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 874,
+      "toId": 1077,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 874,
+      "toId": 2071,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 274,
+      "toId": 161,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 161,
+      "toId": 1067,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 161,
+      "toId": 729,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 546,
+      "toId": 1067,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 668,
+      "toId": 339,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 503,
+      "toId": 346,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 755,
+      "toId": 346,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 986,
+      "toId": 862,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 230,
+      "toId": 862,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1935,
+      "toId": 975,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 259,
+      "toId": 891,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 27,
+      "toId": 562,
+      "source": "genealogy"
+    },
+    {
+      "kind": "spouse",
+      "fromId": 69,
+      "toId": 691,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1057,
+      "toId": 27,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1057,
+      "toId": 605,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 562,
+      "toId": 238,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 562,
+      "toId": 529,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 562,
+      "toId": 1052,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 691,
+      "toId": 1113,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 691,
+      "toId": 401,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 69,
+      "toId": 640,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 69,
+      "toId": 16,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 66,
+      "toId": 1022,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 326,
+      "toId": 130,
+      "source": "genealogy"
+    },
+    {
+      "kind": "parent",
+      "fromId": 326,
+      "toId": 844,
+      "source": "genealogy"
+    },
+    {
+      "kind": "swordTeacher",
+      "fromId": 1979,
+      "toId": 148,
+      "source": "syrio"
+    },
+    {
+      "kind": "tutor",
+      "fromId": 20,
+      "toId": 148,
+      "source": "mordane"
+    },
+    {
+      "kind": "tutor",
+      "fromId": 20,
+      "toId": 957,
+      "source": "mordane"
+    },
+    {
+      "kind": "tutor",
+      "fromId": 1649,
+      "toId": 208,
+      "source": "tutors"
+    },
+    {
+      "kind": "protects",
+      "fromId": 2,
+      "toId": 208,
+      "source": "hodor"
+    },
+    {
+      "kind": "nursed",
+      "fromId": 1749,
+      "toId": 208,
+      "source": "nan"
+    },
+    {
+      "kind": "protects",
+      "fromId": 1787,
+      "toId": 891,
+      "source": "guardians"
+    },
+    {
+      "kind": "protects",
+      "fromId": 1787,
+      "toId": 208,
+      "source": "guardians"
+    },
+    {
+      "kind": "swordTeacher",
+      "fromId": 1511,
+      "toId": 55,
+      "source": "criston"
+    },
+    {
+      "kind": "protects",
+      "fromId": 1511,
+      "toId": 76,
+      "source": "criston"
+    },
+    {
+      "kind": "protects",
+      "fromId": 481,
+      "toId": 874,
+      "source": "criston"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 33,
+      "toId": 91,
+      "source": "dragonPress2"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 76,
+      "toId": 449,
+      "source": "dragonPress2"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 538,
+      "toId": 1050,
+      "source": "dragonPress"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 253,
+      "toId": 1066,
+      "source": "dragonPress"
+    },
+    {
+      "kind": "protects",
+      "fromId": 479,
+      "toId": 874,
+      "source": "dragonCast"
+    },
+    {
+      "kind": "partner",
+      "fromId": 567,
+      "toId": 611,
+      "source": "lonmouth"
+    },
+    {
+      "kind": "partner",
+      "fromId": 1833,
+      "toId": 611,
+      "source": "qarl"
+    },
+    {
+      "kind": "protects",
+      "fromId": 646,
+      "toId": 874,
+      "source": "queensguard"
+    },
+    {
+      "kind": "protects",
+      "fromId": 987,
+      "toId": 874,
+      "source": "queensguard"
+    },
+    {
+      "kind": "protects",
+      "fromId": 888,
+      "toId": 696,
+      "source": "rickardThorne"
+    },
+    {
+      "kind": "serves",
+      "fromId": 543,
+      "toId": 1076,
+      "source": "smallCouncil"
+    },
+    {
+      "kind": "serves",
+      "fromId": 671,
+      "toId": 1076,
+      "source": "smallCouncil"
+    },
+    {
+      "kind": "handOf",
+      "fromId": 684,
+      "toId": 1076,
+      "source": "smallCouncil"
+    },
+    {
+      "kind": "protects",
+      "fromId": 945,
+      "toId": 526,
+      "source": "kingsguard"
+    },
+    {
+      "kind": "advisorOf",
+      "fromId": 982,
+      "toId": 874,
+      "source": "simon"
+    },
+    {
+      "kind": "handOf",
+      "fromId": 1319,
+      "toId": 1963,
+      "source": "smallCouncil"
+    },
+    {
+      "kind": "serves",
+      "fromId": 115,
+      "toId": 27,
+      "source": "lorch"
+    },
+    {
+      "kind": "serves",
+      "fromId": 521,
+      "toId": 565,
+      "source": "payne"
+    },
+    {
+      "kind": "serves",
+      "fromId": 533,
+      "toId": 565,
+      "source": "payne"
+    },
+    {
+      "kind": "protects",
+      "fromId": 701,
+      "toId": 565,
+      "source": "kingsguard"
+    },
+    {
+      "kind": "protects",
+      "fromId": 752,
+      "toId": 565,
+      "source": "kingsguard"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1994,
+      "toId": 1442,
+      "source": "tickler"
+    },
+    {
+      "kind": "protects",
+      "fromId": 216,
+      "toId": 232,
+      "source": "sworn"
+    },
+    {
+      "kind": "championOf",
+      "fromId": 217,
+      "toId": 1052,
+      "source": "bronn"
+    },
+    {
+      "kind": "sentBy",
+      "fromId": 190,
+      "toId": 339,
+      "source": "beric"
+    },
+    {
+      "kind": "serves",
+      "fromId": 325,
+      "toId": 823,
+      "source": "baelish"
+    },
+    {
+      "kind": "advisorOf",
+      "fromId": 823,
+      "toId": 901,
+      "source": "baelish"
+    },
+    {
+      "kind": "protects",
+      "fromId": 142,
+      "toId": 1650,
+      "source": "dayne"
+    },
+    {
+      "kind": "cousin",
+      "fromId": 667,
+      "toId": 1560,
+      "source": "cousins"
+    },
+    {
+      "kind": "sibling",
+      "fromId": 58,
+      "toId": 276,
+      "source": "ardaeron"
+    },
+    {
+      "kind": "parent",
+      "fromId": 695,
+      "toId": 58,
+      "source": "ardaeron"
+    },
+    {
+      "kind": "parent",
+      "fromId": 695,
+      "toId": 276,
+      "source": "ardaeron"
+    },
+    {
+      "kind": "squireOf",
+      "fromId": 853,
+      "toId": 988,
+      "source": "raymun"
+    },
+    {
+      "kind": "foughtAlongside",
+      "fromId": 513,
+      "toId": 679,
+      "source": "ashford"
+    },
+    {
+      "kind": "foughtAlongside",
+      "fromId": 514,
+      "toId": 679,
+      "source": "ashford"
+    },
+    {
+      "kind": "foughtAlongside",
+      "fromId": 910,
+      "toId": 853,
+      "source": "ashford"
+    },
+    {
+      "kind": "foughtAlongside",
+      "fromId": 679,
+      "toId": 329,
+      "source": "ashford"
+    },
+    {
+      "kind": "foughtAlongside",
+      "fromId": 988,
+      "toId": 58,
+      "source": "ashford"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1812,
+      "toId": 641,
+      "source": "plummer"
+    },
+    {
+      "kind": "hosted",
+      "fromId": 1520,
+      "toId": 1303,
+      "source": "illyrio"
+    },
+    {
+      "kind": "hosted",
+      "fromId": 1520,
+      "toId": 1079,
+      "source": "illyrio"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1340,
+      "toId": 1303,
+      "source": "handmaids"
+    },
+    {
+      "kind": "serves",
+      "fromId": 1523,
+      "toId": 1303,
+      "source": "handmaids"
+    },
+    {
+      "kind": "protects",
+      "fromId": 1856,
+      "toId": 1303,
+      "source": "rakharo"
+    },
+    {
+      "kind": "ally",
+      "fromId": 1925,
+      "toId": 1963,
+      "source": "saan"
+    },
+    {
+      "kind": "hosted",
+      "fromId": 548,
+      "toId": 871,
+      "source": "rhaena"
+    },
+    {
+      "kind": "serves",
+      "fromId": 903,
+      "toId": 1880,
+      "source": "robett"
+    },
+    {
+      "kind": "swordTeacher",
+      "fromId": 79,
+      "toId": 583,
+      "source": "alliser"
+    },
+    {
+      "kind": "friend",
+      "fromId": 142,
+      "toId": 867,
+      "source": "dayne"
+    },
+    {
+      "kind": "parent",
+      "fromId": 1076,
+      "toId": 275,
+      "source": "daeron"
+    },
+    {
+      "kind": "parent",
+      "fromId": 76,
+      "toId": 275,
+      "source": "daeron"
+    },
+    {
+      "kind": "serves",
+      "fromId": 888,
+      "toId": 39,
+      "source": "rickardThorne"
+    },
+    {
+      "kind": "ally",
+      "fromId": 259,
+      "toId": 874,
+      "source": "cregan"
+    },
+    {
+      "kind": "joustedWith",
+      "fromId": 733,
+      "toId": 514,
+      "source": "medgar"
+    },
+    {
+      "kind": "refusedToVouch",
+      "fromId": 702,
+      "toId": 329,
+      "source": "manfred"
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { characterRelations, SupplementalRelations } from './character-relations';
 import { buildHouseRelations } from './house-relations';
 
 export interface Character {
@@ -38,6 +39,7 @@ export interface ArtIndex {
   portraits: Record<number, Artwork & {
     kind: 'photo' | 'illustration';
     photoContext?: 'in-character' | 'cast';
+    croppedPath?: string;
   }>;
   sigils: Record<number, Artwork>;
 }
@@ -93,7 +95,7 @@ export const resourceId = (url: string): number => Number(url.match(/\/(\d+)\/?$
 export const characterName = (character: Character): string => character.name || character.aliases.find(Boolean) || 'Unnamed character';
 
 export function houseLabel(house: House): [string, string] {
-  const name = house.name.trim().replace(/^House\s+/i, '').replace(/\s+/g, ' ');
+  const name = house.name.trim().replace(/^House\s+(?:of\s+)?/i, '').replace(/\s+/g, ' ');
   const split = name.match(/^(.+?) of (.+)$/i);
   return split ? [split[1], split[2]] : [name, ''];
 }
@@ -109,9 +111,9 @@ export async function loadCatalog() {
     return response.json() as Promise<T>;
   }
 
-  const [characters, houses, art, audit, regionMap] = await Promise.all([
+  const [characters, houses, art, audit, regionMap, supplemental] = await Promise.all([
     get<Character[]>('characters'), get<House[]>('houses'), get<ArtIndex>('artwork'), get<Audit>('audit'),
-    get<RegionMap>('region-map'),
+    get<RegionMap>('region-map'), get<SupplementalRelations>('character-links'),
   ]);
   const charactersById = indexById(characters);
   const housesById = indexById(houses);
@@ -137,6 +139,9 @@ export async function loadCatalog() {
     charactersById,
     housesById,
     memberships,
+    characterRelations: characterRelations(charactersById, audit, supplemental),
+    photoIds: characters.map((character) => resourceId(character.url)).filter((id) => art.portraits[id]?.kind === 'photo'),
+    houseFamilyNames: [...new Set(houses.map((house) => houseLabel(house)[0]))].sort((a, b) => b.length - a.length),
     art,
     audit,
     regionMap,

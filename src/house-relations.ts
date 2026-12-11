@@ -68,5 +68,5 @@ export function buildHouseRelations(houses: Map<number, House>, audit: Audit) {
       for (const child of children) link(houseParents, child, parent);
     }
   }
-  return { cadetFamily, houseParents, trees };
+  return { cadetFamily, houseParents, vassals: overlord, trees };
 }
