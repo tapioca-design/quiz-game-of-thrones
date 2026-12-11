@@ -1,0 +1,408 @@
+<svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="crest" viewBox="0 0 32 36">
+      <path d="M16 2 29 7v10c0 8-5 13-13 17C8 30 3 25 3 17V7z"/>
+      <path d="m9 12 2 8h10l2-8-4 3-3-5-3 5zm2 11h10"/>
+    </symbol>
+    <symbol id="shield" viewBox="0 0 24 24">
+      <path d="M12 22s7-3.4 7-10V5l-7-3-7 3v7c0 6.6 7 10 7 10z"/>
+    </symbol>
+    <symbol id="restart" viewBox="0 0 24 24">
+      <path d="M3 11a9 9 0 1 1 2.5 7M3 5v6h6"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M4 12h15m-6-6 6 6-6 6"/>
+    </symbol>
+    <symbol id="chevron" viewBox="0 0 24 24">
+      <path d="m9 6 6 6-6 6"/>
+    </symbol>
+    <symbol id="check" viewBox="0 0 24 24">
+      <path d="m5 12 5 5L20 7"/>
+    </symbol>
+    <symbol id="cross" viewBox="0 0 24 24">
+      <path d="m6 6 12 12M18 6 6 18"/>
+    </symbol>
+    <symbol id="search-icon" viewBox="0 0 24 24">
+      <circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/>
+    </symbol>
+    <symbol id="portrait-icon" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="3.5"/><path d="M5 20v-1a7 7 0 0 1 14 0v1z"/>
+    </symbol>
+    <symbol id="external" viewBox="0 0 24 24">
+      <path d="M13 5h6v6m0-6-8 8m6 0v6H5V7h6"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="wordmark" href="#play" aria-label="Banners of Westeros home">
+      <svg class="wordmark-crest"><use href="#crest"/></svg>
+      <span>Banners <i>of</i> Westeros</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#play" [attr.aria-current]="route().view === 'play' ? 'page' : null">Play</a>
+      <a href="#characters" [attr.aria-current]="route().view === 'characters' ? 'page' : null">Characters</a>
+      <a href="#houses" [attr.aria-current]="route().view === 'houses' ? 'page' : null">Houses</a>
+    </nav>
+    <a class="top-audit" href="#audit" [attr.aria-current]="route().view === 'audit' ? 'page' : null">Data audit <svg class="icon"><use href="#chevron"/></svg></a>
+  </div>
+</header>
+
+<main class="container">
+  @if (catalog(); as data) {
+    @switch (route().view) {
+      @case ('play') {
+        <section class="intro play-intro">
+          <div>
+            <p class="eyebrow">A Game of Thrones quiz</p>
+            <h1>Guess the House</h1>
+            <p class="intro-copy">Match each character to one of their sworn houses.</p>
+          </div>
+          <div class="mode-field">
+            <label for="deck">Character pool</label>
+            <select id="deck" [value]="mode()" (change)="switchMode($any($event.target).value)">
+              <option value="portraits">With portraits · {{ format.format(data.portraitIds.length) }}</option>
+              <option value="all">All with a house · {{ format.format(data.linkedIds.length) }}</option>
+            </select>
+          </div>
+        </section>
+        @if (session(); as game) {
+          @if (round(); as current) {
+            <section class="quiz" aria-label="House quiz">
+              <div class="scorebar">
+                <div class="score-metric">
+                  <span class="eyebrow">Round</span>
+                  <span class="score-value">{{ game.index + 1 }} <span class="score-total">/ {{ format.format(game.ids.length) }}</span></span>
+                </div>
+                <div class="score-track">
+                  <div class="progress" role="progressbar" aria-label="Rounds answered" [attr.aria-valuenow]="score().answered" [attr.aria-valuemax]="game.ids.length">
+                    <span [style.width.%]="score().progress"></span>
+                  </div>
+                </div>
+                <div class="score-metric score-accuracy" aria-live="polite">
+                  <span class="eyebrow">Success</span>
+                  <span class="score-value">{{ score().percentage === null ? '—' : score().percentage + '%' }}</span>
+                </div>
+              </div>
+              <div class="round-frame">
+                <div class="character-panel" [class.illustrated]="data.art.portraits[current.id]?.kind === 'illustration'" [class.unpictured]="!portrait(current.id)">
+                  @if (portrait(current.id); as path) {
+                    <img class="character-image" [src]="path" [alt]="'Portrait of ' + nameOf(current.character)" (error)="imageFailed(path)">
+                  } @else {
+                    <div class="portrait-placeholder">
+                      <svg class="icon"><use href="#portrait-icon"/></svg>
+                      <span>Portrait unavailable</span>
+                    </div>
+                  }
+                  <div class="portrait-inset"></div>
+                  <div class="character-caption">
+                    <span class="eyebrow">The character</span>
+                    <h2>{{ nameOf(current.character) }}</h2>
+                    @if (data.ambiguousNames.has(current.id)) {
+                      <p>{{ current.character.born || (current.character.playedBy.length ? current.character.playedBy[0] : 'Record #' + current.id) }}</p>
+                    }
+                  </div>
+                </div>
+                <div class="answers-panel">
+                  <h2 id="round-heading" tabindex="-1">Choose a house</h2>
+                  <div class="options">
+                    @for (house of current.houses; track house.url; let index = $index) {
+                      @let id = idOf(house.url);
+                      @let revealed = game.choice !== null;
+                      @let right = revealed && house.url === current.correct?.url;
+                      @let wrong = revealed && game.choice === id && !right;
+                      <button type="button" class="option" [class.right]="right" [class.wrong]="wrong"
+                        [class.dimmed]="revealed && !right && !wrong" [attr.aria-disabled]="revealed"
+                        (click)="choose(id)">
+                        <span class="option-number" aria-hidden="true">{{ index + 1 }}</span>
+                        <span class="option-sigil">
+                          @if (sigil(id); as crestPath) {
+                            <img [src]="crestPath" alt="" (error)="imageFailed(crestPath)">
+                          } @else {
+                            <svg class="icon" aria-hidden="true"><use href="#shield"/></svg>
+                          }
+                        </span>
+                        <span class="option-copy">
+                          <strong>{{ houseLabel(house)[0] }}</strong>
+                          @if (houseLabel(house)[1]) { <span>{{ houseLabel(house)[1] }}</span> }
+                          @else if (house.region) { <span>{{ house.region }}</span> }
+                          @if (!sigil(id)) { <small>{{ house.coatOfArms || 'Blazon unavailable' }}</small> }
+                        </span>
+                        <span class="option-trailing" aria-hidden="true">
+                          @if (right) { <svg class="icon"><use href="#check"/></svg> }
+                          @else if (wrong) { <svg class="icon"><use href="#cross"/></svg> }
+                          @else { <svg class="icon"><use href="#chevron"/></svg> }
+                        </span>
+                        @if (right) { <span class="sr-only">Correct answer</span> }
+                        @if (wrong) { <span class="sr-only">Your guess</span> }
+                      </button>
+                    }
+                  </div>
+                  <div class="round-feedback" aria-live="polite">
+                    @if (game.choice !== null) {
+                      @let correct = game.answers[game.index];
+                      <div class="feedback-copy" [class.good]="correct" [class.bad]="!correct">
+                        <strong>{{ correct ? 'Correct!' : 'Incorrect' }}</strong>
+                        @if (correct) {
+                          <span>{{ score().correct }} of {{ score().answered }} correct</span>
+                        } @else {
+                          <span>{{ current.correct?.name }}</span>
+                        }
+                      </div>
+                      <button class="primary" type="button" (click)="next()">
+                        {{ game.index + 1 === game.ids.length ? 'See results' : 'Next round' }}
+                        <svg class="icon"><use href="#arrow"/></svg>
+                      </button>
+                    } @else {
+                      <span class="key-hint"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> <span>to choose</span></span>
+                    }
+                  </div>
+                </div>
+              </div>
+            </section>
+            <div class="game-tools">
+              <span>{{ score().correct }} correct <span class="middle-dot">·</span> {{ score().answered }} answered</span>
+              @if (restartPending()) {
+                <div class="restart-confirm">
+                  <span>Restart this pool?</span>
+                  <button class="text-button" type="button" (click)="restart()">Restart</button>
+                  <button class="text-button" type="button" (click)="restartPending.set(false)">Cancel</button>
+                </div>
+              } @else {
+                <button class="quiet-button" type="button" (click)="score().answered ? restartPending.set(true) : restart()">
+                  <svg class="icon"><use href="#restart"/></svg> Restart quiz
+                </button>
+              }
+            </div>
+          } @else if (game.ids.length) {
+            <section class="result">
+              <svg class="result-crest"><use href="#crest"/></svg>
+              <h2 id="round-heading" tabindex="-1">Quiz complete</h2>
+              <div class="result-score">{{ score().percentage }}%</div>
+              <p>{{ format.format(score().correct) }} correct guesses out of {{ format.format(game.ids.length) }} rounds</p>
+              <button class="primary" type="button" (click)="restart()"><svg class="icon"><use href="#restart"/></svg> Play again</button>
+            </section>
+          } @else {
+            <section class="result">
+              <h2>No rounds in this pool</h2>
+              <button class="primary" type="button" (click)="switchMode('all')">Try all with a house</button>
+            </section>
+          }
+        }
+      }
+      @case ('characters') {
+        <section class="intro">
+          <p class="eyebrow">The archives</p>
+          <h1>Characters</h1>
+          <p class="intro-copy">{{ format.format(data.characters.length) }} records from An API of Ice and Fire.</p>
+        </section>
+        @if (data.charactersById.get(route().id); as character) {
+          @let id = idOf(character.url);
+          <section class="archive-detail" aria-label="Character details">
+            @if (portrait(id); as path) {
+              <img class="detail-portrait" [src]="path" [alt]="'Portrait of ' + nameOf(character)" (error)="imageFailed(path)">
+            }
+            <div>
+              <p class="eyebrow">Character #{{ id }}</p>
+              <h2>{{ nameOf(character) }}</h2>
+              @if (character.born) { <p>{{ character.born }}</p> }
+              @if (character.aliases.length) { <p><strong>Aliases</strong> {{ character.aliases.join(' · ') }}</p> }
+              @if (character.playedBy.length) { <p><strong>Played by</strong> {{ character.playedBy.join(' · ') }}</p> }
+              <p class="detail-links">
+                <strong>Allegiances</strong>
+                @for (house of houseLinks(id); track house.url) {
+                  <a [href]="'#houses/' + idOf(house.url)">{{ house.name }}</a>
+                } @empty { <span>No house recorded</span> }
+              </p>
+              @if (character.father || character.mother || character.spouse) {
+                <p class="detail-links">
+                  @if (characterRef(character.father); as father) { <a [href]="'#characters/' + idOf(father.url)">Father · {{ nameOf(father) }}</a> }
+                  @if (characterRef(character.mother); as mother) { <a [href]="'#characters/' + idOf(mother.url)">Mother · {{ nameOf(mother) }}</a> }
+                  @if (characterRef(character.spouse); as spouse) { <a [href]="'#characters/' + idOf(spouse.url)">Spouse · {{ nameOf(spouse) }}</a> }
+                </p>
+              }
+              <div class="detail-links">
+                <a [href]="character.url" target="_blank" rel="noopener">API record <svg class="icon"><use href="#external"/></svg></a>
+                @if (data.art.portraits[id]; as art) { <a [href]="art.source" target="_blank" rel="noopener">Portrait source <svg class="icon"><use href="#external"/></svg></a> }
+              </div>
+            </div>
+            <a class="close-detail" href="#characters" aria-label="Close character details"><svg class="icon"><use href="#cross"/></svg></a>
+          </section>
+        }
+        <div class="archive-filters">
+          <label class="search-box">
+            <svg class="icon" aria-hidden="true"><use href="#search-icon"/></svg>
+            <span class="sr-only">Search characters</span>
+            <input type="search" placeholder="Search characters, aliases, or actors" [value]="search()" (input)="searchFor($any($event.target).value)">
+          </label>
+          <span class="match-count" aria-live="polite">{{ format.format(characters().length) }} characters</span>
+        </div>
+        <div class="archive-grid">
+          @for (character of visibleCharacters(); track character.url) {
+            @let id = idOf(character.url);
+            <a class="archive-entry" [href]="'#characters/' + id">
+              <div class="archive-art">
+                @if (portrait(id); as path) { <img [src]="path" alt="" loading="lazy" (error)="imageFailed(path)"> }
+                @else { <svg class="icon" aria-hidden="true"><use href="#portrait-icon"/></svg> }
+              </div>
+              <div class="archive-entry-copy">
+                <strong>{{ nameOf(character) }}</strong>
+                <span>{{ data.ambiguousNames.has(id) ? (character.born || 'Record #' + id) : (houseLinks(id)[0]?.name || 'No house recorded') }}</span>
+              </div>
+              <svg class="icon entry-arrow" aria-hidden="true"><use href="#chevron"/></svg>
+            </a>
+          } @empty { <p class="empty">No matching characters.</p> }
+        </div>
+        @if (visibleCharacters().length < characters().length) {
+          <button type="button" class="more-button" (click)="page.update(nextPage)">Show more characters</button>
+        }
+      }
+      @case ('houses') {
+        <section class="intro">
+          <p class="eyebrow">The archives</p>
+          <h1>Houses</h1>
+          <p class="intro-copy">{{ format.format(data.houses.length) }} records from An API of Ice and Fire.</p>
+        </section>
+        @if (data.housesById.get(route().id); as house) {
+          @let id = idOf(house.url);
+          <section class="archive-detail" aria-label="House details">
+            @if (sigil(id); as path) {
+              <img class="detail-sigil" [src]="path" [alt]="'Coat of arms of ' + house.name" (error)="imageFailed(path)">
+            }
+            <div>
+              <p class="eyebrow">{{ house.region || 'House' }} · #{{ id }}</p>
+              <h2>{{ house.name }}</h2>
+              @if (house.words) { <p><strong>Words</strong> {{ house.words }}</p> }
+              <p><strong>Blazon</strong> {{ house.coatOfArms || 'Unavailable' }}</p>
+              @if (house.seats.length) { <p><strong>Seats</strong> {{ house.seats.join(' · ') }}</p> }
+              @if (data.housesById.get(idOf(house.overlord)); as lord) {
+                <p class="detail-links"><strong>Overlord</strong> <a [href]="'#houses/' + idOf(lord.url)">{{ lord.name }}</a></p>
+              }
+              @if (house.cadetBranches.length) {
+                <p class="detail-links"><strong>Cadet branches</strong>
+                  @for (url of house.cadetBranches; track $index) {
+                    @if (data.housesById.get(idOf(url)); as branch) {
+                      <a [href]="'#houses/' + idOf(url)">{{ branch.name }}</a>
+                    }
+                  }
+                </p>
+              }
+              @if (house.swornMembers.length) {
+                <details class="members">
+                  <summary>{{ house.swornMembers.length }} sworn members</summary>
+                  <div class="detail-links">
+                    @for (url of house.swornMembers; track $index) {
+                      @if (characterRef(url); as character) {
+                        <a [href]="'#characters/' + idOf(url)">{{ nameOf(character) }}</a>
+                      }
+                    }
+                  </div>
+                </details>
+              }
+              <div class="detail-links">
+                <a [href]="house.url" target="_blank" rel="noopener">API record <svg class="icon"><use href="#external"/></svg></a>
+                @if (data.art.sigils[id]; as art) { <a [href]="art.source" target="_blank" rel="noopener">Sigil source <svg class="icon"><use href="#external"/></svg></a> }
+              </div>
+            </div>
+            <a class="close-detail" href="#houses" aria-label="Close house details"><svg class="icon"><use href="#cross"/></svg></a>
+          </section>
+        }
+        <div class="archive-filters">
+          <label class="search-box">
+            <svg class="icon" aria-hidden="true"><use href="#search-icon"/></svg>
+            <span class="sr-only">Search houses</span>
+            <input type="search" placeholder="Search houses or seats" [value]="search()" (input)="searchFor($any($event.target).value)">
+          </label>
+          <label class="region-field">
+            <span class="sr-only">Filter by region</span>
+            <select [value]="region()" (change)="setRegion($any($event.target).value)">
+              <option value="">All regions</option>
+              @for (region of regions(); track region) { <option [value]="region">{{ region }}</option> }
+            </select>
+          </label>
+          <span class="match-count" aria-live="polite">{{ format.format(houses().length) }} houses</span>
+        </div>
+        <div class="archive-grid">
+          @for (house of visibleHouses(); track house.url) {
+            @let id = idOf(house.url);
+            <a class="archive-entry" [href]="'#houses/' + id">
+              <div class="archive-art archive-sigil">
+                @if (sigil(id); as path) { <img [src]="path" alt="" loading="lazy" (error)="imageFailed(path)"> }
+                @else { <svg class="icon" aria-hidden="true"><use href="#shield"/></svg> }
+              </div>
+              <div class="archive-entry-copy">
+                <strong>{{ house.name }}</strong>
+                <span>{{ house.region || 'Region unrecorded' }}</span>
+              </div>
+              <svg class="icon entry-arrow" aria-hidden="true"><use href="#chevron"/></svg>
+            </a>
+          } @empty { <p class="empty">No matching houses.</p> }
+        </div>
+        @if (visibleHouses().length < houses().length) {
+          <button type="button" class="more-button" (click)="page.update(nextPage)">Show more houses</button>
+        }
+      }
+      @case ('audit') {
+        <section class="intro">
+          <p class="eyebrow">The archives</p>
+          <h1>Data audit</h1>
+          <p class="intro-copy">Relationship checks on the API snapshot from {{ data.audit.fetchedAt }}.</p>
+        </section>
+        <div class="audit-metrics">
+          <div><strong>{{ format.format(data.audit.stats.characters) }}</strong><span>Character records</span></div>
+          <div><strong>{{ format.format(data.audit.stats.houses) }}</strong><span>House records</span></div>
+          <div><strong>{{ data.audit.stats.charactersWithParentLinks }}</strong><span>Characters with parent links</span></div>
+          <div><strong>{{ data.audit.cadetBranchCycles.length }}</strong><span>Cadet-branch cycles</span></div>
+        </div>
+        <section class="audit-block">
+          <h2>Cadet-branch cycles</h2>
+          @for (cycle of data.audit.cadetBranchCycles; track $index) {
+            <p>
+              @for (edge of cycle; track $index) {
+                <a [href]="'#houses/' + edge.from">{{ entryName('houses', edge.from) }}</a> →
+              }
+              <a [href]="'#houses/' + cycle[0].from">{{ entryName('houses', cycle[0].from) }}</a>
+            </p>
+          } @empty { <p>None found.</p> }
+          @if (data.audit.cadetBranchCycles.length) {
+            <p>Each house in the cycle is listed as a branch of the other. The quiz scores against recorded allegiances.</p>
+          }
+        </section>
+        <section class="audit-block">
+          <h2>Coverage</h2>
+          <p>{{ format.format(data.audit.stats.linkedCharacters) }} characters have a recorded house. The remaining {{ format.format(data.audit.stats.charactersWithoutHouse) }} are available in the character archive.</p>
+          <p>{{ data.audit.stats.charactersWithoutName }} characters appear under an alias. {{ data.audit.stats.housesWithoutBlazon }} houses are missing a written blazon.</p>
+          <p>Spouse links can point elsewhere when a character has multiple marriages and the API stores only one spouse. Shared names can belong to distinct characters or houses.</p>
+        </section>
+        <div class="audit-list">
+          @for (group of auditGroups(); track group.title) {
+            <details>
+              <summary>{{ group.title }} <span>{{ group.rows.length }}</span></summary>
+              <ul>
+                @for (row of group.rows; track $index) { <li>{{ row }}</li> }
+                @empty { <li>None found.</li> }
+              </ul>
+            </details>
+          }
+        </div>
+      }
+    }
+  } @else if (failed()) {
+    <section class="result load-state">
+      <h1>Couldn’t load the archives</h1>
+      <p>The local data files could not be read.</p>
+      <button class="primary" type="button" (click)="load()">Try again</button>
+    </section>
+  } @else {
+    <section class="result load-state" role="status">Loading the archives…</section>
+  }
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span class="footer-mark"><svg class="icon"><use href="#crest"/></svg> Banners of Westeros</span>
+    <a href="https://anapioficeandfire.com/" target="_blank" rel="noopener">An API of Ice and Fire <svg class="icon"><use href="#external"/></svg></a>
+    <a href="#audit">Data audit</a>
+  </div>
+</footer>

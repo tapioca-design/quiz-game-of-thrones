@@ -1,0 +1,1075 @@
+{
+  "portraits": {
+    "12": {
+      "path": "assets/portraits/12.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMTUxNjkwODczN15BMl5BanBnXkFtZTcwODMwNTgzNw@@._V1_SY1000_CR0,0,637,1000_AL_.jpg",
+      "kind": "photo"
+    },
+    "16": {
+      "path": "assets/portraits/16.jpg",
+      "source": "https://thronesapi.com/assets/images/margaery-tyrell.jpg",
+      "kind": "photo"
+    },
+    "27": {
+      "path": "assets/portraits/27.jpg",
+      "source": "https://thronesapi.com/assets/images/tywin-lannister.jpg",
+      "kind": "photo"
+    },
+    "33": {
+      "path": "assets/portraits/33.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/addam.jpg",
+      "kind": "illustration"
+    },
+    "35": {
+      "path": "assets/portraits/35.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aegon_bf.jpg",
+      "kind": "illustration"
+    },
+    "38": {
+      "path": "assets/portraits/38.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aegon1.jpg",
+      "kind": "illustration"
+    },
+    "39": {
+      "path": "assets/portraits/39.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aegon2.jpg",
+      "kind": "illustration"
+    },
+    "40": {
+      "path": "assets/portraits/40.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aegon3.jpg",
+      "kind": "illustration"
+    },
+    "41": {
+      "path": "assets/portraits/41.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aegon4.jpg",
+      "kind": "illustration"
+    },
+    "46": {
+      "path": "assets/portraits/46.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aegon5.jpg",
+      "kind": "illustration"
+    },
+    "47": {
+      "path": "assets/portraits/47.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/bittersteel.jpg",
+      "kind": "illustration"
+    },
+    "48": {
+      "path": "assets/portraits/48.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aelinor.jpg",
+      "kind": "illustration"
+    },
+    "49": {
+      "path": "assets/portraits/49.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aemma.jpg",
+      "kind": "illustration"
+    },
+    "50": {
+      "path": "assets/portraits/50.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aemon_bf.jpg",
+      "kind": "illustration"
+    },
+    "55": {
+      "path": "assets/portraits/55.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aemond.jpg",
+      "kind": "illustration"
+    },
+    "57": {
+      "path": "assets/portraits/57.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aenys1.jpg",
+      "kind": "illustration"
+    },
+    "61": {
+      "path": "assets/portraits/61.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aerys1.jpg",
+      "kind": "illustration"
+    },
+    "66": {
+      "path": "assets/portraits/66.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alannys.jpg",
+      "kind": "illustration"
+    },
+    "69": {
+      "path": "assets/portraits/69.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alerie.jpg",
+      "kind": "illustration"
+    },
+    "76": {
+      "path": "assets/portraits/76.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alicent.jpg",
+      "kind": "illustration"
+    },
+    "79": {
+      "path": "assets/portraits/79.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMjAxMjExMjA3M15BMl5BanBnXkFtZTcwMjI1ODg5NA@@._V1_SY1000_CR0,0,666,1000_AL_.jpg",
+      "kind": "photo"
+    },
+    "91": {
+      "path": "assets/portraits/91.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alyn.jpg",
+      "kind": "illustration"
+    },
+    "105": {
+      "path": "assets/portraits/105.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alysanne.jpg",
+      "kind": "illustration"
+    },
+    "109": {
+      "path": "assets/portraits/109.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alyssa_ja.jpg",
+      "kind": "illustration"
+    },
+    "110": {
+      "path": "assets/portraits/110.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alyssa_v.jpg",
+      "kind": "illustration"
+    },
+    "128": {
+      "path": "assets/portraits/128.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/argella.jpg",
+      "kind": "illustration"
+    },
+    "130": {
+      "path": "assets/portraits/130.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/arianne.jpg",
+      "kind": "illustration"
+    },
+    "148": {
+      "path": "assets/portraits/148.jpg",
+      "source": "https://thronesapi.com/assets/images/arya-stark.jpg",
+      "kind": "photo"
+    },
+    "150": {
+      "path": "assets/portraits/150.jpg",
+      "source": "https://thronesapi.com/assets/images/yara-greyjoy.jpg",
+      "kind": "photo"
+    },
+    "154": {
+      "path": "assets/portraits/154.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/baela.jpg",
+      "kind": "illustration"
+    },
+    "160": {
+      "path": "assets/portraits/160.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/baelor1.jpg",
+      "kind": "illustration"
+    },
+    "161": {
+      "path": "assets/portraits/161.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/baelor_bs.jpg",
+      "kind": "illustration"
+    },
+    "165": {
+      "path": "assets/portraits/165.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/barba_br.jpg",
+      "kind": "illustration"
+    },
+    "168": {
+      "path": "assets/portraits/168.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMTUyMTE0NjUxNV5BMl5BanBnXkFtZTcwOTA1ODg5NA@@._V1_SX1500_CR0,0,1500,999_AL_.jpg",
+      "kind": "photo"
+    },
+    "190": {
+      "path": "assets/portraits/190.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMjQwMTEwNTg2MF5BMl5BanBnXkFtZTgwNTAxODYxOTE@._V1_SY1000_CR0,0,665,1000_AL_.jpg",
+      "kind": "photo"
+    },
+    "195": {
+      "path": "assets/portraits/195.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/betha.jpg",
+      "kind": "illustration"
+    },
+    "208": {
+      "path": "assets/portraits/208.jpg",
+      "source": "https://thronesapi.com/assets/images/bran-stark.jpg",
+      "kind": "photo"
+    },
+    "216": {
+      "path": "assets/portraits/216.jpeg",
+      "source": "https://thronesapi.com/assets/images/brienne-tarth.jpeg",
+      "kind": "photo"
+    },
+    "217": {
+      "path": "assets/portraits/217.jpg",
+      "source": "https://thronesapi.com/assets/images/bronn.jpg",
+      "kind": "photo"
+    },
+    "230": {
+      "path": "assets/portraits/230.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/cassana.jpg",
+      "kind": "illustration"
+    },
+    "232": {
+      "path": "assets/portraits/232.jpg",
+      "source": "https://thronesapi.com/assets/images/catelyn-stark.jpg",
+      "kind": "photo"
+    },
+    "238": {
+      "path": "assets/portraits/238.jpg",
+      "source": "https://thronesapi.com/assets/images/cersei.jpg",
+      "kind": "photo"
+    },
+    "239": {
+      "path": "assets/portraits/239.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/ceryse.jpg",
+      "kind": "illustration"
+    },
+    "253": {
+      "path": "assets/portraits/253.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/corlys.jpg",
+      "kind": "illustration"
+    },
+    "259": {
+      "path": "assets/portraits/259.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/cregan_stark.jpg",
+      "kind": "illustration"
+    },
+    "267": {
+      "path": "assets/portraits/267.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/daemon_bf.jpg",
+      "kind": "illustration"
+    },
+    "268": {
+      "path": "assets/portraits/268.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/daemon_bf2.jpg",
+      "kind": "illustration"
+    },
+    "269": {
+      "path": "assets/portraits/269.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/daemon.jpg",
+      "kind": "illustration"
+    },
+    "270": {
+      "path": "assets/portraits/270.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/daena.jpg",
+      "kind": "illustration"
+    },
+    "272": {
+      "path": "assets/portraits/272.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/daenora.jpg",
+      "kind": "illustration"
+    },
+    "273": {
+      "path": "assets/portraits/273.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/daeron1.jpg",
+      "kind": "illustration"
+    },
+    "274": {
+      "path": "assets/portraits/274.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/daeron2.jpg",
+      "kind": "illustration"
+    },
+    "330": {
+      "path": "assets/portraits/330.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/duncan_small.jpg",
+      "kind": "illustration"
+    },
+    "334": {
+      "path": "assets/portraits/334.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/dyanna.jpg",
+      "kind": "illustration"
+    },
+    "339": {
+      "path": "assets/portraits/339.jpg",
+      "source": "https://thronesapi.com/assets/images/ned-stark.jpg",
+      "kind": "photo"
+    },
+    "351": {
+      "path": "assets/portraits/351.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/edwyle.jpg",
+      "kind": "illustration"
+    },
+    "361": {
+      "path": "assets/portraits/361.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/elia.jpg",
+      "kind": "illustration"
+    },
+    "364": {
+      "path": "assets/portraits/364.jpg",
+      "source": "https://thronesapi.com/assets/images/ellaria-sand.jpg",
+      "kind": "photo"
+    },
+    "385": {
+      "path": "assets/portraits/385.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/euron.jpg",
+      "kind": "illustration"
+    },
+    "401": {
+      "path": "assets/portraits/401.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/garlan.jpg",
+      "kind": "illustration"
+    },
+    "415": {
+      "path": "assets/portraits/415.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/genna.jpg",
+      "kind": "illustration"
+    },
+    "418": {
+      "path": "assets/portraits/418.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/gerion.jpg",
+      "kind": "illustration"
+    },
+    "439": {
+      "path": "assets/portraits/439.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMzkzOTI0NjM3MV5BMl5BanBnXkFtZTcwMTY3ODg4OQ@@._V1_.jpg",
+      "kind": "photo"
+    },
+    "481": {
+      "path": "assets/portraits/481.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/harwin.jpg",
+      "kind": "illustration"
+    },
+    "488": {
+      "path": "assets/portraits/488.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/helaena.jpg",
+      "kind": "illustration"
+    },
+    "503": {
+      "path": "assets/portraits/503.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/hoster.jpg",
+      "kind": "illustration"
+    },
+    "514": {
+      "path": "assets/portraits/514.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/humfrey_h.jpg",
+      "kind": "illustration"
+    },
+    "526": {
+      "path": "assets/portraits/526.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jaehaerys1.jpg",
+      "kind": "illustration"
+    },
+    "527": {
+      "path": "assets/portraits/527.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jaehaerys2.jpg",
+      "kind": "illustration"
+    },
+    "529": {
+      "path": "assets/portraits/529.jpg",
+      "source": "https://thronesapi.com/assets/images/jaime-lannister.jpg",
+      "kind": "photo"
+    },
+    "546": {
+      "path": "assets/portraits/546.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jena_d.jpg",
+      "kind": "illustration"
+    },
+    "547": {
+      "path": "assets/portraits/547.jpg",
+      "source": "https://thronesapi.com/assets/images/lord-commander-mormont.jpg",
+      "kind": "photo"
+    },
+    "548": {
+      "path": "assets/portraits/548.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jeyne_arryn.jpg",
+      "kind": "illustration"
+    },
+    "562": {
+      "path": "assets/portraits/562.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/joanna.jpg",
+      "kind": "illustration"
+    },
+    "565": {
+      "path": "assets/portraits/565.jpg",
+      "source": "https://thronesapi.com/assets/images/joffrey.jpg",
+      "kind": "photo"
+    },
+    "571": {
+      "path": "assets/portraits/571.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMTg0OTU4MTk4M15BMl5BanBnXkFtZTcwMTE4MTE5OQ@@._V1_.jpg",
+      "kind": "photo"
+    },
+    "583": {
+      "path": "assets/portraits/583.jpg",
+      "source": "https://thronesapi.com/assets/images/jon-snow.jpg",
+      "kind": "photo"
+    },
+    "600": {
+      "path": "assets/portraits/600.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMjA4MTU5NDQzM15BMl5BanBnXkFtZTcwNjQxNDM2OQ@@._V1_SY1000_CR0,0,1503,1000_AL_.jpg",
+      "kind": "photo"
+    },
+    "610": {
+      "path": "assets/portraits/610.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/laena.jpg",
+      "kind": "illustration"
+    },
+    "611": {
+      "path": "assets/portraits/611.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/laenor.jpg",
+      "kind": "illustration"
+    },
+    "613": {
+      "path": "assets/portraits/613.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMjI0MTQ5MzEzNV5BMl5BanBnXkFtZTgwNTQ4MDA2NTE@._V1_SY1000_CR0,0,1503,1000_AL_.jpg",
+      "kind": "photo"
+    },
+    "618": {
+      "path": "assets/portraits/618.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/larys.jpg",
+      "kind": "illustration"
+    },
+    "668": {
+      "path": "assets/portraits/668.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/lyarra.jpg",
+      "kind": "illustration"
+    },
+    "679": {
+      "path": "assets/portraits/679.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/lyonel_bar.jpg",
+      "kind": "illustration"
+    },
+    "684": {
+      "path": "assets/portraits/684.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/lyonel_s.jpg",
+      "kind": "illustration"
+    },
+    "694": {
+      "path": "assets/portraits/694.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/maegor1.jpg",
+      "kind": "illustration"
+    },
+    "695": {
+      "path": "assets/portraits/695.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/maekar.jpg",
+      "kind": "illustration"
+    },
+    "696": {
+      "path": "assets/portraits/696.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/maelor.jpg",
+      "kind": "illustration"
+    },
+    "702": {
+      "path": "assets/portraits/702.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/manfred_d.jpg",
+      "kind": "illustration"
+    },
+    "718": {
+      "path": "assets/portraits/718.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/maron_g.jpg",
+      "kind": "illustration"
+    },
+    "729": {
+      "path": "assets/portraits/729.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/matarys.jpg",
+      "kind": "illustration"
+    },
+    "735": {
+      "path": "assets/portraits/735.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMTQyOTQwNjI5OF5BMl5BanBnXkFtZTcwOTcyMTEwOQ@@._V1_SY1000_CR0,0,665,1000_AL_.jpg",
+      "kind": "photo"
+    },
+    "743": {
+      "path": "assets/portraits/743.jpg",
+      "source": "https://thronesapi.com/assets/images/melisandre.jpg",
+      "kind": "photo"
+    },
+    "744": {
+      "path": "assets/portraits/744.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/melissa_bw.jpg",
+      "kind": "illustration"
+    },
+    "755": {
+      "path": "assets/portraits/755.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/minisa.jpg",
+      "kind": "illustration"
+    },
+    "775": {
+      "path": "assets/portraits/775.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMTA4OTA1MTIxMzdeQTJeQWpwZ15BbWU3MDY2NjQ4NTc@._V1_SY1000_CR0,0,665,1000_AL_.jpg",
+      "kind": "photo"
+    },
+    "779": {
+      "path": "assets/portraits/779.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/naerys.jpg",
+      "kind": "illustration"
+    },
+    "784": {
+      "path": "assets/portraits/784.jpg",
+      "source": "https://thronesapi.com/assets/images/olenna-tyrell.jpg",
+      "kind": "photo"
+    },
+    "794": {
+      "path": "assets/portraits/794.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/ormund_bar.jpg",
+      "kind": "illustration"
+    },
+    "797": {
+      "path": "assets/portraits/797.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/orys.jpg",
+      "kind": "illustration"
+    },
+    "808": {
+      "path": "assets/portraits/808.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/otto.jpg",
+      "kind": "illustration"
+    },
+    "823": {
+      "path": "assets/portraits/823.jpg",
+      "source": "https://thronesapi.com/assets/images/littlefinger.jpg",
+      "kind": "photo"
+    },
+    "827": {
+      "path": "assets/portraits/827.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BNTU5NjczOTQyNl5BMl5BanBnXkFtZTcwMzMwNTk4OQ@@._V1_.jpg",
+      "kind": "photo"
+    },
+    "836": {
+      "path": "assets/portraits/836.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/quellon.jpg",
+      "kind": "illustration"
+    },
+    "844": {
+      "path": "assets/portraits/844.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/quentyn.jpg",
+      "kind": "illustration"
+    },
+    "849": {
+      "path": "assets/portraits/849.jpg",
+      "source": "https://thronesapi.com/assets/images/ramsey-bolton.jpg",
+      "kind": "photo"
+    },
+    "850": {
+      "path": "assets/portraits/850.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMjIwMTY0NTc4N15BMl5BanBnXkFtZTgwNTMyNzYwOTE@._V1_SY1000_CR0,0,1502,1000_AL_.jpg",
+      "kind": "photo"
+    },
+    "853": {
+      "path": "assets/portraits/853.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/raymun_f.jpg",
+      "kind": "illustration"
+    },
+    "862": {
+      "path": "assets/portraits/862.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BNjA4OTE5MzcyOF5BMl5BanBnXkFtZTcwNDA1ODg5NA@@._V1_SX1500_CR0,0,1500,999_AL_.jpg",
+      "kind": "photo"
+    },
+    "865": {
+      "path": "assets/portraits/865.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhae.jpg",
+      "kind": "illustration"
+    },
+    "867": {
+      "path": "assets/portraits/867.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaegar.jpg",
+      "kind": "illustration"
+    },
+    "868": {
+      "path": "assets/portraits/868.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaegel.jpg",
+      "kind": "illustration"
+    },
+    "869": {
+      "path": "assets/portraits/869.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaella_t.jpg",
+      "kind": "illustration"
+    },
+    "870": {
+      "path": "assets/portraits/870.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaelle.jpg",
+      "kind": "illustration"
+    },
+    "874": {
+      "path": "assets/portraits/874.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaenyra.jpg",
+      "kind": "illustration"
+    },
+    "878": {
+      "path": "assets/portraits/878.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhea_royce.jpg",
+      "kind": "illustration"
+    },
+    "891": {
+      "path": "assets/portraits/891.jpg",
+      "source": "https://thronesapi.com/assets/images/rickon.jpg",
+      "kind": "photo"
+    },
+    "901": {
+      "path": "assets/portraits/901.jpeg",
+      "source": "https://thronesapi.com/assets/images/robert-baratheon.jpeg",
+      "kind": "photo"
+    },
+    "912": {
+      "path": "assets/portraits/912.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMTc4NDk5MjAwMF5BMl5BanBnXkFtZTcwNTk1NDk4OQ@@._V1_.jpg",
+      "kind": "photo"
+    },
+    "913": {
+      "path": "assets/portraits/913.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rodrik_g.jpg",
+      "kind": "illustration"
+    },
+    "933": {
+      "path": "assets/portraits/933.jpg",
+      "source": "https://thronesapi.com/assets/images/roose-bolton.jpg",
+      "kind": "photo"
+    },
+    "951": {
+      "path": "assets/portraits/951.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/saera.jpg",
+      "kind": "illustration"
+    },
+    "954": {
+      "path": "assets/portraits/954.jpg",
+      "source": "https://thronesapi.com/assets/images/sam.jpg",
+      "kind": "photo"
+    },
+    "955": {
+      "path": "assets/portraits/955.jpg",
+      "source": "https://thronesapi.com/assets/images/the-hound.jpg",
+      "kind": "photo"
+    },
+    "957": {
+      "path": "assets/portraits/957.jpeg",
+      "source": "https://thronesapi.com/assets/images/sansa-stark.jpeg",
+      "kind": "photo"
+    },
+    "971": {
+      "path": "assets/portraits/971.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/shaera.jpg",
+      "kind": "illustration"
+    },
+    "986": {
+      "path": "assets/portraits/986.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/steffon_bar.jpg",
+      "kind": "illustration"
+    },
+    "988": {
+      "path": "assets/portraits/988.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/steffon_f.jpg",
+      "kind": "illustration"
+    },
+    "1022": {
+      "path": "assets/portraits/1022.jpg",
+      "source": "https://thronesapi.com/assets/images/theon.jpg",
+      "kind": "photo"
+    },
+    "1029": {
+      "path": "assets/portraits/1029.jpg",
+      "source": "https://thronesapi.com/assets/images/tommen.jpg",
+      "kind": "photo"
+    },
+    "1043": {
+      "path": "assets/portraits/1043.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BODkzNjY0NTA0MV5BMl5BanBnXkFtZTgwNjc1NDE3NTE@._V1_.jpg",
+      "kind": "photo"
+    },
+    "1049": {
+      "path": "assets/portraits/1049.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/tygett.jpg",
+      "kind": "illustration"
+    },
+    "1052": {
+      "path": "assets/portraits/1052.jpg",
+      "source": "https://thronesapi.com/assets/images/tyrion-lannister.jpg",
+      "kind": "photo"
+    },
+    "1057": {
+      "path": "assets/portraits/1057.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/tytos.jpg",
+      "kind": "illustration"
+    },
+    "1062": {
+      "path": "assets/portraits/1062.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/urrigon.jpg",
+      "kind": "illustration"
+    },
+    "1067": {
+      "path": "assets/portraits/1067.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/valarr.jpg",
+      "kind": "illustration"
+    },
+    "1074": {
+      "path": "assets/portraits/1074.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/victarion.jpg",
+      "kind": "illustration"
+    },
+    "1076": {
+      "path": "assets/portraits/1076.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/viserys1.jpg",
+      "kind": "illustration"
+    },
+    "1077": {
+      "path": "assets/portraits/1077.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/viserys2.jpg",
+      "kind": "illustration"
+    },
+    "1079": {
+      "path": "assets/portraits/1079.jpg",
+      "source": "https://thronesapi.com/assets/images/viserys-targaryan.jpg",
+      "kind": "photo"
+    },
+    "1109": {
+      "path": "assets/portraits/1109.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMjA0NjU2MjIzNF5BMl5BanBnXkFtZTgwNzEyODI1MDI@._V1_.jpg",
+      "kind": "photo"
+    },
+    "1113": {
+      "path": "assets/portraits/1113.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/willas.jpg",
+      "kind": "illustration"
+    },
+    "1116": {
+      "path": "assets/portraits/1116.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/willem_l.jpg",
+      "kind": "illustration"
+    },
+    "1293": {
+      "path": "assets/portraits/1293.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMzZiNjZiMGItNTQ2Yi00MGU3LWFjMTktNzlmNDFlYzA3MjY3XkEyXkFqcGdeQXVyMjk3NTUyOTc@._V1_.jpg",
+      "kind": "photo"
+    },
+    "1298": {
+      "path": "assets/portraits/1298.jpg",
+      "source": "https://thronesapi.com/assets/images/daario.jpg",
+      "kind": "photo"
+    },
+    "1302": {
+      "path": "assets/portraits/1302.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/daenaera.jpg",
+      "kind": "illustration"
+    },
+    "1303": {
+      "path": "assets/portraits/1303.jpg",
+      "source": "https://cinema.uol.com.br/noticias/redacao/2017/07/30/rainhas-mostram-quem-comanda-o-mundo-em-novo-episodio-de-game-of-thrones.htm",
+      "kind": "photo"
+    },
+    "1319": {
+      "path": "assets/portraits/1319.png",
+      "source": "https://thronesapi.com/assets/images/davos-seaworth.png",
+      "kind": "photo"
+    },
+    "1355": {
+      "path": "assets/portraits/1355.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/edric_storm.jpg",
+      "kind": "illustration"
+    },
+    "1358": {
+      "path": "assets/portraits/1358.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/elaena.jpg",
+      "kind": "illustration"
+    },
+    "1418": {
+      "path": "assets/portraits/1418.jpg",
+      "source": "https://thronesapi.com/assets/images/gendry.jpg",
+      "kind": "photo"
+    },
+    "1427": {
+      "path": "assets/portraits/1427.jpg",
+      "source": "https://thronesapi.com/assets/images/gilly.jpg",
+      "kind": "photo"
+    },
+    "1442": {
+      "path": "assets/portraits/1442.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMTU3OTg2MTM2MF5BMl5BanBnXkFtZTcwNDk1NzE5OQ@@._V1_.jpg",
+      "kind": "photo"
+    },
+    "1445": {
+      "path": "assets/portraits/1445.jpg",
+      "source": "https://thronesapi.com/assets/images/greyworm.jpg",
+      "kind": "photo"
+    },
+    "1462": {
+      "path": "assets/portraits/1462.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/haegon_bf.jpg",
+      "kind": "illustration"
+    },
+    "1508": {
+      "path": "assets/portraits/1508.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BOTQyNTI4NDg4M15BMl5BanBnXkFtZTcwNDk4NDk4OQ@@._V1_.jpg",
+      "kind": "photo"
+    },
+    "1527": {
+      "path": "assets/portraits/1527.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jaehaera.jpg",
+      "kind": "illustration"
+    },
+    "1528": {
+      "path": "assets/portraits/1528.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jaehaerys_a2.jpg",
+      "kind": "illustration"
+    },
+    "1532": {
+      "path": "assets/portraits/1532.jpg",
+      "source": "https://thronesapi.com/assets/images/jaqen-hghar.jpg",
+      "kind": "photo"
+    },
+    "1560": {
+      "path": "assets/portraits/1560.jpg",
+      "source": "https://thronesapi.com/assets/images/jorah-mormont.jpg",
+      "kind": "photo"
+    },
+    "1608": {
+      "path": "assets/portraits/1608.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/larra.jpg",
+      "kind": "illustration"
+    },
+    "1666": {
+      "path": "assets/portraits/1666.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMTU3NzQyNjAwNF5BMl5BanBnXkFtZTcwODcyMTEwOQ@@._V1_SY1000_CR0,0,666,1000_AL_.jpg",
+      "kind": "photo"
+    },
+    "1709": {
+      "path": "assets/portraits/1709.jpeg",
+      "source": "https://thronesapi.com/assets/images/missandei.jpeg",
+      "kind": "photo"
+    },
+    "1741": {
+      "path": "assets/portraits/1741.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/mya_stone.jpg",
+      "kind": "illustration"
+    },
+    "1787": {
+      "path": "assets/portraits/1787.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMjI4NjY0ODY2OV5BMl5BanBnXkFtZTcwMzU5ODg4OQ@@._V1_.jpg",
+      "kind": "photo"
+    },
+    "1812": {
+      "path": "assets/portraits/1812.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/plummer.jpg",
+      "kind": "illustration"
+    },
+    "1848": {
+      "path": "assets/portraits/1848.jpg",
+      "source": "https://thronesapi.com/assets/images/qyburn.jpg",
+      "kind": "photo"
+    },
+    "1873": {
+      "path": "assets/portraits/1873.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaego.jpg",
+      "kind": "illustration"
+    },
+    "1880": {
+      "path": "assets/portraits/1880.jpg",
+      "source": "https://thronesapi.com/assets/images/robb-stark.jpg",
+      "kind": "photo"
+    },
+    "1884": {
+      "path": "assets/portraits/1884.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rodrik_arryn.jpg",
+      "kind": "illustration"
+    },
+    "1938": {
+      "path": "assets/portraits/1938.jpg",
+      "source": "https://thronesapi.com/assets/images/shae.jpg",
+      "kind": "photo"
+    },
+    "1944": {
+      "path": "assets/portraits/1944.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/shiera.jpg",
+      "kind": "illustration"
+    },
+    "1963": {
+      "path": "assets/portraits/1963.jpg",
+      "source": "https://thronesapi.com/assets/images/stannis.jpg",
+      "kind": "photo"
+    },
+    "1972": {
+      "path": "assets/portraits/1972.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMjAyNDM4Mjc1M15BMl5BanBnXkFtZTgwODQyMTg1MTE@._V1_SX1777_CR0,0,1777,999_AL_.jpg",
+      "kind": "photo"
+    },
+    "1979": {
+      "path": "assets/portraits/1979.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMjE2OTA3NDY5Nl5BMl5BanBnXkFtZTcwMDg0ODg5NA@@._V1_SY1000_CR0,0,665,1000_AL_.jpg",
+      "kind": "photo"
+    },
+    "1983": {
+      "path": "assets/portraits/1983.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/tanselle.jpg",
+      "kind": "illustration"
+    },
+    "2002": {
+      "path": "assets/portraits/2002.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMTYwNzc0MDUzNF5BMl5BanBnXkFtZTcwMDc1NzE5OQ@@._V1_.jpg",
+      "kind": "photo"
+    },
+    "2069": {
+      "path": "assets/portraits/2069.jpg",
+      "source": "https://thronesapi.com/assets/images/varys.jpg",
+      "kind": "photo"
+    },
+    "2071": {
+      "path": "assets/portraits/2071.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/visenya_d.jpg",
+      "kind": "illustration"
+    },
+    "2122": {
+      "path": "assets/portraits/2122.jpg",
+      "source": "https://m.media-amazon.com/images/M/MV5BMTU3NTA5NDA3NF5BMl5BanBnXkFtZTcwNzY2NDg1Nw@@._V1_SY1000_CR0,0,666,1000_AL_.jpg",
+      "kind": "photo"
+    },
+    "2126": {
+      "path": "assets/portraits/2126.jpg",
+      "source": "https://thronesapi.com/assets/images/ygritte.jpg",
+      "kind": "photo"
+    }
+  },
+  "sigils": {
+    "7": {
+      "path": "assets/sigils/7.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/vale/arryn.png"
+    },
+    "10": {
+      "path": "assets/sigils/10.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/riverlands/baelish_harrenhal.png"
+    },
+    "11": {
+      "path": "assets/sigils/11.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/vale/baelish_fingers.png"
+    },
+    "15": {
+      "path": "assets/sigils/15.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/crownlands/baratheon_dragonstone.png"
+    },
+    "16": {
+      "path": "assets/sigils/16.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/crownlands/baratheon_kings_landing.png"
+    },
+    "17": {
+      "path": "assets/sigils/17.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/stormlands/baratheon_storms_end.png"
+    },
+    "23": {
+      "path": "assets/sigils/23.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/crownlands/blackfyre.png"
+    },
+    "27": {
+      "path": "assets/sigils/27.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/riverlands/blackwood.png"
+    },
+    "34": {
+      "path": "assets/sigils/34.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/bolton.png"
+    },
+    "37": {
+      "path": "assets/sigils/37.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/riverlands/bracken.png"
+    },
+    "72": {
+      "path": "assets/sigils/72.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/westerlands/clegane.png"
+    },
+    "80": {
+      "path": "assets/sigils/80.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/stormlands/connington.png"
+    },
+    "81": {
+      "path": "assets/sigils/81.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/vale/corbray.png"
+    },
+    "99": {
+      "path": "assets/sigils/99.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/dorne/dayne.png"
+    },
+    "111": {
+      "path": "assets/sigils/111.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/dustin.png"
+    },
+    "143": {
+      "path": "assets/sigils/143.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/riverlands/frey.png"
+    },
+    "169": {
+      "path": "assets/sigils/169.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/iron_islands/greyjoy.png"
+    },
+    "195": {
+      "path": "assets/sigils/195.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/reach/hightower.png"
+    },
+    "215": {
+      "path": "assets/sigils/215.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/karstark.png"
+    },
+    "229": {
+      "path": "assets/sigils/229.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/westerlands/lannister.png"
+    },
+    "255": {
+      "path": "assets/sigils/255.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/manderly.png"
+    },
+    "258": {
+      "path": "assets/sigils/258.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/westerlands/marbrand.png"
+    },
+    "264": {
+      "path": "assets/sigils/264.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/reach/merryweather.png"
+    },
+    "271": {
+      "path": "assets/sigils/271.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/mormont.png"
+    },
+    "285": {
+      "path": "assets/sigils/285.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/dorne/martell.png"
+    },
+    "295": {
+      "path": "assets/sigils/295.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/westerlands/payne.png"
+    },
+    "317": {
+      "path": "assets/sigils/317.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/reach/redwyne.png"
+    },
+    "318": {
+      "path": "assets/sigils/318.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/reed.png"
+    },
+    "328": {
+      "path": "assets/sigils/328.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/vale/royce.png"
+    },
+    "329": {
+      "path": "assets/sigils/329.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/vale/royce_gates_moon.png"
+    },
+    "340": {
+      "path": "assets/sigils/340.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/stormlands/seaworth.png"
+    },
+    "362": {
+      "path": "assets/sigils/362.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/stark.png"
+    },
+    "378": {
+      "path": "assets/sigils/378.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/crownlands/targaryen.png"
+    },
+    "379": {
+      "path": "assets/sigils/379.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/reach/tarly.png"
+    },
+    "380": {
+      "path": "assets/sigils/380.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/stormlands/tarth.png"
+    },
+    "385": {
+      "path": "assets/sigils/385.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/thenn.png"
+    },
+    "395": {
+      "path": "assets/sigils/395.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/riverlands/tully.png"
+    },
+    "398": {
+      "path": "assets/sigils/398.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/reach/tyrell.png"
+    },
+    "401": {
+      "path": "assets/sigils/401.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/umber.png"
+    },
+    "407": {
+      "path": "assets/sigils/407.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/crownlands/velaryon.png"
+    },
+    "425": {
+      "path": "assets/sigils/425.png",
+      "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/westerlands/westerling.png"
+    }
+  }
+}
