@@ -1,10 +1,10 @@
 {
-  "name": "banners-of-westeros",
+  "name": "game-of-houses",
   "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "ng serve --host 127.0.0.1",
+    "dev": "ng serve",
     "start": "npm run dev",
     "build": "ng build",
     "data:refresh": "node scripts/refresh-data.mjs"

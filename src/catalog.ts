@@ -1,3 +1,5 @@
+import { buildHouseRelations } from './house-relations';
+
 export interface Character {
   url: string;
   name: string;
@@ -34,6 +36,11 @@ interface Artwork {
 export interface ArtIndex {
   portraits: Record<number, Artwork & { kind: 'photo' | 'illustration' }>;
   sigils: Record<number, Artwork>;
+}
+
+interface RegionMap {
+  viewBox: string;
+  regions: { name: string; path: string }[];
 }
 
 export interface Audit {
@@ -82,8 +89,9 @@ export const resourceId = (url: string): number => Number(url.match(/\/(\d+)\/?$
 export const characterName = (character: Character): string => character.name || character.aliases.find(Boolean) || 'Unnamed character';
 
 export function houseLabel(house: House): [string, string] {
-  const split = house.name.trim().replace(/\s+/g, ' ').match(/^(.+?) of (.+)$/);
-  return split ? [split[1], split[2]] : [house.name, ''];
+  const name = house.name.trim().replace(/^House\s+/i, '').replace(/\s+/g, ' ');
+  const split = name.match(/^(.+?) of (.+)$/i);
+  return split ? [split[1], split[2]] : [name, ''];
 }
 
 export function indexById<T extends { url: string }>(items: T[]): Map<number, T> {
@@ -97,8 +105,9 @@ export async function loadCatalog() {
     return response.json() as Promise<T>;
   }
 
-  const [characters, houses, art, audit] = await Promise.all([
+  const [characters, houses, art, audit, regionMap] = await Promise.all([
     get<Character[]>('characters'), get<House[]>('houses'), get<ArtIndex>('artwork'), get<Audit>('audit'),
+    get<RegionMap>('region-map'),
   ]);
   const charactersById = indexById(characters);
   const housesById = indexById(houses);
@@ -118,7 +127,6 @@ export async function loadCatalog() {
     for (const url of house.swornMembers) addMembership(resourceId(url), resourceId(house.url));
   }
 
-  const linkedIds = characters.map((character) => resourceId(character.url)).filter((id) => memberships.has(id));
   return {
     characters: characters.sort((a, b) => characterName(a).localeCompare(characterName(b))),
     houses: houses.sort((a, b) => a.name.localeCompare(b.name)),
@@ -127,8 +135,11 @@ export async function loadCatalog() {
     memberships,
     art,
     audit,
-    linkedIds,
-    portraitIds: linkedIds.filter((id) => art.portraits[id]),
+    regionMap,
+    mappedRegions: new Set(regionMap.regions.map(({ name }) => name)),
+    portraitIds: characters.map((character) => resourceId(character.url))
+      .filter((id) => art.portraits[id] && memberships.has(id)),
+    ...buildHouseRelations(housesById, audit),
     ambiguousNames: new Set(audit.duplicateCharacterNames.flatMap((group) => group.ids)),
     sigilIds: houses.map((house) => resourceId(house.url)).filter((id) => art.sigils[id]),
   };

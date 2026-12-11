@@ -1,4 +1,4 @@
-# Banners of Westeros
+# Game of Houses
 
 An Angular quiz about the characters and houses of Game of Thrones and A Song of Ice and Fire.
 
@@ -11,18 +11,21 @@ npm install
 npm run dev
 ```
 
-Open [localhost:4200](http://127.0.0.1:4200/). Run `npm run build` to build the app to `dist/westeros/browser`.
+Open [localhost:4200](http://localhost:4200/). Run `npm run build` to build the app to `dist/westeros/browser`.
 
-Pick one of three houses by clicking it or pressing **1**, **2**, or **3**. The game marks the correct house and any incorrect guess, then lets you continue with **Enter** or **Next round**. Accuracy is the percentage of answered rounds you got right. Each character appears once per run, and each pool saves its own progress in your browser.
+To open the game on another device on your Wi-Fi, run `npm run dev -- --host <Wi-Fi IP>` and open `http://<Wi-Fi IP>:4200/` on that device.
+
+Pick one of three houses by tapping it or pressing **1**, **2**, or **3**. The game marks the correct house and any incorrect guess, then advances after five seconds. Use **Next round** or **Enter** to advance immediately. Accuracy is the percentage of answered rounds you got right. Each character appears once per run. Your browser saves your progress.
 
 ## Characters and houses
 
 The bundled snapshot fetched on 2026-12-11 contains all **2,134 characters** and **444 houses** returned by the paginated [An API of Ice and Fire endpoints](https://github.com/joakimskoog/AnApiOfIceAndFire/wiki). Both collections are searchable in the game. The app uses the snapshot and local artwork while playing. Run `npm run data:refresh` to fetch every API page again and regenerate the audit.
 
-- **With portraits** has 140 rounds with matched show photos or book illustrations.
-- **All with a house** has 1,374 rounds. Characters with no matched image get a portrait placeholder. All 760 characters without a recorded house appear in the character archive.
-- Every set of three choices contains exactly one recorded allegiance. Some records give several houses. The game picks one linked house and excludes all of the others from the distractors.
-- Houses without a sourced sigil show the API's written blazon when available. The snapshot includes 41 illustrated sigils. The [artwork index](public/data/artwork.json) lists the source of each image.
+- The quiz has **140 rounds** with matched show photos or book illustrations. Surnames shared with a house are hidden during play. The character archive keeps the full API names and records.
+- Each round offers one recorded allegiance. Other allegiances, their cadet relatives, and their overlords are excluded from the distractors.
+- Character portraits and house sigils are stored in `public/assets`. They were sourced separately from the Ice and Fire API and matched to record IDs. The [artwork index](public/data/artwork.json) lists individual sources.
+- The regional mini-maps share the same [Westeros region geometry](https://github.com/Edchy/gotmap/blob/main/public/data/regions.geojson). A map appears when the API's region matches a boundary in that data.
+- **Tree** shows cadet branches and overlord–vassal relationships in separate expandable views. The audit records circular relationships.
 
 ## Data audit
 

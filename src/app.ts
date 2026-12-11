@@ -1,20 +1,27 @@
-import { Component, computed, HostListener, signal } from '@angular/core';
+import { NgTemplateOutlet } from '@angular/common';
+import { Component, computed, effect, HostListener, signal } from '@angular/core';
 import { Catalog, Character, House, characterName, houseLabel, loadCatalog, resourceId } from './catalog';
-import { Mode, Session, newSession, optionsFor, restoreSession } from './game';
+import { Session, newSession, optionsFor, quizName, restoreSession } from './game';
+import type { Hierarchy } from './house-relations';
 
-type View = 'play' | 'characters' | 'houses' | 'audit';
+type View = 'play' | 'characters' | 'houses' | 'tree' | 'audit';
 const pageSize = 24;
 const storageKey = 'westeros.quiz.v1';
+const advanceDelay = 5_000;
 
 @Component({
   selector: 'app-root',
   templateUrl: './app.html',
+  imports: [NgTemplateOutlet],
 })
 export class App {
   protected readonly catalog = signal<Catalog | null>(null);
   protected readonly failed = signal(false);
   protected readonly route = signal(this.readRoute());
-  protected readonly mode = signal<Mode>('portraits');
+  protected readonly treeKind = signal<Hierarchy>('cadet');
+  protected readonly advanceDelay = advanceDelay;
+  protected readonly untilNext = signal(advanceDelay);
+  protected readonly countdownSeconds = computed(() => Math.ceil(this.untilNext() / 1_000));
   protected readonly session = signal<Session | null>(null);
   protected readonly search = signal('');
   protected readonly region = signal('');
@@ -26,7 +33,10 @@ export class App {
   protected readonly nameOf = characterName;
   protected readonly houseLabel = houseLabel;
   protected readonly nextPage = (page: number) => page + 1;
-  private readonly sessions: Partial<Record<Mode, Session>> = {};
+  private readonly familyNames = computed(() => {
+    const names = this.catalog()?.houses.map((house) => houseLabel(house)[0]) ?? [];
+    return [...new Set(names)].sort((a, b) => b.length - a.length);
+  });
 
   protected readonly round = computed(() => {
     const data = this.catalog();
@@ -40,7 +50,7 @@ export class App {
       return house ? [house] : [];
     });
     const correct = houses.find((house) => data.memberships.get(id)?.has(resourceId(house.url)));
-    return { id, character, houses, correct };
+    return { id, name: quizName(character, this.familyNames()), houses, correct };
   });
 
   protected readonly score = computed(() => {
@@ -123,6 +133,22 @@ export class App {
   });
 
   constructor() {
+    effect((onCleanup) => {
+      const session = this.session();
+      this.untilNext.set(advanceDelay);
+      if (!session || session.choice === null || this.route().view !== 'play' || this.restartPending()) return;
+      const deadline = performance.now() + advanceDelay;
+      const ticker = window.setInterval(() => {
+        this.untilNext.set(Math.max(0, deadline - performance.now()));
+      }, 75);
+      const advance = window.setTimeout(() => {
+        if (this.session() === session && this.route().view === 'play' && !this.restartPending()) this.next();
+      }, advanceDelay);
+      onCleanup(() => {
+        window.clearInterval(ticker);
+        window.clearTimeout(advance);
+      });
+    });
     void this.load();
   }
 
@@ -130,20 +156,14 @@ export class App {
     this.failed.set(false);
     try {
       const catalog = await loadCatalog();
-      let saved: { mode?: Mode; sessions?: Partial<Record<Mode, Session>> } = {};
+      let saved: { sessions?: { portraits?: unknown } } | null = null;
       try {
-        saved = JSON.parse(localStorage.getItem(storageKey) ?? '{}') ?? {};
+        saved = JSON.parse(localStorage.getItem(storageKey) ?? 'null');
       } catch {
         // A quiz can run with storage disabled or with a corrupt save.
       }
-      for (const mode of ['portraits', 'all'] as const) {
-        const restored = restoreSession(JSON.stringify(saved.sessions?.[mode] ?? null), catalog, mode);
-        if (restored) this.sessions[mode] = restored;
-      }
-      const mode = saved.mode === 'all' ? 'all' : 'portraits';
       this.catalog.set(catalog);
-      this.mode.set(mode);
-      this.save(this.sessions[mode] ?? newSession(catalog, mode, true));
+      this.save(restoreSession(saved?.sessions?.portraits, catalog) ?? newSession(catalog, true));
     } catch (error) {
       console.error(error);
       this.failed.set(true);
@@ -152,7 +172,7 @@ export class App {
 
   private readRoute(): { view: View; id: number } {
     const [path, id] = location.hash.replace(/^#\/?/, '').split('/');
-    if (path === 'characters' || path === 'houses' || path === 'audit') return { view: path, id: Number(id) || 0 };
+    if (path === 'characters' || path === 'houses' || path === 'tree' || path === 'audit') return { view: path, id: Number(id) || 0 };
     return { view: 'play', id: 0 };
   }
 
@@ -193,6 +213,7 @@ export class App {
     if (!session || session.choice !== null || !round || !session.options.includes(id)) return;
     const correct = id === resourceId(round.correct?.url ?? '');
     this.save({ ...session, choice: id, answers: [...session.answers, correct] });
+    requestAnimationFrame(() => document.getElementById('round-feedback')?.scrollIntoView({ block: 'nearest' }));
   }
 
   protected next(): void {
@@ -201,31 +222,28 @@ export class App {
     if (!session || !catalog || session.choice === null) return;
     const index = session.index + 1;
     this.save({ ...session, index, choice: null, options: optionsFor(catalog, session.ids[index]) });
-    requestAnimationFrame(() => document.getElementById('round-heading')?.focus({ preventScroll: true }));
-  }
-
-  protected switchMode(mode: string): void {
-    const catalog = this.catalog();
-    if (!catalog || (mode !== 'portraits' && mode !== 'all') || mode === this.mode()) return;
-    this.restartPending.set(false);
-    this.mode.set(mode);
-    this.save(this.sessions[mode] ?? newSession(catalog, mode));
+    this.focusRound();
   }
 
   protected restart(): void {
     const catalog = this.catalog();
     if (!catalog) return;
     this.restartPending.set(false);
-    this.save(newSession(catalog, this.mode()));
-    requestAnimationFrame(() => document.getElementById('round-heading')?.focus({ preventScroll: true }));
+    this.save(newSession(catalog));
+    this.focusRound();
+  }
+
+  private focusRound(): void {
+    requestAnimationFrame(() => {
+      window.scrollTo(0, 0);
+      document.getElementById('round-heading')?.focus({ preventScroll: true });
+    });
   }
 
   private save(session: Session): void {
-    const mode = this.mode();
     this.session.set(session);
-    this.sessions[mode] = session;
     try {
-      localStorage.setItem(storageKey, JSON.stringify({ mode, sessions: this.sessions }));
+      localStorage.setItem(storageKey, JSON.stringify({ sessions: { portraits: session } }));
     } catch {
       // Storage quotas or private mode may prevent persistence.
     }
@@ -253,6 +271,20 @@ export class App {
 
   protected imageFailed(path: string): void {
     this.missingImages.update((paths) => new Set(paths).add(path));
+  }
+
+  protected roundPortraitFailed(id: number, path: string): void {
+    this.imageFailed(path);
+    const catalog = this.catalog();
+    const session = this.session();
+    if (!catalog || !session || session.ids[session.index] !== id) return;
+    this.catalog.set({ ...catalog, portraitIds: catalog.portraitIds.filter((character) => character !== id) });
+    if (session.choice !== null) {
+      this.next();
+      return;
+    }
+    const ids = session.ids.filter((character) => character !== id);
+    this.save({ ...session, ids, options: optionsFor(catalog, ids[session.index]) });
   }
 
   protected houseLinks(id: number): House[] {
