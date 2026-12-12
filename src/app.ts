@@ -47,8 +47,8 @@ export class App {
     const house = data.housesById.get(directHouseFor(data, id) ?? 0);
     const answer = answerFor(data, id, session);
     if (!character || !house || answer === undefined) return null;
-    const families = session.kind === 'characterToCharacter'
-      ? (session.choice === null ? relationshipFamilies(data, character, session.options) : [])
+    const families = session.choice !== null ? []
+      : session.kind === 'characterToCharacter' ? relationshipFamilies(data, character, session.options)
       : data.houseFamilyNames;
     const options = session.choice === null ? session.options : [answer];
     const choices = options.flatMap<AnswerChoice>((candidate) => {
@@ -73,7 +73,7 @@ export class App {
         if (round.kind === 'characterToCharacter' && id === session.relation?.answer) return [];
         return [{
           label, name: characterName(character), link: `#characters/${id}`, path: this.portrait(id),
-          sigil: false, imageTitle: null, family,
+          sigil: false, family,
         }];
       }).sort((a, b) => Number(!!b.path) - Number(!!a.path) || Number(a.family) - Number(b.family)).slice(0, 2);
     }
@@ -93,7 +93,7 @@ export class App {
       const crest = this.sigil(id);
       return [{
         label, name: house.name, link: `#houses/${id}`, path: crest?.path ?? null,
-        sigil: true, imageTitle: crest && crest.house !== house ? `Sigil of ${crest.house.name}` : null,
+        sigil: true,
       }];
     });
   });

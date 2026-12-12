@@ -157,13 +157,6 @@ export async function loadCatalog() {
 export type Catalog = Awaited<ReturnType<typeof loadCatalog>>;
 
 export function houseSigil(catalog: Catalog, id: number, unavailable: ReadonlySet<string>) {
-  // Set iteration visits ancestors in order of distance and skips repeat visits.
-  const candidates = new Set([id]);
-  for (const candidate of candidates) {
-    const art = catalog.art.sigils[candidate];
-    const house = catalog.housesById.get(candidate);
-    if (art && house && !unavailable.has(art.path)) return { ...art, house };
-    for (const parent of catalog.houseParents.get(candidate) ?? []) candidates.add(parent);
-  }
-  return null;
+  const art = catalog.art.sigils[id];
+  return art && !unavailable.has(art.path) ? art : null;
 }

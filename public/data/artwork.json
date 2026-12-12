@@ -7,11 +7,25 @@
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/2.jpg"
     },
+    "11": {
+      "path": "assets/portraits/11-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/105055/game-of-thrones-the-waif",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/11.jpg"
+    },
     "12": {
       "path": "assets/portraits/12.jpg",
       "source": "https://m.media-amazon.com/images/M/MV5BMTUxNjkwODczN15BMl5BanBnXkFtZTcwODMwNTgzNw@@._V1_SY1000_CR0,0,637,1000_AL_.jpg",
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/12.jpg"
+    },
+    "15": {
+      "path": "assets/portraits/15-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/105050/game-of-thrones-high-sparrow",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/15.jpg"
     },
     "16": {
       "path": "assets/portraits/16.jpg",
@@ -19,12 +33,26 @@
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/16.jpg"
     },
+    "19": {
+      "path": "assets/portraits/19-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/283200/game-of-thrones-septa-moelle",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/19.jpg"
+    },
     "20": {
       "path": "assets/portraits/20-photo.jpg",
       "source": "https://www.tvmaze.com/characters/15639/game-of-thrones-septa-mordane",
       "kind": "photo",
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/20.jpg"
+    },
+    "25": {
+      "path": "assets/portraits/25-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/283199/game-of-thrones-septa-scolera",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/25.jpg"
     },
     "27": {
       "path": "assets/portraits/27.jpg",
@@ -38,6 +66,13 @@
       "kind": "photo",
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/28.jpg"
+    },
+    "31": {
+      "path": "assets/portraits/31-photo.jpg",
+      "source": "https://www.looper.com/1462569/game-of-thrones-actors-passed-away/",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/31.jpg"
     },
     "33": {
       "path": "assets/portraits/33-photo.jpg",
@@ -102,6 +137,13 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aemon_bf.jpg",
       "kind": "illustration"
     },
+    "54": {
+      "path": "assets/portraits/54-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15660/game-of-thrones-maester-aemon",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/54.jpg"
+    },
     "55": {
       "path": "assets/portraits/55-photo.jpg",
       "source": "https://www.tvmaze.com/characters/1038308/house-of-the-dragon-prince-aemond-targaryen",
@@ -121,10 +163,24 @@
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/58.jpg"
     },
+    "60": {
+      "path": "assets/portraits/60-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/279765/game-of-thrones-aeron-greyjoy",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/60.jpg"
+    },
     "61": {
       "path": "assets/portraits/61.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aerys1.jpg",
       "kind": "illustration"
+    },
+    "62": {
+      "path": "assets/portraits/62-photo.jpg",
+      "source": "https://www.tvmaze.com/people/57956/david-rintoul",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/62.jpg"
     },
     "66": {
       "path": "assets/portraits/66.jpg",
@@ -162,9 +218,11 @@
       "kind": "illustration"
     },
     "109": {
-      "path": "assets/portraits/109.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alyssa_ja.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/109-photo.jpg",
+      "source": "https://www.tvmaze.com/people/374678/emeline-lambert",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/109.jpg"
     },
     "110": {
       "path": "assets/portraits/110.jpg",
@@ -177,6 +235,13 @@
       "kind": "photo",
       "photoContext": "cast",
       "croppedPath": "assets/portraits-face-cropped/115.jpg"
+    },
+    "125": {
+      "path": "assets/portraits/125-photo.jpg",
+      "source": "https://www.tvmaze.com/people/58078/paola-dionisotti",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/125.jpg"
     },
     "128": {
       "path": "assets/portraits/128.jpg",
@@ -213,6 +278,13 @@
       "source": "https://thronesapi.com/assets/images/yara-greyjoy.jpg",
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/150.jpg"
+    },
+    "153": {
+      "path": "assets/portraits/153-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14456/james-mchale",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/153.jpg"
     },
     "154": {
       "path": "assets/portraits/154-photo.jpg",
@@ -287,6 +359,13 @@
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/217.jpg"
     },
+    "223": {
+      "path": "assets/portraits/223-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/49568/game-of-thrones-ser-brynden-blackfish-tully",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/223.jpg"
+    },
     "230": {
       "path": "assets/portraits/230.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/cassana.jpg",
@@ -308,6 +387,13 @@
       "path": "assets/portraits/239.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/ceryse.jpg",
       "kind": "illustration"
+    },
+    "247": {
+      "path": "assets/portraits/247-photo.jpg",
+      "source": "https://www.tvmaze.com/people/71902/tom-varey",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/247.jpg"
     },
     "253": {
       "path": "assets/portraits/253-photo.jpg",
@@ -374,6 +460,13 @@
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/276.jpg"
     },
+    "303": {
+      "path": "assets/portraits/303-photo.jpg",
+      "source": "https://www.tvmaze.com/people/58089/jj-murphy",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/303.jpg"
+    },
     "313": {
       "path": "assets/portraits/313-photo.jpg",
       "source": "https://www.tvmaze.com/characters/292291/game-of-thrones-dickon-tarly",
@@ -418,6 +511,13 @@
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/339.jpg"
     },
+    "341": {
+      "path": "assets/portraits/341-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15719/game-of-thrones-eddison-tollett",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/341.jpg"
+    },
     "346": {
       "path": "assets/portraits/346-photo.jpg",
       "source": "https://www.tvmaze.com/characters/49569/game-of-thrones-lord-edmure-tully",
@@ -441,10 +541,19 @@
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/364.jpg"
     },
+    "380": {
+      "path": "assets/portraits/380-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14163/barrington-cullen",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/380.jpg"
+    },
     "385": {
-      "path": "assets/portraits/385.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/euron.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/385-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/279764/game-of-thrones-euron-greyjoy",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/385.jpg"
     },
     "400": {
       "path": "assets/portraits/400-photo.jpg",
@@ -468,6 +577,13 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/gerion.jpg",
       "kind": "illustration"
     },
+    "421": {
+      "path": "assets/portraits/421-photo.jpg",
+      "source": "https://www.imdb.com/title/tt4131606/characters/nm6793798/",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/421.jpg"
+    },
     "439": {
       "path": "assets/portraits/439.jpg",
       "source": "https://m.media-amazon.com/images/M/MV5BMzkzOTI0NjM3MV5BMl5BanBnXkFtZTcwMTY3ODg4OQ@@._V1_.jpg",
@@ -487,6 +603,13 @@
       "kind": "photo",
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/479.jpg"
+    },
+    "480": {
+      "path": "assets/portraits/480-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/618474/game-of-thrones-harry-strickland",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/480.jpg"
     },
     "481": {
       "path": "assets/portraits/481-photo.jpg",
@@ -609,11 +732,32 @@
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/571.jpg"
     },
+    "572": {
+      "path": "assets/portraits/572-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15641/game-of-thrones-lord-jon-arry",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/572.jpg"
+    },
     "583": {
       "path": "assets/portraits/583.jpg",
       "source": "https://thronesapi.com/assets/images/jon-snow.jpg",
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/583.jpg"
+    },
+    "585": {
+      "path": "assets/portraits/585-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14176/clive-mantle",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/585.jpg"
+    },
+    "586": {
+      "path": "assets/portraits/586-photo.jpg",
+      "source": "https://www.fotogramas.es/series-tv-noticias/g15562353/juego-de-tronos-todo-lo-que-necesitas-saber-del-episodio-6x09/",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/586.jpg"
     },
     "595": {
       "path": "assets/portraits/595-photo.jpg",
@@ -662,6 +806,20 @@
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/618.jpg"
     },
+    "622": {
+      "path": "assets/portraits/622-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14197/vincent-mccabe",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/622.jpg"
+    },
+    "638": {
+      "path": "assets/portraits/638-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/105045/game-of-thrones-lollys-stokeworth",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/638.jpg"
+    },
     "640": {
       "path": "assets/portraits/640-photo.jpg",
       "source": "https://www.tvmaze.com/characters/16035/game-of-thrones-ser-loras-tyrell",
@@ -675,6 +833,13 @@
       "kind": "photo",
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/641.jpg"
+    },
+    "642": {
+      "path": "assets/portraits/642-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1033083/house-of-the-dragon-lord-caswell",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/642.jpg"
     },
     "646": {
       "path": "assets/portraits/646-photo.jpg",
@@ -716,12 +881,26 @@
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/679.jpg"
     },
+    "680": {
+      "path": "assets/portraits/680-photo.jpg",
+      "source": "https://www.tvmaze.com/people/208896/joe-gaminara",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/680.jpg"
+    },
     "684": {
       "path": "assets/portraits/684-photo.jpg",
       "source": "https://www.tz.de/leben/serien/house-of-the-dragon-wer-spielt-lyonel-strong-zr-91805043.html",
       "kind": "photo",
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/684.jpg"
+    },
+    "688": {
+      "path": "assets/portraits/688-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/16124/game-of-thrones-lysa-arryn-tully",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/688.jpg"
     },
     "691": {
       "path": "assets/portraits/691-photo.jpg",
@@ -791,6 +970,20 @@
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/735.jpg"
     },
+    "739": {
+      "path": "assets/portraits/739-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/105017/game-of-thrones-melara-hetherspoon",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/739.jpg"
+    },
+    "742": {
+      "path": "assets/portraits/742-photo.jpg",
+      "source": "https://www.tvmaze.com/people/37756/samantha-spiro",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/742.jpg"
+    },
     "743": {
       "path": "assets/portraits/743.jpg",
       "source": "https://thronesapi.com/assets/images/melisandre.jpg",
@@ -841,6 +1034,13 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/orys.jpg",
       "kind": "illustration"
     },
+    "806": {
+      "path": "assets/portraits/806-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/276716/game-of-thrones-first-builder-othell-yarwyck",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/806.jpg"
+    },
     "808": {
       "path": "assets/portraits/808-photo.jpg",
       "source": "https://www.tvmaze.com/characters/839381/house-of-the-dragon-otto-hightower",
@@ -860,6 +1060,13 @@
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/827.jpg"
     },
+    "832": {
+      "path": "assets/portraits/832-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15746/game-of-thrones-qhorin-halfhand",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/832.jpg"
+    },
     "836": {
       "path": "assets/portraits/836.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/quellon.jpg",
@@ -869,6 +1076,13 @@
       "path": "assets/portraits/844.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/quentyn.jpg",
       "kind": "illustration"
+    },
+    "846": {
+      "path": "assets/portraits/846-photo.jpg",
+      "source": "https://www.tvmaze.com/people/40433/grahame-fox",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/846.jpg"
     },
     "849": {
       "path": "assets/portraits/849.jpg",
@@ -950,6 +1164,20 @@
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/878.jpg"
     },
+    "884": {
+      "path": "assets/portraits/884-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/49563/game-of-thrones-lord-rickard-karstark",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/884.jpg"
+    },
+    "887": {
+      "path": "assets/portraits/887-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/289617/game-of-thrones-lord-rickard-stark",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/887.jpg"
+    },
     "888": {
       "path": "assets/portraits/888-photo.jpg",
       "source": "https://www.tvmaze.com/characters/1272581/house-of-the-dragon-ser-rickard-thorne",
@@ -962,6 +1190,13 @@
       "source": "https://thronesapi.com/assets/images/rickon.jpg",
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/891.jpg"
+    },
+    "894": {
+      "path": "assets/portraits/894-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15677/game-of-thrones-robin-arryn",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/894.jpg"
     },
     "901": {
       "path": "assets/portraits/901.jpeg",
@@ -1075,6 +1310,13 @@
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/988.jpg"
     },
+    "994": {
+      "path": "assets/portraits/994-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14188/colin-carnegie",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/994.jpg"
+    },
     "1008": {
       "path": "assets/portraits/1008-photo.jpg",
       "source": "https://www.tvmaze.com/people/32018/rebecca-benson",
@@ -1142,6 +1384,20 @@
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/1067.jpg"
     },
+    "1068": {
+      "path": "assets/portraits/1068-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14155/brendan-mccormack",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1068.jpg"
+    },
+    "1069": {
+      "path": "assets/portraits/1069-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14184/matthew-scurfield",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1069.jpg"
+    },
     "1074": {
       "path": "assets/portraits/1074.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/victarion.jpg",
@@ -1164,6 +1420,20 @@
       "source": "https://thronesapi.com/assets/images/viserys-targaryan.jpg",
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/1079.jpg"
+    },
+    "1084": {
+      "path": "assets/portraits/1084-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/16038/game-of-thrones-lady-walda-bolton",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1084.jpg"
+    },
+    "1090": {
+      "path": "assets/portraits/1090-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/302458/game-of-thrones-black-walder-rivers",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1090.jpg"
     },
     "1093": {
       "path": "assets/portraits/1093-photo.jpg",
@@ -1191,9 +1461,25 @@
       "kind": "illustration"
     },
     "1116": {
-      "path": "assets/portraits/1116.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/willem_l.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/1116-photo.jpg",
+      "source": "https://www.tvmaze.com/people/246056/timothy-gibbons",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1116.jpg"
+    },
+    "1120": {
+      "path": "assets/portraits/1120-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14152/ryan-mckenna",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1120.jpg"
+    },
+    "1124": {
+      "path": "assets/portraits/1124-photo.jpg",
+      "source": "https://www.tvmaze.com/people/80345/sean-blowers",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1124.jpg"
     },
     "1131": {
       "path": "assets/portraits/1131-photo.jpg",
@@ -1208,6 +1494,13 @@
       "kind": "photo",
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/1132.jpg"
+    },
+    "1142": {
+      "path": "assets/portraits/1142-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/276713/game-of-thrones-ahko",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1142.jpg"
     },
     "1165": {
       "path": "assets/portraits/1165-photo.jpg",
@@ -1229,6 +1522,27 @@
       "kind": "photo",
       "photoContext": "cast",
       "croppedPath": "assets/portraits-face-cropped/1222.jpg"
+    },
+    "1238": {
+      "path": "assets/portraits/1238-photo.jpg",
+      "source": "https://www.tvmaze.com/people/41785/garry-mountaine",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1238.jpg"
+    },
+    "1242": {
+      "path": "assets/portraits/1242-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/276863/game-of-thrones-three-eyed-raven",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1242.jpg"
+    },
+    "1253": {
+      "path": "assets/portraits/1253-photo.jpg",
+      "source": "https://www.tvmaze.com/people/131312/colin-azzopardi",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1253.jpg"
     },
     "1293": {
       "path": "assets/portraits/1293.jpg",
@@ -1253,11 +1567,25 @@
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/1303.jpg"
     },
+    "1306": {
+      "path": "assets/portraits/1306-photo.jpg",
+      "source": "https://www.infobae.com/espana/2024/05/10/quien-es-ralph-ineson-el-nuevo-gran-villano-de-marvel/",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1306.jpg"
+    },
     "1319": {
       "path": "assets/portraits/1319.png",
       "source": "https://thronesapi.com/assets/images/davos-seaworth.png",
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/1319.jpg"
+    },
+    "1335": {
+      "path": "assets/portraits/1335-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/16125/game-of-thrones-ser-donnel-waynwood",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1335.jpg"
     },
     "1340": {
       "path": "assets/portraits/1340-photo.jpg",
@@ -1265,6 +1593,20 @@
       "kind": "photo",
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/1340.jpg"
+    },
+    "1345": {
+      "path": "assets/portraits/1345-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14227/david-coakley",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1345.jpg"
+    },
+    "1346": {
+      "path": "assets/portraits/1346-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/578424/game-of-thrones-khal-drogo",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1346.jpg"
     },
     "1355": {
       "path": "assets/portraits/1355.jpg",
@@ -1281,6 +1623,13 @@
       "source": "https://thronesapi.com/assets/images/gendry.jpg",
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/1418.jpg"
+    },
+    "1419": {
+      "path": "assets/portraits/1419-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1035886/house-of-the-dragon-maester-gerardys",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1419.jpg"
     },
     "1427": {
       "path": "assets/portraits/1427.jpg",
@@ -1304,6 +1653,13 @@
       "path": "assets/portraits/1462.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/haegon_bf.jpg",
       "kind": "illustration"
+    },
+    "1471": {
+      "path": "assets/portraits/1471-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14223/roy-dotrice",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1471.jpg"
     },
     "1501": {
       "path": "assets/portraits/1501-photo.jpg",
@@ -1346,6 +1702,13 @@
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/1523.jpg"
     },
+    "1526": {
+      "path": "assets/portraits/1526-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14230/paul-caddell",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1526.jpg"
+    },
     "1527": {
       "path": "assets/portraits/1527.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jaehaera.jpg",
@@ -1362,11 +1725,32 @@
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/1532.jpg"
     },
+    "1548": {
+      "path": "assets/portraits/1548-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15653/game-of-thrones-jhiqui",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1548.jpg"
+    },
+    "1559": {
+      "path": "assets/portraits/1559-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14196/gerry-obrien",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1559.jpg"
+    },
     "1560": {
       "path": "assets/portraits/1560.jpg",
       "source": "https://thronesapi.com/assets/images/jorah-mormont.jpg",
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/1560.jpg"
+    },
+    "1577": {
+      "path": "assets/portraits/1577-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/16069/game-of-thrones-karl-tanner",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1577.jpg"
     },
     "1594": {
       "path": "assets/portraits/1594-photo.jpg",
@@ -1375,10 +1759,38 @@
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/1594.jpg"
     },
+    "1596": {
+      "path": "assets/portraits/1596-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14151/kevin-keenan",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1596.jpg"
+    },
     "1608": {
       "path": "assets/portraits/1608.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/larra.jpg",
       "kind": "illustration"
+    },
+    "1613": {
+      "path": "assets/portraits/1613-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/294970/game-of-thrones-lem-lemoncloak",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1613.jpg"
+    },
+    "1626": {
+      "path": "assets/portraits/1626-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15715/game-of-thrones-lommy-greenhands",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1626.jpg"
+    },
+    "1630": {
+      "path": "assets/portraits/1630-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15763/game-of-thrones-rattleshirt",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1630.jpg"
     },
     "1649": {
       "path": "assets/portraits/1649-photo.jpg",
@@ -1386,6 +1798,27 @@
       "kind": "photo",
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/1649.jpg"
+    },
+    "1650": {
+      "path": "assets/portraits/1650-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/279904/game-of-thrones-young-lyanna-stark",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1650.jpg"
+    },
+    "1658": {
+      "path": "assets/portraits/1658-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14894/neil-fingleton",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1658.jpg"
+    },
+    "1659": {
+      "path": "assets/portraits/1659-photo.jpg",
+      "source": "https://www.tvmaze.com/people/50676/jodhi-may",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1659.jpg"
     },
     "1666": {
       "path": "assets/portraits/1666.jpg",
@@ -1400,6 +1833,20 @@
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/1667.jpg"
     },
+    "1670": {
+      "path": "assets/portraits/1670-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14149/emun-elliott",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1670.jpg"
+    },
+    "1677": {
+      "path": "assets/portraits/1677-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14154/susie-kelly",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1677.jpg"
+    },
     "1683": {
       "path": "assets/portraits/1683-photo.jpg",
       "source": "https://www.tvmaze.com/characters/15722/game-of-thrones-matthos-seaworth",
@@ -1407,16 +1854,58 @@
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/1683.jpg"
     },
+    "1699": {
+      "path": "assets/portraits/1699-photo.jpg",
+      "source": "https://www.tvmaze.com/people/54609/david-horovitch",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1699.jpg"
+    },
+    "1703": {
+      "path": "assets/portraits/1703-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/16010/game-of-thrones-mero",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1703.jpg"
+    },
+    "1708": {
+      "path": "assets/portraits/1708-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/49543/game-of-thrones-mirri-maz-duur",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1708.jpg"
+    },
     "1709": {
       "path": "assets/portraits/1709.jpeg",
       "source": "https://thronesapi.com/assets/images/missandei.jpeg",
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/1709.jpg"
     },
+    "1733": {
+      "path": "assets/portraits/1733-photo.jpg",
+      "source": "https://www.tvmaze.com/people/39474/andy-moore",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1733.jpg"
+    },
     "1741": {
       "path": "assets/portraits/1741.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/mya_stone.jpg",
       "kind": "illustration"
+    },
+    "1742": {
+      "path": "assets/portraits/1742-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/49539/game-of-thrones-mycah",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1742.jpg"
+    },
+    "1746": {
+      "path": "assets/portraits/1746-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/839383/house-of-the-dragon-mysaria",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1746.jpg"
     },
     "1749": {
       "path": "assets/portraits/1749-photo.jpg",
@@ -1453,6 +1942,13 @@
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/1781.jpg"
     },
+    "1786": {
+      "path": "assets/portraits/1786-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/1030234/house-of-the-dragon-grand-maester-orwyle",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1786.jpg"
+    },
     "1787": {
       "path": "assets/portraits/1787.jpg",
       "source": "https://m.media-amazon.com/images/M/MV5BMjI4NjY0ODY2OV5BMl5BanBnXkFtZTcwMzU5ODg4OQ@@._V1_.jpg",
@@ -1465,6 +1961,20 @@
       "kind": "photo",
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/1812.jpg"
+    },
+    "1814": {
+      "path": "assets/portraits/1814-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14212/andy-kellegher",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1814.jpg"
+    },
+    "1821": {
+      "path": "assets/portraits/1821-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/16011/game-of-thrones-prendahl-na-ghezn",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1821.jpg"
     },
     "1825": {
       "path": "assets/portraits/1825-photo.jpg",
@@ -1515,9 +2025,11 @@
       "croppedPath": "assets/portraits-face-cropped/1856.jpg"
     },
     "1873": {
-      "path": "assets/portraits/1873.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaego.jpg",
-      "kind": "illustration"
+      "path": "assets/portraits/1873-photo.jpg",
+      "source": "https://www.tvmaze.com/people/33101/wren-ros-elliot-sloan",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1873.jpg"
     },
     "1880": {
       "path": "assets/portraits/1880.jpg",
@@ -1537,6 +2049,13 @@
       "photoContext": "cast",
       "croppedPath": "assets/portraits-face-cropped/1903.jpg"
     },
+    "1916": {
+      "path": "assets/portraits/1916-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14187/bryan-mccaugherty",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1916.jpg"
+    },
     "1925": {
       "path": "assets/portraits/1925-photo.jpg",
       "source": "https://www.tvmaze.com/characters/15973/game-of-thrones-salladhor-saan",
@@ -1544,16 +2063,37 @@
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/1925.jpg"
     },
+    "1935": {
+      "path": "assets/portraits/1935-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15999/game-of-thrones-selyse-baratheon",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1935.jpg"
+    },
     "1938": {
       "path": "assets/portraits/1938.jpg",
       "source": "https://thronesapi.com/assets/images/shae.jpg",
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/1938.jpg"
     },
+    "1939": {
+      "path": "assets/portraits/1939-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14179/mark-lewis-jones",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1939.jpg"
+    },
     "1944": {
       "path": "assets/portraits/1944.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/shiera.jpg",
       "kind": "illustration"
+    },
+    "1956": {
+      "path": "assets/portraits/1956-photo.jpg",
+      "source": "https://www.tvmaze.com/people/232572/ben-dilloway",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1956.jpg"
     },
     "1963": {
       "path": "assets/portraits/1963.jpg",
@@ -1567,6 +2107,13 @@
       "kind": "photo",
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/1966.jpg"
+    },
+    "1968": {
+      "path": "assets/portraits/1968-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14167/stephen-don",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/1968.jpg"
     },
     "1972": {
       "path": "assets/portraits/1972.jpg",
@@ -1585,6 +2132,13 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/tanselle.jpg",
       "kind": "illustration"
     },
+    "1990": {
+      "path": "assets/portraits/1990-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/16608/game-of-thrones-braavosi-captain",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/1990.jpg"
+    },
     "1994": {
       "path": "assets/portraits/1994-photo.jpg",
       "source": "https://www.tvmaze.com/people/14217/anthony-morris",
@@ -1598,12 +2152,54 @@
       "kind": "photo",
       "croppedPath": "assets/portraits-face-cropped/2002.jpg"
     },
+    "2009": {
+      "path": "assets/portraits/2009-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14214/tobias-winter",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/2009.jpg"
+    },
+    "2013": {
+      "path": "assets/portraits/2013-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15725/game-of-thrones-tobho-mott",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/2013.jpg"
+    },
+    "2020": {
+      "path": "assets/portraits/2020-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14172/phil-dixon",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/2020.jpg"
+    },
+    "2024": {
+      "path": "assets/portraits/2024-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/15624/game-of-thrones-tormund-giantsbane",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/2024.jpg"
+    },
+    "2040": {
+      "path": "assets/portraits/2040-photo.jpg",
+      "source": "https://www.tvmaze.com/characters/16589/game-of-thrones-tycho-nestoris",
+      "kind": "photo",
+      "photoContext": "in-character",
+      "croppedPath": "assets/portraits-face-cropped/2040.jpg"
+    },
     "2041": {
       "path": "assets/portraits/2041-photo.jpg",
       "source": "https://www.tvmaze.com/characters/105057/game-of-thrones-tyene-sand",
       "kind": "photo",
       "photoContext": "in-character",
       "croppedPath": "assets/portraits-face-cropped/2041.jpg"
+    },
+    "2068": {
+      "path": "assets/portraits/2068-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14175/graham-charles",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/2068.jpg"
     },
     "2069": {
       "path": "assets/portraits/2069.jpg",
@@ -1615,6 +2211,20 @@
       "path": "assets/portraits/2071.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/visenya_d.jpg",
       "kind": "illustration"
+    },
+    "2076": {
+      "path": "assets/portraits/2076-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14164/barry-oconnor",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/2076.jpg"
+    },
+    "2077": {
+      "path": "assets/portraits/2077-photo.jpg",
+      "source": "https://www.tvmaze.com/people/14425/jamie-michie",
+      "kind": "photo",
+      "photoContext": "cast",
+      "croppedPath": "assets/portraits-face-cropped/2077.jpg"
     },
     "2118": {
       "path": "assets/portraits/2118-photo.jpg",
@@ -1637,9 +2247,29 @@
     }
   },
   "sigils": {
+    "1": {
+      "path": "assets/sigils/1.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Algood"
+    },
+    "2": {
+      "path": "assets/sigils/2.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Allyrion"
+    },
+    "4": {
+      "path": "assets/sigils/4.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Ambrose"
+    },
+    "5": {
+      "path": "assets/sigils/5.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Appleton"
+    },
     "7": {
       "path": "assets/sigils/7.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/vale/arryn.png"
+    },
+    "8": {
+      "path": "assets/sigils/8.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Cendregu%C3%A9"
     },
     "10": {
       "path": "assets/sigils/10.png",
@@ -1648,6 +2278,18 @@
     "11": {
       "path": "assets/sigils/11.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/vale/baelish_fingers.png"
+    },
+    "12": {
+      "path": "assets/sigils/12.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Boule"
+    },
+    "13": {
+      "path": "assets/sigils/13.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Fl%C3%A9aufort"
+    },
+    "14": {
+      "path": "assets/sigils/14.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Bar_Emmon"
     },
     "15": {
       "path": "assets/sigils/15.png",
@@ -1661,25 +2303,177 @@
       "path": "assets/sigils/17.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/stormlands/baratheon_storms_end.png"
     },
+    "18": {
+      "path": "assets/sigils/18.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_des_Essaims"
+    },
+    "19": {
+      "path": "assets/sigils/19.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Belmore"
+    },
+    "20": {
+      "path": "assets/sigils/20.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Bettley"
+    },
+    "22": {
+      "path": "assets/sigils/22.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_N%C3%A8grebar"
+    },
     "23": {
       "path": "assets/sigils/23.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/crownlands/blackfyre.png"
+    },
+    "24": {
+      "path": "assets/sigils/24.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Noirmont"
+    },
+    "26": {
+      "path": "assets/sigils/26.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Noirmar%C3%A9es"
     },
     "27": {
       "path": "assets/sigils/27.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/riverlands/blackwood.png"
     },
+    "28": {
+      "path": "assets/sigils/28.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Blatane"
+    },
+    "29": {
+      "path": "assets/sigils/29.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Blount"
+    },
+    "33": {
+      "path": "assets/sigils/33.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Boulin"
+    },
     "34": {
       "path": "assets/sigils/34.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/bolton.png"
+    },
+    "36": {
+      "path": "assets/sigils/36.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Botley"
     },
     "37": {
       "path": "assets/sigils/37.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/riverlands/bracken.png"
     },
+    "40": {
+      "path": "assets/sigils/40.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Brax"
+    },
+    "43": {
+      "path": "assets/sigils/43.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Bridges"
+    },
+    "46": {
+      "path": "assets/sigils/46.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Geneste"
+    },
+    "48": {
+      "path": "assets/sigils/48.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Brune_de_Combebrune"
+    },
+    "50": {
+      "path": "assets/sigils/50.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Buckler"
+    },
+    "51": {
+      "path": "assets/sigils/51.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Buckwell"
+    },
+    "52": {
+      "path": "assets/sigils/52.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Bulwer"
+    },
+    "53": {
+      "path": "assets/sigils/53.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Burley"
+    },
+    "54": {
+      "path": "assets/sigils/54.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Brousse"
+    },
+    "55": {
+      "path": "assets/sigils/55.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Beurpuits"
+    },
+    "56": {
+      "path": "assets/sigils/56.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Boulleau"
+    },
+    "57": {
+      "path": "assets/sigils/57.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Pr%C3%A9deaux"
+    },
+    "58": {
+      "path": "assets/sigils/58.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Cafferen"
+    },
+    "59": {
+      "path": "assets/sigils/59.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Cargyll"
+    },
+    "60": {
+      "path": "assets/sigils/60.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Caron"
+    },
+    "61": {
+      "path": "assets/sigils/61.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Cassel"
+    },
+    "63": {
+      "path": "assets/sigils/63.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Caswell"
+    },
+    "65": {
+      "path": "assets/sigils/65.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Celtigar"
+    },
+    "66": {
+      "path": "assets/sigils/66.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Cerwyn"
+    },
+    "68": {
+      "path": "assets/sigils/68.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Charlton"
+    },
+    "69": {
+      "path": "assets/sigils/69.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Chelsted"
+    },
+    "70": {
+      "path": "assets/sigils/70.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Chester"
+    },
+    "71": {
+      "path": "assets/sigils/71.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Chyttering"
+    },
     "72": {
       "path": "assets/sigils/72.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/westerlands/clegane.png"
+    },
+    "74": {
+      "path": "assets/sigils/74.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Chantecoq"
+    },
+    "75": {
+      "path": "assets/sigils/75.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Morru"
+    },
+    "76": {
+      "path": "assets/sigils/76.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Froideseaux"
+    },
+    "77": {
+      "path": "assets/sigils/77.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Cole"
+    },
+    "78": {
+      "path": "assets/sigils/78.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Cardon"
     },
     "80": {
       "path": "assets/sigils/80.png",
@@ -1689,57 +2483,657 @@
       "path": "assets/sigils/81.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/vale/corbray.png"
     },
+    "82": {
+      "path": "assets/sigils/82.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Cordwayner"
+    },
+    "83": {
+      "path": "assets/sigils/83.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Costayne"
+    },
+    "86": {
+      "path": "assets/sigils/86.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Crakehall"
+    },
+    "87": {
+      "path": "assets/sigils/87.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Crane"
+    },
+    "89": {
+      "path": "assets/sigils/89.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Cressey"
+    },
+    "90": {
+      "path": "assets/sigils/90.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Rhamp"
+    },
+    "91": {
+      "path": "assets/sigils/91.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Cuy"
+    },
+    "92": {
+      "path": "assets/sigils/92.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Dalt"
+    },
+    "95": {
+      "path": "assets/sigils/95.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Sombrelyn"
+    },
+    "97": {
+      "path": "assets/sigils/97.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Darry"
+    },
     "99": {
       "path": "assets/sigils/99.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/dorne/dayne.png"
+    },
+    "101": {
+      "path": "assets/sigils/101.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Doguette"
+    },
+    "102": {
+      "path": "assets/sigils/102.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Dondarrion"
+    },
+    "103": {
+      "path": "assets/sigils/103.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Donniger"
+    },
+    "105": {
+      "path": "assets/sigils/105.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Drox"
+    },
+    "106": {
+      "path": "assets/sigils/106.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Timbal"
+    },
+    "108": {
+      "path": "assets/sigils/108.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Dunn"
     },
     "111": {
       "path": "assets/sigils/111.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/dustin.png"
     },
+    "112": {
+      "path": "assets/sigils/112.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Edgerton"
+    },
+    "113": {
+      "path": "assets/sigils/113.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Egen"
+    },
+    "114": {
+      "path": "assets/sigils/114.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Elesham"
+    },
+    "115": {
+      "path": "assets/sigils/115.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Erongu%C3%A9"
+    },
+    "116": {
+      "path": "assets/sigils/116.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Errol"
+    },
+    "117": {
+      "path": "assets/sigils/117.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Estremont"
+    },
+    "118": {
+      "path": "assets/sigils/118.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Estren"
+    },
+    "119": {
+      "path": "assets/sigils/119.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Falli%C3%A8res"
+    },
+    "120": {
+      "path": "assets/sigils/120.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Farman"
+    },
+    "121": {
+      "path": "assets/sigils/121.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Farring"
+    },
+    "123": {
+      "path": "assets/sigils/123.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Vendeloyn_de_Lumi%C3%A8re_Isol%C3%A9e"
+    },
+    "124": {
+      "path": "assets/sigils/124.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Fell"
+    },
+    "125": {
+      "path": "assets/sigils/125.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Saline"
+    },
+    "126": {
+      "path": "assets/sigils/126.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Ferren"
+    },
+    "131": {
+      "path": "assets/sigils/131.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Flint_de_Pouce-Flint"
+    },
+    "132": {
+      "path": "assets/sigils/132.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Flint_de_La_Veuve"
+    },
+    "133": {
+      "path": "assets/sigils/133.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Florent"
+    },
+    "134": {
+      "path": "assets/sigils/134.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Follard"
+    },
+    "135": {
+      "path": "assets/sigils/135.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Pi%C3%A8dre"
+    },
+    "137": {
+      "path": "assets/sigils/137.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Pi%C3%A8te"
+    },
+    "138": {
+      "path": "assets/sigils/138.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Forestier"
+    },
+    "139": {
+      "path": "assets/sigils/139.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Fossovoie_pomme-rouge"
+    },
+    "140": {
+      "path": "assets/sigils/140.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Fossovoie_pomme-verte"
+    },
+    "141": {
+      "path": "assets/sigils/141.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Poulet"
+    },
     "143": {
       "path": "assets/sigils/143.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/riverlands/frey.png"
+    },
+    "146": {
+      "path": "assets/sigils/146.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Gargalen"
+    },
+    "147": {
+      "path": "assets/sigils/147.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Garner"
+    },
+    "148": {
+      "path": "assets/sigils/148.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Gaunt"
+    },
+    "150": {
+      "path": "assets/sigils/150.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Glover"
+    },
+    "151": {
+      "path": "assets/sigils/151.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Bonru"
+    },
+    "155": {
+      "path": "assets/sigils/155.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Bonfr%C3%A8re_de_Cormartel"
+    },
+    "158": {
+      "path": "assets/sigils/158.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Go%C3%BCer"
+    },
+    "159": {
+      "path": "assets/sigils/159.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Graceford"
+    },
+    "160": {
+      "path": "assets/sigils/160.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Grafton"
+    },
+    "161": {
+      "path": "assets/sigils/161.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Grandison"
+    },
+    "162": {
+      "path": "assets/sigils/162.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Graves"
+    },
+    "163": {
+      "path": "assets/sigils/163.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Verchamps"
+    },
+    "166": {
+      "path": "assets/sigils/166.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Grell"
     },
     "169": {
       "path": "assets/sigils/169.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/iron_islands/greyjoy.png"
     },
+    "171": {
+      "path": "assets/sigils/171.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Grimm"
+    },
+    "172": {
+      "path": "assets/sigils/172.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Foin"
+    },
+    "173": {
+      "path": "assets/sigils/173.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Hamell"
+    },
+    "174": {
+      "path": "assets/sigils/174.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Harclay"
+    },
+    "176": {
+      "path": "assets/sigils/176.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Hardyng"
+    },
+    "178": {
+      "path": "assets/sigils/178.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Harloi"
+    },
+    "182": {
+      "path": "assets/sigils/182.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Harlton"
+    },
+    "183": {
+      "path": "assets/sigils/183.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Herpivoie"
+    },
+    "184": {
+      "path": "assets/sigils/184.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Harte"
+    },
+    "185": {
+      "path": "assets/sigils/185.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Piquem%C3%A8che"
+    },
+    "186": {
+      "path": "assets/sigils/186.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Hastif"
+    },
+    "187": {
+      "path": "assets/sigils/187.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Hawick"
+    },
+    "188": {
+      "path": "assets/sigils/188.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Aub%C3%A9pin"
+    },
+    "189": {
+      "path": "assets/sigils/189.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Fengu%C3%A9"
+    },
+    "191": {
+      "path": "assets/sigils/191.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Herston"
+    },
+    "192": {
+      "path": "assets/sigils/192.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Hersy"
+    },
+    "193": {
+      "path": "assets/sigils/193.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Cuill%C3%AAtre"
+    },
+    "194": {
+      "path": "assets/sigils/194.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Hou%C3%ABtt"
+    },
     "195": {
       "path": "assets/sigils/195.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/reach/hightower.png"
+    },
+    "198": {
+      "path": "assets/sigils/198.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Hollard"
+    },
+    "202": {
+      "path": "assets/sigils/202.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Corbois"
+    },
+    "203": {
+      "path": "assets/sigils/203.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Horpe"
+    },
+    "206": {
+      "path": "assets/sigils/206.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Hunt"
+    },
+    "207": {
+      "path": "assets/sigils/207.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Veneur"
+    },
+    "208": {
+      "path": "assets/sigils/208.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Hutcheson"
+    },
+    "209": {
+      "path": "assets/sigils/209.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Milopin"
+    },
+    "211": {
+      "path": "assets/sigils/211.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Ironsmith"
+    },
+    "212": {
+      "path": "assets/sigils/212.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Jast"
+    },
+    "213": {
+      "path": "assets/sigils/213.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Jordayne"
     },
     "215": {
       "path": "assets/sigils/215.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/karstark.png"
     },
+    "217": {
+      "path": "assets/sigils/217.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Kellington"
+    },
+    "218": {
+      "path": "assets/sigils/218.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Kenning_de_Harloi"
+    },
+    "219": {
+      "path": "assets/sigils/219.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Kenning_de_Kayce"
+    },
+    "220": {
+      "path": "assets/sigils/220.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Potaunoir"
+    },
+    "221": {
+      "path": "assets/sigils/221.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Kidwell"
+    },
+    "222": {
+      "path": "assets/sigils/222.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Knott"
+    },
+    "226": {
+      "path": "assets/sigils/226.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Lake"
+    },
+    "227": {
+      "path": "assets/sigils/227.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Longegarde"
+    },
     "229": {
       "path": "assets/sigils/229.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/westerlands/lannister.png"
+    },
+    "230": {
+      "path": "assets/sigils/230.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Fichier%3ABlason-lannister-alt3-2014-v01-256px.png"
+    },
+    "234": {
+      "path": "assets/sigils/234.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Lefford"
+    },
+    "235": {
+      "path": "assets/sigils/235.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Bonleu"
+    },
+    "236": {
+      "path": "assets/sigils/236.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Lideuil"
+    },
+    "237": {
+      "path": "assets/sigils/237.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Lightfoot"
+    },
+    "238": {
+      "path": "assets/sigils/238.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Lipps"
+    },
+    "239": {
+      "path": "assets/sigils/239.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Locke"
+    },
+    "244": {
+      "path": "assets/sigils/244.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Lonbec"
+    },
+    "245": {
+      "path": "assets/sigils/245.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Lorch"
+    },
+    "246": {
+      "path": "assets/sigils/246.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Lothston"
+    },
+    "247": {
+      "path": "assets/sigils/247.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Lowther"
+    },
+    "248": {
+      "path": "assets/sigils/248.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Lyberr"
+    },
+    "249": {
+      "path": "assets/sigils/249.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Lychester"
+    },
+    "250": {
+      "path": "assets/sigils/250.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Lydden"
+    },
+    "251": {
+      "path": "assets/sigils/251.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Lynderly"
+    },
+    "252": {
+      "path": "assets/sigils/252.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Magnar"
+    },
+    "253": {
+      "path": "assets/sigils/253.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Mallery"
+    },
+    "254": {
+      "path": "assets/sigils/254.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Mallister"
     },
     "255": {
       "path": "assets/sigils/255.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/manderly.png"
     },
+    "256": {
+      "path": "assets/sigils/256.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Manning"
+    },
+    "257": {
+      "path": "assets/sigils/257.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Forrest"
+    },
     "258": {
       "path": "assets/sigils/258.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/westerlands/marbrand.png"
+    },
+    "259": {
+      "path": "assets/sigils/259.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Marsh"
+    },
+    "260": {
+      "path": "assets/sigils/260.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Massey"
+    },
+    "261": {
+      "path": "assets/sigils/261.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_de_la_Nou%C3%AB"
+    },
+    "262": {
+      "path": "assets/sigils/262.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Melcolm"
+    },
+    "263": {
+      "path": "assets/sigils/263.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Merlyn"
     },
     "264": {
       "path": "assets/sigils/264.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/reach/merryweather.png"
     },
+    "265": {
+      "path": "assets/sigils/265.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Mertyns"
+    },
+    "266": {
+      "path": "assets/sigils/266.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Middlebury"
+    },
+    "267": {
+      "path": "assets/sigils/267.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Mollen"
+    },
+    "268": {
+      "path": "assets/sigils/268.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Moore"
+    },
+    "269": {
+      "path": "assets/sigils/269.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Mouton"
+    },
+    "270": {
+      "path": "assets/sigils/270.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Moreland"
+    },
     "271": {
       "path": "assets/sigils/271.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/mormont.png"
+    },
+    "272": {
+      "path": "assets/sigils/272.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Morrigen"
+    },
+    "273": {
+      "path": "assets/sigils/273.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Moss"
+    },
+    "275": {
+      "path": "assets/sigils/275.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Mullendore"
+    },
+    "276": {
+      "path": "assets/sigils/276.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Mossegonde"
+    },
+    "277": {
+      "path": "assets/sigils/277.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Myatt"
+    },
+    "281": {
+      "path": "assets/sigils/281.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Norcroix"
+    },
+    "282": {
+      "path": "assets/sigils/282.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Norroit"
+    },
+    "283": {
+      "path": "assets/sigils/283.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Norridge"
     },
     "285": {
       "path": "assets/sigils/285.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/dorne/martell.png"
     },
+    "286": {
+      "path": "assets/sigils/286.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_du_Rouvre"
+    },
+    "287": {
+      "path": "assets/sigils/287.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Oldflowers"
+    },
+    "288": {
+      "path": "assets/sigils/288.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Orquebois"
+    },
+    "289": {
+      "path": "assets/sigils/289.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Orme"
+    },
+    "292": {
+      "path": "assets/sigils/292.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Overton"
+    },
+    "293": {
+      "path": "assets/sigils/293.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Paege"
+    },
+    "294": {
+      "path": "assets/sigils/294.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Parren"
+    },
     "295": {
       "path": "assets/sigils/295.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/westerlands/payne.png"
+    },
+    "296": {
+      "path": "assets/sigils/296.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Peake"
+    },
+    "297": {
+      "path": "assets/sigils/297.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Cossepois"
+    },
+    "299": {
+      "path": "assets/sigils/299.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Dombecq"
+    },
+    "300": {
+      "path": "assets/sigils/300.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Penrose"
+    },
+    "302": {
+      "path": "assets/sigils/302.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Piper"
+    },
+    "303": {
+      "path": "assets/sigils/303.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Pr%C3%BCnh"
+    },
+    "304": {
+      "path": "assets/sigils/304.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Pommingham"
+    },
+    "305": {
+      "path": "assets/sigils/305.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Poole"
+    },
+    "306": {
+      "path": "assets/sigils/306.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Prestre"
+    },
+    "307": {
+      "path": "assets/sigils/307.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Pryor"
+    },
+    "308": {
+      "path": "assets/sigils/308.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Pyle"
+    },
+    "310": {
+      "path": "assets/sigils/310.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Qoherys"
+    },
+    "311": {
+      "path": "assets/sigils/311.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Qorgyle"
+    },
+    "315": {
+      "path": "assets/sigils/315.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Redding"
+    },
+    "316": {
+      "path": "assets/sigils/316.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Rougefort"
     },
     "317": {
       "path": "assets/sigils/317.png",
@@ -1749,6 +3143,42 @@
       "path": "assets/sigils/318.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/reed.png"
     },
+    "319": {
+      "path": "assets/sigils/319.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Reyne"
+    },
+    "320": {
+      "path": "assets/sigils/320.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Rhysling"
+    },
+    "321": {
+      "path": "assets/sigils/321.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Risley"
+    },
+    "322": {
+      "path": "assets/sigils/322.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Rogers"
+    },
+    "323": {
+      "path": "assets/sigils/323.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Grondegu%C3%A9"
+    },
+    "324": {
+      "path": "assets/sigils/324.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Racin"
+    },
+    "325": {
+      "path": "assets/sigils/325.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Rosby"
+    },
+    "326": {
+      "path": "assets/sigils/326.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Rowan"
+    },
+    "327": {
+      "path": "assets/sigils/327.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Roxton"
+    },
     "328": {
       "path": "assets/sigils/328.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/vale/royce.png"
@@ -1757,13 +3187,153 @@
       "path": "assets/sigils/329.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/vale/royce_gates_moon.png"
     },
+    "330": {
+      "path": "assets/sigils/330.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Montmarri"
+    },
+    "331": {
+      "path": "assets/sigils/331.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Rouxtigre"
+    },
+    "333": {
+      "path": "assets/sigils/333.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Ryger"
+    },
+    "334": {
+      "path": "assets/sigils/334.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Rykker"
+    },
+    "335": {
+      "path": "assets/sigils/335.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Ryswell"
+    },
+    "336": {
+      "path": "assets/sigils/336.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Salfalaise"
+    },
+    "337": {
+      "path": "assets/sigils/337.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Santagar"
+    },
+    "338": {
+      "path": "assets/sigils/338.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Sarschamp"
+    },
+    "339": {
+      "path": "assets/sigils/339.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Sarwyck"
+    },
     "340": {
       "path": "assets/sigils/340.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/stormlands/seaworth.png"
     },
+    "341": {
+      "path": "assets/sigils/341.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Selmy"
+    },
+    "342": {
+      "path": "assets/sigils/342.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Serrett"
+    },
+    "343": {
+      "path": "assets/sigils/343.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Serry"
+    },
+    "345": {
+      "path": "assets/sigils/345.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Chauney"
+    },
+    "349": {
+      "path": "assets/sigils/349.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Shermer"
+    },
+    "350": {
+      "path": "assets/sigils/350.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Shett"
+    },
+    "352": {
+      "path": "assets/sigils/352.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Ardoise"
+    },
+    "353": {
+      "path": "assets/sigils/353.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Sloane"
+    },
+    "354": {
+      "path": "assets/sigils/354.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Slynt"
+    },
+    "356": {
+      "path": "assets/sigils/356.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Sparr"
+    },
+    "357": {
+      "path": "assets/sigils/357.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_L%C3%A9picier"
+    },
+    "359": {
+      "path": "assets/sigils/359.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Gerblance"
+    },
+    "360": {
+      "path": "assets/sigils/360.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Staedmon"
+    },
+    "361": {
+      "path": "assets/sigils/361.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Stane"
+    },
     "362": {
       "path": "assets/sigils/362.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/stark.png"
+    },
+    "363": {
+      "path": "assets/sigils/363.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Staunton"
+    },
+    "364": {
+      "path": "assets/sigils/364.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Castelfoyer"
+    },
+    "365": {
+      "path": "assets/sigils/365.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Maisonpierre"
+    },
+    "369": {
+      "path": "assets/sigils/369.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Fort"
+    },
+    "370": {
+      "path": "assets/sigils/370.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Sunderland"
+    },
+    "371": {
+      "path": "assets/sigils/371.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Valleuse"
+    },
+    "372": {
+      "path": "assets/sigils/372.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Solverre"
+    },
+    "373": {
+      "path": "assets/sigils/373.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Swann"
+    },
+    "374": {
+      "path": "assets/sigils/374.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Swyft"
+    },
+    "375": {
+      "path": "assets/sigils/375.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Swygert"
+    },
+    "376": {
+      "path": "assets/sigils/376.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Tallhart"
+    },
+    "377": {
+      "path": "assets/sigils/377.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Tarbeck"
     },
     "378": {
       "path": "assets/sigils/378.png",
@@ -1777,60 +3347,227 @@
       "path": "assets/sigils/380.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/stormlands/tarth.png"
     },
+    "381": {
+      "path": "assets/sigils/381.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Tawney"
+    },
+    "383": {
+      "path": "assets/sigils/383.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Templeton"
+    },
     "385": {
       "path": "assets/sigils/385.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/thenn.png"
+    },
+    "386": {
+      "path": "assets/sigils/386.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Thorne"
+    },
+    "387": {
+      "path": "assets/sigils/387.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Toland"
+    },
+    "388": {
+      "path": "assets/sigils/388.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Tallett"
+    },
+    "391": {
+      "path": "assets/sigils/391.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Tourelles"
+    },
+    "392": {
+      "path": "assets/sigils/392.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Tignac"
+    },
+    "393": {
+      "path": "assets/sigils/393.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Trant"
+    },
+    "394": {
+      "path": "assets/sigils/394.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Tudbury"
     },
     "395": {
       "path": "assets/sigils/395.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/riverlands/tully.png"
     },
+    "396": {
+      "path": "assets/sigils/396.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Tournebaie"
+    },
+    "397": {
+      "path": "assets/sigils/397.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Fichier:Blason-perso-garlanTyrell-2014-v01-256px.png"
+    },
     "398": {
       "path": "assets/sigils/398.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/reach/tyrell.png"
+    },
+    "399": {
+      "path": "assets/sigils/399.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Uffering"
+    },
+    "400": {
+      "path": "assets/sigils/400.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Uller"
     },
     "401": {
       "path": "assets/sigils/401.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/north/umber.png"
     },
+    "402": {
+      "path": "assets/sigils/402.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Descarpe"
+    },
+    "403": {
+      "path": "assets/sigils/403.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_le_Voi"
+    },
+    "404": {
+      "path": "assets/sigils/404.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Vance_d'Atranta"
+    },
+    "405": {
+      "path": "assets/sigils/405.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Vance_de_Bel_Accueil"
+    },
+    "406": {
+      "path": "assets/sigils/406.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Varnier"
+    },
     "407": {
       "path": "assets/sigils/407.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/crownlands/velaryon.png"
     },
+    "408": {
+      "path": "assets/sigils/408.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Vikair"
+    },
+    "410": {
+      "path": "assets/sigils/410.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Vyprin"
+    },
+    "411": {
+      "path": "assets/sigils/411.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Vouyv%C3%A8re"
+    },
+    "413": {
+      "path": "assets/sigils/413.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Fr%C3%A9tilletrique"
+    },
+    "414": {
+      "path": "assets/sigils/414.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Waterman"
+    },
+    "415": {
+      "path": "assets/sigils/415.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Cirley"
+    },
+    "416": {
+      "path": "assets/sigils/416.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Van"
+    },
+    "417": {
+      "path": "assets/sigils/417.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Vanbois"
+    },
+    "420": {
+      "path": "assets/sigils/420.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Puits_(Nord)"
+    },
+    "421": {
+      "path": "assets/sigils/421.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Puits_(Nord)"
+    },
+    "422": {
+      "path": "assets/sigils/422.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Wendwater"
+    },
+    "423": {
+      "path": "assets/sigils/423.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Wensington"
+    },
+    "424": {
+      "path": "assets/sigils/424.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Westbrook"
+    },
     "425": {
       "path": "assets/sigils/425.png",
       "source": "https://github.com/mapbringer/mapbringer.github.io/blob/master/img/sigils/westerlands/westerling.png"
+    },
+    "426": {
+      "path": "assets/sigils/426.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Westford"
+    },
+    "427": {
+      "path": "assets/sigils/427.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Whent"
+    },
+    "428": {
+      "path": "assets/sigils/428.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Whitehill"
+    },
+    "429": {
+      "path": "assets/sigils/429.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Willum"
+    },
+    "430": {
+      "path": "assets/sigils/430.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Gu%C3%A8de"
+    },
+    "433": {
+      "path": "assets/sigils/433.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Le_Charpentier"
+    },
+    "434": {
+      "path": "assets/sigils/434.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Woolfield"
+    },
+    "435": {
+      "path": "assets/sigils/435.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Wull"
+    },
+    "436": {
+      "path": "assets/sigils/436.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Wydman"
+    },
+    "437": {
+      "path": "assets/sigils/437.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Wyl"
+    },
+    "438": {
+      "path": "assets/sigils/438.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Wylde"
+    },
+    "439": {
+      "path": "assets/sigils/439.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Wynch"
+    },
+    "440": {
+      "path": "assets/sigils/440.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Wythers"
+    },
+    "441": {
+      "path": "assets/sigils/441.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Yarwyck"
+    },
+    "442": {
+      "path": "assets/sigils/442.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Yelshire"
+    },
+    "443": {
+      "path": "assets/sigils/443.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_If"
+    },
+    "444": {
+      "path": "assets/sigils/444.png",
+      "source": "https://www.lagardedenuit.com/wiki/index.php?title=Maison_Ferboys"
     }
   },
   "illustrations": {
-    "867": {
-      "path": "assets/portraits/867.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaegar.jpg",
-      "kind": "illustration"
-    },
-    "269": {
-      "path": "assets/portraits/269.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/daemon.jpg",
-      "kind": "illustration"
-    },
-    "874": {
-      "path": "assets/portraits/874.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaenyra.jpg",
-      "kind": "illustration"
-    },
-    "253": {
-      "path": "assets/portraits/253.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/corlys.jpg",
-      "kind": "illustration"
-    },
-    "76": {
-      "path": "assets/portraits/76.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alicent.jpg",
-      "kind": "illustration"
-    },
-    "618": {
-      "path": "assets/portraits/618.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/larys.jpg",
+    "33": {
+      "path": "assets/portraits/33.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/addam.jpg",
       "kind": "illustration"
     },
     "39": {
@@ -1838,19 +3575,24 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aegon2.jpg",
       "kind": "illustration"
     },
+    "46": {
+      "path": "assets/portraits/46.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aegon5.jpg",
+      "kind": "illustration"
+    },
+    "49": {
+      "path": "assets/portraits/49.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aemma.jpg",
+      "kind": "illustration"
+    },
     "55": {
       "path": "assets/portraits/55.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aemond.jpg",
       "kind": "illustration"
     },
-    "154": {
-      "path": "assets/portraits/154.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/baela.jpg",
-      "kind": "illustration"
-    },
-    "488": {
-      "path": "assets/portraits/488.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/helaena.jpg",
+    "76": {
+      "path": "assets/portraits/76.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alicent.jpg",
       "kind": "illustration"
     },
     "91": {
@@ -1858,24 +3600,24 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alyn.jpg",
       "kind": "illustration"
     },
-    "808": {
-      "path": "assets/portraits/808.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/otto.jpg",
+    "109": {
+      "path": "assets/portraits/109.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/alyssa_ja.jpg",
       "kind": "illustration"
     },
-    "1076": {
-      "path": "assets/portraits/1076.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/viserys1.jpg",
+    "154": {
+      "path": "assets/portraits/154.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/baela.jpg",
       "kind": "illustration"
     },
-    "33": {
-      "path": "assets/portraits/33.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/addam.jpg",
+    "161": {
+      "path": "assets/portraits/161.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/baelor_bs.jpg",
       "kind": "illustration"
     },
-    "548": {
-      "path": "assets/portraits/548.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jeyne_arryn.jpg",
+    "253": {
+      "path": "assets/portraits/253.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/corlys.jpg",
       "kind": "illustration"
     },
     "259": {
@@ -1883,14 +3625,39 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/cregan_stark.jpg",
       "kind": "illustration"
     },
-    "684": {
-      "path": "assets/portraits/684.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/lyonel_s.jpg",
+    "269": {
+      "path": "assets/portraits/269.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/daemon.jpg",
       "kind": "illustration"
     },
-    "49": {
-      "path": "assets/portraits/49.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aemma.jpg",
+    "385": {
+      "path": "assets/portraits/385.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/euron.jpg",
+      "kind": "illustration"
+    },
+    "481": {
+      "path": "assets/portraits/481.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/harwin.jpg",
+      "kind": "illustration"
+    },
+    "488": {
+      "path": "assets/portraits/488.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/helaena.jpg",
+      "kind": "illustration"
+    },
+    "514": {
+      "path": "assets/portraits/514.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/humfrey_h.jpg",
+      "kind": "illustration"
+    },
+    "526": {
+      "path": "assets/portraits/526.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jaehaerys1.jpg",
+      "kind": "illustration"
+    },
+    "548": {
+      "path": "assets/portraits/548.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jeyne_arryn.jpg",
       "kind": "illustration"
     },
     "610": {
@@ -1903,24 +3670,9 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/laenor.jpg",
       "kind": "illustration"
     },
-    "526": {
-      "path": "assets/portraits/526.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/jaehaerys1.jpg",
-      "kind": "illustration"
-    },
-    "481": {
-      "path": "assets/portraits/481.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/harwin.jpg",
-      "kind": "illustration"
-    },
-    "878": {
-      "path": "assets/portraits/878.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhea_royce.jpg",
-      "kind": "illustration"
-    },
-    "46": {
-      "path": "assets/portraits/46.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/aegon5.jpg",
+    "618": {
+      "path": "assets/portraits/618.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/larys.jpg",
       "kind": "illustration"
     },
     "679": {
@@ -1928,29 +3680,9 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/lyonel_bar.jpg",
       "kind": "illustration"
     },
-    "853": {
-      "path": "assets/portraits/853.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/raymun_f.jpg",
-      "kind": "illustration"
-    },
-    "702": {
-      "path": "assets/portraits/702.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/manfred_d.jpg",
-      "kind": "illustration"
-    },
-    "514": {
-      "path": "assets/portraits/514.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/humfrey_h.jpg",
-      "kind": "illustration"
-    },
-    "988": {
-      "path": "assets/portraits/988.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/steffon_f.jpg",
-      "kind": "illustration"
-    },
-    "1812": {
-      "path": "assets/portraits/1812.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/plummer.jpg",
+    "684": {
+      "path": "assets/portraits/684.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/lyonel_s.jpg",
       "kind": "illustration"
     },
     "695": {
@@ -1958,14 +3690,64 @@
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/maekar.jpg",
       "kind": "illustration"
     },
-    "161": {
-      "path": "assets/portraits/161.jpg",
-      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/baelor_bs.jpg",
+    "702": {
+      "path": "assets/portraits/702.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/manfred_d.jpg",
+      "kind": "illustration"
+    },
+    "808": {
+      "path": "assets/portraits/808.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/otto.jpg",
+      "kind": "illustration"
+    },
+    "853": {
+      "path": "assets/portraits/853.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/raymun_f.jpg",
+      "kind": "illustration"
+    },
+    "867": {
+      "path": "assets/portraits/867.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaegar.jpg",
+      "kind": "illustration"
+    },
+    "874": {
+      "path": "assets/portraits/874.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaenyra.jpg",
+      "kind": "illustration"
+    },
+    "878": {
+      "path": "assets/portraits/878.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhea_royce.jpg",
+      "kind": "illustration"
+    },
+    "988": {
+      "path": "assets/portraits/988.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/steffon_f.jpg",
       "kind": "illustration"
     },
     "1067": {
       "path": "assets/portraits/1067.jpg",
       "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/valarr.jpg",
+      "kind": "illustration"
+    },
+    "1076": {
+      "path": "assets/portraits/1076.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/viserys1.jpg",
+      "kind": "illustration"
+    },
+    "1116": {
+      "path": "assets/portraits/1116.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/willem_l.jpg",
+      "kind": "illustration"
+    },
+    "1812": {
+      "path": "assets/portraits/1812.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/plummer.jpg",
+      "kind": "illustration"
+    },
+    "1873": {
+      "path": "assets/portraits/1873.jpg",
+      "source": "https://github.com/victornasicmento598/got-arvore-genealogica/blob/main/docs/img/f/rhaego.jpg",
       "kind": "illustration"
     }
   }

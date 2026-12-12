@@ -33,7 +33,7 @@
       @let id = idOf(dot.house.url);
       <div class="tree-house">
         @if (visibleSigil(); as sigil) {
-          <img [src]="sigil.path" alt="" [attr.title]="sigil.house.url !== dot.house.url ? 'Sigil of ' + sigil.house.name : null" width="39" height="45" (error)="sigilFailed.emit(sigil.path)">
+          <img [src]="sigil.path" alt="" width="39" height="45" (error)="sigilFailed.emit(sigil.path)">
         } @else {
           <svg class="icon" aria-hidden="true"><use href="#shield"/></svg>
         }

@@ -71,7 +71,7 @@
               <a [href]="relation.link">
                 <span class="relation-image" [class.relation-sigil]="relation.sigil">
                   @if (relation.path; as path) {
-                    <img [src]="path" alt="" [attr.title]="relation.imageTitle" (error)="imageFailed(path)">
+                    <img [src]="path" alt="" (error)="imageFailed(path)">
                   } @else {
                     <svg class="icon" aria-hidden="true"><use [attr.href]="relation.sigil ? '#shield' : '#portrait-icon'"/></svg>
                   }
@@ -89,7 +89,7 @@
         @let location = house.region === 'None' ? '' : house.region;
         <span class="option-sigil">
           @if (sigil(option.id); as crest) {
-            <img [src]="crest.path" alt="" [attr.title]="crest.house.url !== house.url ? 'Sigil of ' + crest.house.name : null" (error)="imageFailed(crest.path)">
+            <img [src]="crest.path" alt="" (error)="imageFailed(crest.path)">
           } @else {
             <svg class="icon" aria-hidden="true"><use href="#shield"/></svg>
           }
@@ -121,7 +121,7 @@
               <div class="round-frame">
                 @let facts = roundRelations();
                 @if (current.kind !== 'houseToCharacter') {
-                  <div class="character-panel" [style.--relation-count]="facts.length">
+                  <div class="round-media character-panel">
                     @if (data.art.portraits[current.id]; as art) {
                       @if (portrait(current.id); as path) {
                         <button class="prompt-photo" type="button" [attr.aria-label]="'Open full portrait of ' + current.name"
@@ -141,13 +141,13 @@
                     </div>
                   </div>
                 } @else {
-                  <div class="house-panel">
+                  <div class="round-media house-panel">
                     @let crest = sigil(idOf(current.house.url));
                     <div class="house-illustrations">
                       @if (crest) {
                         <img class="house-backdrop" [src]="crest.path" alt="" aria-hidden="true">
-                        <button class="prompt-crest" type="button" [attr.aria-label]="'Open full sigil of ' + crest.house.name"
-                          (click)="openImage(crest.path, 'Sigil of ' + crest.house.name)">
+                        <button class="prompt-crest" type="button" [attr.aria-label]="'Open full sigil of ' + current.house.name"
+                          (click)="openImage(crest.path, 'Sigil of ' + current.house.name)">
                           <img [src]="crest.path" alt="" (error)="imageFailed(crest.path)">
                         </button>
                       } @else {
@@ -318,7 +318,7 @@
           @let crest = sigil(id);
           <section class="archive-detail" aria-label="House details">
             @if (crest) {
-              <img class="detail-sigil" [src]="crest.path" [alt]="'Coat of arms of ' + crest.house.name" (error)="imageFailed(crest.path)">
+              <img class="detail-sigil" [src]="crest.path" [alt]="'Coat of arms of ' + house.name" (error)="imageFailed(crest.path)">
             }
             <div>
               <p class="eyebrow">{{ house.region || 'House' }} · #{{ id }}</p>
@@ -352,7 +352,7 @@
               }
               <div class="detail-links">
                 <a [href]="house.url" target="_blank" rel="noopener">API record <svg class="icon"><use href="#external"/></svg></a>
-                @if (crest) { <a [href]="crest.source" target="_blank" rel="noopener">Sigil source{{ crest.house.url !== house.url ? ' for ' + crest.house.name : '' }} <svg class="icon"><use href="#external"/></svg></a> }
+                @if (crest) { <a [href]="crest.source" target="_blank" rel="noopener">Sigil source <svg class="icon"><use href="#external"/></svg></a> }
               </div>
             </div>
             <a class="close-detail" href="#houses" aria-label="Close house details"><svg class="icon"><use href="#cross"/></svg></a>
@@ -378,7 +378,7 @@
             @let id = idOf(house.url);
             <a class="archive-entry" [href]="'#houses/' + id">
               <div class="archive-art archive-sigil">
-                @if (sigil(id); as crest) { <img [src]="crest.path" alt="" [attr.title]="crest.house.url !== house.url ? 'Sigil of ' + crest.house.name : null" loading="lazy" (error)="imageFailed(crest.path)"> }
+                @if (sigil(id); as crest) { <img [src]="crest.path" alt="" loading="lazy" (error)="imageFailed(crest.path)"> }
                 @else { <svg class="icon" aria-hidden="true"><use href="#shield"/></svg> }
               </div>
               <div class="archive-entry-copy">

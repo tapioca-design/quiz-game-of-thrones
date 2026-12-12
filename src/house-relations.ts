@@ -62,11 +62,5 @@ export function buildHouseRelations(houses: Map<number, House>, audit: Audit) {
     cadet: forest(cadet, audit.cadetBranchCycles),
     overlord: forest(overlord, audit.overlordCycles, true),
   };
-  const houseParents = new Map<number, Set<number>>();
-  for (const graph of [cadet, overlord]) {
-    for (const [parent, children] of graph) {
-      for (const child of children) link(houseParents, child, parent);
-    }
-  }
-  return { cadetFamily, houseParents, vassals: overlord, trees };
+  return { cadetFamily, vassals: overlord, trees };
 }
