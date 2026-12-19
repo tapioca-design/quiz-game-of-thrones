@@ -1,3 +1,4 @@
+// Run from the repository root. Optional character IDs limit which square crops are regenerated.
 import CoreGraphics
 import CoreML
 import Foundation
@@ -22,6 +23,7 @@ func box(_ rect: CGRect) -> String {
     [rect.midX, rect.midY, rect.width, rect.height].map(number).joined(separator: " ")
 }
 
+// Find the photograph inside scans with nearly white framing.
 func contentBounds(_ image: CGImage) -> CGRect {
     let width = image.width
     let height = image.height
@@ -65,11 +67,13 @@ func detect(_ image: CGImage, with landmarks: Bool) throws -> [CGRect] {
     }
     try VNImageRequestHandler(cgImage: image, orientation: .up).perform([request])
     return (request.results as? [VNFaceObservation] ?? []).map { result in
+        // Vision measures from the bottom. The crop and manual overrides measure from the top.
         let face = result.boundingBox
         return CGRect(x: face.minX, y: 1 - face.maxY, width: face.width, height: face.height)
     }
 }
 
+// Favor prominent faces near the center when a photo includes several people.
 func faceScore(_ face: CGRect) -> Double {
     let offset = pow(face.midX - 0.5, 2) + pow(face.midY - 0.42, 2)
     return face.width * face.height / (1 + 4 * offset)

@@ -1,9 +1,6 @@
+<!-- Shared SVG definitions keep quiz and archive icons available offline. -->
 <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
   <defs>
-    <symbol id="crest" viewBox="0 0 32 36">
-      <path d="M16 2 29 7v10c0 8-5 13-13 17C8 30 3 25 3 17V7z"/>
-      <path d="m9 12 2 8h10l2-8-4 3-3-5-3 5zm2 11h10"/>
-    </symbol>
     <symbol id="shield" viewBox="0 0 24 24">
       <path d="M12 22s7-3.4 7-10V5l-7-3-7 3v7c0 6.6 7 10 7 10z"/>
     </symbol>
@@ -28,11 +25,47 @@
     <symbol id="portrait-icon" viewBox="0 0 24 24">
       <circle cx="12" cy="8" r="3.5"/><path d="M5 20v-1a7 7 0 0 1 14 0v1z"/>
     </symbol>
+    <symbol id="comedy-mask" viewBox="0 0 24 24">
+      <path d="M4 4c5.3 2 10.7 2 16 0v6c0 5.2-3.5 9-8 10.5C7.5 19 4 15.2 4 10V4z"/>
+      <path d="M7.5 10q1.25-1.8 2.5 0m4 0q1.25-1.8 2.5 0M8.5 13h7c-.5 2-1.8 3.2-3.5 3.2S9 15 8.5 13z"/>
+    </symbol>
+    <symbol id="level-squire" viewBox="0 0 24 24">
+      <path d="m5 18 4-4m-3-3 7 7m-8-2 3 3m1-5 9-9 3-2-2 4-8 9"/>
+    </symbol>
+    <symbol id="level-knight" viewBox="0 0 24 24">
+      <path d="M6 20V10a6 6 0 1 1 12 0v5l-3 5H6ZM10 11h8m-8 3h4m-4 3h2"/>
+    </symbol>
+    <symbol id="level-baron" viewBox="0 0 24 24">
+      <path d="M3 21V5h3v3h3V5h3v3h3V5h3v3h3v13H3Zm6 0v-4a3 3 0 0 1 6 0v4m-8-10v2m10-2v2"/>
+    </symbol>
+    <symbol id="level-prince" viewBox="0 0 24 24">
+      <path d="m3 9 5 4 4-7 4 7 5-4-2.5 10h-13L3 9Zm3 7h12"/>
+    </symbol>
+    <symbol id="level-king" viewBox="0 0 24 24">
+      <path d="M12 2v5m-2-3h4M3 8l5 3 4-4 4 4 5-3-2 12H5L3 8Zm2 8h14m-7-4v1"/>
+    </symbol>
     <symbol id="play-icon" viewBox="0 0 24 24">
       <path d="m7 4 14 8-14 8z"/>
     </symbol>
+    <symbol id="info-icon" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 11v5m0-8h.01"/>
+    </symbol>
     <symbol id="tree-icon" viewBox="0 0 24 24">
       <path d="M12 8v5M5 16v-3h14v3"/><circle cx="12" cy="5" r="3"/><circle cx="5" cy="19" r="3"/><circle cx="19" cy="19" r="3"/>
+    </symbol>
+    <symbol id="graduation-cap" viewBox="0 0 24 24">
+      <path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c3.5 3 8.5 3 12 0v-5m4-2v7"/>
+    </symbol>
+    <symbol id="answer-pointer" viewBox="0 0 24 24">
+      <path d="M8.5 14.5V4a1.5 1.5 0 0 1 3 0v5a1.5 1.5 0 0 1 3 0v1a1.5 1.5 0 0 1 3 0v1a1.5 1.5 0 0 1 3 0v3.5a7 7 0 0 1-7 7h-1.1a6 6 0 0 1-4.7-2.2l-4-4.8a1.65 1.65 0 0 1 2.4-2.25l2.4 2.25Z"/>
+    </symbol>
+    <symbol id="share" viewBox="0 0 24 24">
+      <path d="M12 15V3m-4 4 4-4 4 4M8 11H5v10h14V11h-3"/>
+    </symbol>
+    <symbol id="copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="12" height="13" rx="2"/>
+      <path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"/>
     </symbol>
     <symbol id="external" viewBox="0 0 24 24">
       <path d="M13 5h6v6m0-6-8 8m6 0v6H5V7h6"/>
@@ -42,18 +75,57 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="wordmark" href="#play">{{ appTitle }}</a>
+    <a class="wordmark" href="/play">{{ appTitle }}</a>
     <nav aria-label="Main navigation">
-      <a href="#play" aria-label="Play" title="Play" [attr.aria-current]="route().view === 'play' ? 'page' : null"><svg class="icon" aria-hidden="true"><use href="#play-icon"/></svg></a>
-      <a href="#characters" aria-label="Characters" title="Characters" [attr.aria-current]="route().view === 'characters' ? 'page' : null"><svg class="icon" aria-hidden="true"><use href="#portrait-icon"/></svg></a>
+      <a href="/play" aria-label="Play" title="Play" [attr.aria-current]="route().view === 'play' ? 'page' : null"><svg class="icon" aria-hidden="true"><use href="#play-icon"/></svg></a>
+      <a href="#characters" aria-label="Characters" title="Characters" [attr.aria-current]="route().view === 'characters' ? 'page' : null"><svg class="icon" aria-hidden="true"><use href="#comedy-mask"/></svg></a>
       <a href="#houses" aria-label="Houses" title="Houses" [attr.aria-current]="route().view === 'houses' ? 'page' : null"><svg class="icon" aria-hidden="true"><use href="#shield"/></svg></a>
       <a href="#tree" aria-label="Tree" title="Tree" [attr.aria-current]="route().view === 'tree' ? 'page' : null"><svg class="icon" aria-hidden="true"><use href="#tree-icon"/></svg></a>
+      <a href="/info" aria-label="Info" title="Info" [attr.aria-current]="route().view === 'info' ? 'page' : null"><svg class="icon" aria-hidden="true"><use href="#info-icon"/></svg></a>
     </nav>
   </div>
 </header>
 
+<ng-template #levelMetric let-label let-level="level">
+  <div class="score-metric score-level" aria-live="polite">
+    <span class="eyebrow">{{ label }}</span>
+    <span class="score-value">
+      {{ level }}
+      <svg class="icon" aria-hidden="true"><use [attr.href]="'#level-' + level"/></svg>
+    </span>
+  </div>
+</ng-template>
+
+<ng-template #gameFooter>
+  @let progress = playProgress();
+  <footer class="site-footer">
+    <div class="footer-inner scorebar">
+      <div class="footer-meta">
+        <span class="footer-mark">{{ appTitle }}</span>
+        @if (progress.question) {
+          <span>{{ ordinal(progress.question) }} question / {{ ordinal(progress.round) }} round</span>
+        }
+      </div>
+      @if (route().view === 'play' || progress.percentage !== null) {
+        <div class="score-summary">
+          @if (progress.percentage !== null && (!progress.active || progress.question > 1)) {
+            <div class="score-metric score-success" aria-live="polite">
+              <span class="eyebrow">SUCCESS</span>
+              <span class="score-value">{{ progress.percentage }}%</span>
+            </div>
+          }
+          <ng-container [ngTemplateOutlet]="levelMetric" [ngTemplateOutletContext]="{
+            $implicit: progress.active ? 'ROUND LEVEL' : 'OVERALL LEVEL', level: progress.level
+          }"/>
+        </div>
+      }
+    </div>
+  </footer>
+</ng-template>
+
 <main class="container">
   @if (catalog(); as data) {
+    <!-- Region maps use the same outlines and highlight the supplied region. -->
     <ng-template #houseMap let-location>
       @if (data.mappedRegions.has(location)) {
         <svg class="region-map" [attr.viewBox]="data.regionMap.viewBox" aria-hidden="true" focusable="false">
@@ -61,6 +133,13 @@
             <path [attr.d]="region.path" [class.highlighted]="region.name === location"/>
           }
         </svg>
+      }
+    </ng-template>
+    <ng-template #crestByCharacter let-characterId>
+      @if (characterCrest(characterId); as crest) {
+        <span class="character-crest" [attr.title]="crest.house">
+          <img [src]="crest.path" alt="" (error)="imageFailed(crest.path)">
+        </span>
       }
     </ng-template>
     <ng-template #relationshipRows let-facts>
@@ -76,15 +155,47 @@
                     <svg class="icon" aria-hidden="true"><use [attr.href]="relation.sigil ? '#shield' : '#portrait-icon'"/></svg>
                   }
                 </span>
-                <span>{{ relation.label }} <strong>{{ relation.name }}</strong></span>
+                <span>
+                  {{ relation.label }} <strong>{{ relation.name }}</strong>
+                  <ng-container [ngTemplateOutlet]="crestByCharacter" [ngTemplateOutletContext]="{ $implicit: relation.characterId }"/>
+                </span>
               </a>
             </li>
           }
         </ul>
       }
     </ng-template>
-    <ng-template #answerContent let-option>
-      @if (option.kind === 'house') {
+    <!-- Image recognition keeps the name out of the caption until the answer is graded. -->
+    <ng-template #roundCaption let-name let-prompt="prompt" let-facts="facts" let-hideName="hideName" let-castPhoto="castPhoto" let-characterId="characterId">
+      @if (!hideName) {
+        <h2 id="round-heading" tabindex="-1">
+          {{ name }}
+          <ng-container [ngTemplateOutlet]="crestByCharacter" [ngTemplateOutletContext]="{ $implicit: characterId }"/>
+        </h2>
+      }
+      @if (castPhoto) {
+        <span class="photo-context">Cast photo</span>
+      }
+      <ng-container [ngTemplateOutlet]="relationshipRows" [ngTemplateOutletContext]="{ $implicit: facts }"/>
+      @if (hideName) {
+        <h2 class="round-prompt identity-prompt" id="round-heading" tabindex="-1">{{ prompt }}</h2>
+      } @else {
+        <p class="round-prompt">{{ prompt }}</p>
+      }
+    </ng-template>
+    <!-- The same content serves interactive choices and the revealed correct-answer card. -->
+    <ng-template #answerContent let-option let-textOnly="textOnly" let-showCrest="showCrest">
+      @if (textOnly) {
+        <span class="option-copy"><strong>
+          {{ option.kind === 'house' ? houseDisplayName(option.house) : option.name }}
+          @if (showCrest && option.kind === 'character') {
+            <ng-container [ngTemplateOutlet]="crestByCharacter" [ngTemplateOutletContext]="{ $implicit: option.id }"/>
+          }
+        </strong></span>
+        @if (option.kind === 'house') {
+          <ng-container [ngTemplateOutlet]="houseMap" [ngTemplateOutletContext]="{ $implicit: option.house.region }"/>
+        }
+      } @else if (option.kind === 'house') {
         @let house = option.house;
         @let location = house.region === 'None' ? '' : house.region;
         <span class="option-sigil">
@@ -109,137 +220,227 @@
             <svg class="icon" aria-hidden="true"><use href="#portrait-icon"/></svg>
           }
         </span>
-        <span class="option-copy"><strong>{{ option.name }}</strong></span>
+        <span class="option-copy"><strong>
+          {{ option.name }}
+          @if (showCrest) {
+            <ng-container [ngTemplateOutlet]="crestByCharacter" [ngTemplateOutletContext]="{ $implicit: option.id }"/>
+          }
+        </strong></span>
       }
+    </ng-template>
+    <ng-template #roundProgress let-questionNumber>
+      <div class="question-strip" role="group" aria-label="Round progress" [style.--question-count]="questionSteps().length">
+        <span>Questions:</span>
+        @for (number of questionSteps(); track number) {
+          <span class="question-step" [attr.aria-current]="number === questionNumber ? 'step' : null"
+            [attr.aria-label]="'Question ' + number">{{ number }}</span>
+        }
+        <span class="question-step" [attr.aria-current]="questionNumber === null ? 'page' : null" aria-label="Results">
+          <svg class="icon" aria-hidden="true"><use href="#graduation-cap"/></svg>
+        </span>
+      </div>
+    </ng-template>
+    <ng-template #sharePanel>
+      @let shareItem = overallScore().rounds ? 'result' : 'game title';
+      <div class="result-share">
+        <div class="result-social-links" role="group" aria-label="Sharing options">
+          @for (network of socialShareLinks(); track network.id) {
+            @let copyLabel = network.copyFirst ? 'Copy ' + shareItem + ' and open ' + network.name : null;
+            <a [href]="network.href" [attr.data-network]="network.id" [attr.target]="network.id === 'mail' ? null : '_blank'" rel="noopener noreferrer"
+              [attr.title]="copyLabel" [attr.aria-label]="copyLabel ?? (network.id === 'mail' ? 'Share by email' : 'Share on ' + network.name)"
+              (click)="network.copyFirst ? copyResult() : undefined">
+              <img [src]="'assets/social/' + network.id + '.svg'" width="16" height="16" alt="">
+              {{ network.name }}
+            </a>
+          }
+        </div>
+        <div class="result-share-actions" role="group" aria-label="Share or copy">
+          @if (canShareResult) {
+            <button class="quiet-button" type="button" (click)="shareResult()">
+              <svg class="icon" aria-hidden="true"><use href="#share"/></svg> Share {{ shareItem }}
+            </button>
+          }
+          <button class="quiet-button" type="button" (click)="copyResult()">
+            <svg class="icon" aria-hidden="true"><use href="#copy"/></svg> Copy {{ shareItem }}
+          </button>
+        </div>
+        @if (copyStatus() === 'manual') {
+          <textarea class="share-text" readonly rows="5" aria-label="Text to share" [value]="shareText()"></textarea>
+        }
+        <span class="share-status" role="status">
+          {{ copyStatus() === 'copied' ? 'Copied.' : copyStatus() === 'manual' ? 'Select and copy the text.' : '' }}
+        </span>
+      </div>
     </ng-template>
     @switch (route().view) {
       @case ('play') {
         <h1 class="sr-only">{{ appTitle }}</h1>
         @if (session(); as game) {
           @if (round(); as current) {
+            @let questionNumber = game.answers.length + (game.choice === null ? 1 : 0);
             <section class="quiz" aria-label="House quiz">
+              <ng-container [ngTemplateOutlet]="roundProgress" [ngTemplateOutletContext]="{ $implicit: questionNumber }"/>
               <div class="round-frame">
                 @let facts = roundRelations();
-                @if (current.kind !== 'houseToCharacter') {
+                @let subject = current.subject;
+                @let hideName = current.textOnly && game.choice === null;
+                @if (subject.kind === 'character') {
                   <div class="round-media character-panel">
-                    @if (data.art.portraits[current.id]; as art) {
-                      @if (portrait(current.id); as path) {
-                        <button class="prompt-photo" type="button" [attr.aria-label]="'Open full portrait of ' + current.name"
-                          (click)="openImage(art.path, 'Portrait of ' + current.name)">
-                          <img class="character-image" [class.face-cropped]="path === art.croppedPath" [src]="path" alt=""
-                            (error)="roundPortraitFailed(current.id, path)">
+                    @if (data.art.portraits[subject.id]; as art) {
+                      @if (portrait(subject.id); as path) {
+                        @let imageLabel = hideName ? 'portrait' : 'portrait of ' + subject.name;
+                        <button class="prompt-photo" type="button" [attr.aria-label]="'Open full ' + imageLabel"
+                          (click)="openImage(art.path, imageLabel)">
+                          <img class="character-image" [src]="path" alt=""
+                            (error)="imageFailed(path)">
                         </button>
                       }
                     }
                     <div class="character-caption">
-                      <h2 id="round-heading" tabindex="-1">{{ current.name }}</h2>
-                      @if (data.art.portraits[current.id]?.photoContext === 'cast') {
-                        <span class="photo-context">Cast photo</span>
-                      }
-                      <ng-container [ngTemplateOutlet]="relationshipRows" [ngTemplateOutletContext]="{ $implicit: facts }"/>
-                      <p class="round-prompt">{{ current.kind === 'characterToCharacter' ? game.relation?.label + ' …' : 'Belongs to House :' }}</p>
+                      <ng-container [ngTemplateOutlet]="roundCaption" [ngTemplateOutletContext]="{
+                        $implicit: subject.name, prompt: current.prompt, facts, hideName,
+                        characterId: game.choice !== null ? subject.id : null,
+                        castPhoto: data.art.portraits[subject.id]?.photoContext === 'cast'
+                      }"/>
                     </div>
                   </div>
                 } @else {
                   <div class="round-media house-panel">
-                    @let crest = sigil(idOf(current.house.url));
+                    @let house = subject.house;
+                    @let crest = sigil(idOf(house.url));
+                    @if (crest) {
+                      <img class="house-backdrop" [src]="crest.path" alt="" aria-hidden="true">
+                    }
                     <div class="house-illustrations">
                       @if (crest) {
-                        <img class="house-backdrop" [src]="crest.path" alt="" aria-hidden="true">
-                        <button class="prompt-crest" type="button" [attr.aria-label]="'Open full sigil of ' + current.house.name"
-                          (click)="openImage(crest.path, 'Sigil of ' + current.house.name)">
+                        @let imageLabel = hideName ? 'sigil' : 'sigil of ' + house.name;
+                        <button class="prompt-crest" type="button" [attr.aria-label]="'Open full ' + imageLabel"
+                          (click)="openImage(crest.path, imageLabel)">
                           <img [src]="crest.path" alt="" (error)="imageFailed(crest.path)">
                         </button>
                       } @else {
                         <span class="prompt-crest"><svg class="icon" aria-hidden="true"><use href="#shield"/></svg></span>
                       }
-                      <ng-container [ngTemplateOutlet]="houseMap" [ngTemplateOutletContext]="{ $implicit: current.house.region }"/>
+                      @if (!current.textOnly) {
+                        <ng-container [ngTemplateOutlet]="houseMap" [ngTemplateOutletContext]="{ $implicit: house.region }"/>
+                      }
                     </div>
                     <div class="house-caption">
-                      @let label = houseLabel(current.house);
-                      <h2 id="round-heading" tabindex="-1">{{ label[0] }}{{ label[1] ? ' · ' + label[1] : '' }}</h2>
-                      <ng-container [ngTemplateOutlet]="relationshipRows" [ngTemplateOutletContext]="{ $implicit: facts }"/>
-                      <p class="round-prompt">Is House of :</p>
+                      <ng-container [ngTemplateOutlet]="roundCaption" [ngTemplateOutletContext]="{
+                        $implicit: houseDisplayName(house), prompt: current.prompt, facts, hideName
+                      }"/>
                     </div>
                   </div>
                 }
-                <div class="answers-panel" [attr.id]="game.choice !== null ? 'round-feedback' : null">
+                <div class="answers-panel">
                   @if (game.choice !== null) {
-                    @let right = game.answers[game.index];
-                    <p class="answer-status" [class.good]="right" [class.bad]="!right" role="status">
+                    @let right = game.answers.at(-1)?.correct;
+                    <p class="answer-status" id="round-feedback" [class.good]="right" [class.bad]="!right" role="status">
                       <svg class="icon" aria-hidden="true"><use [attr.href]="right ? '#check' : '#cross'"/></svg>
                       {{ right ? 'Right answer' : 'Wrong answer' }}
                     </p>
-                    @if (current.choices[0]; as option) {
-                      <div class="option right">
-                        <span class="sr-only">Correct answer</span>
-                        <ng-container [ngTemplateOutlet]="answerContent" [ngTemplateOutletContext]="{ $implicit: option }"/>
-                        <button class="primary next-round" type="button" [style.--advance-fill.%]="advanceProgress()" (click)="next()">
-                          {{ game.index + 1 === game.ids.length ? 'See results' : 'Next round' }}
-                          <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
-                        </button>
-                      </div>
-                    }
-                  } @else {
-                    <div class="options" role="group" [attr.aria-label]="current.kind === 'characterToHouse' ? 'House choices' : 'Character choices'">
-                      @for (option of current.choices; track option.id) {
-                        <button type="button" class="option" (click)="choose(option.id)">
-                          <ng-container [ngTemplateOutlet]="answerContent" [ngTemplateOutletContext]="{ $implicit: option }"/>
-                          <span class="option-trailing" aria-hidden="true">
-                            <svg class="icon"><use href="#chevron"/></svg>
-                          </span>
-                        </button>
-                      }
-                    </div>
                   }
-                </div>
-              </div>
-              <div class="scorebar">
-                <div class="score-metric">
-                  <span class="eyebrow">Round</span>
-                  <span class="score-value">{{ game.index + 1 }} <span class="score-total">/ {{ format.format(game.ids.length) }}</span></span>
-                </div>
-                <div class="score-track">
-                  <div class="progress" role="progressbar" aria-label="Rounds answered" [attr.aria-valuenow]="score().answered" [attr.aria-valuemax]="game.ids.length">
-                    <span [style.width.%]="score().progress"></span>
+                  <div class="options" role="group" [attr.aria-label]="current.houseChoices ? 'House choices' : 'Character choices'"
+                    (pointerenter)="dismissAnswerHint()">
+                    @if (showAnswerHint()) {
+                      <svg class="icon answer-hint" aria-hidden="true"><use href="#answer-pointer"/></svg>
+                    }
+                    @for (option of current.choices; track option.id) {
+                      @if (game.choice === null) {
+                        <button type="button" class="option" [class.text-only]="current.textOnly" (click)="choose(option.id)">
+                          <ng-container [ngTemplateOutlet]="answerContent" [ngTemplateOutletContext]="{ $implicit: option, textOnly: current.textOnly, showCrest: current.kind === 'identifyCharacter' }"/>
+                          @if (!current.textOnly) {
+                            <span class="option-trailing" aria-hidden="true">
+                              <svg class="icon"><use href="#chevron"/></svg>
+                            </span>
+                          }
+                        </button>
+                      } @else {
+                        @let correct = option.id === current.answer;
+                        <div class="option" [class.right]="correct" [class.incorrect]="!correct" [class.text-only]="current.textOnly">
+                          <span class="sr-only">{{ correct ? 'Correct answer' : 'Incorrect answer' }}</span>
+                          <ng-container [ngTemplateOutlet]="answerContent" [ngTemplateOutletContext]="{ $implicit: option, textOnly: current.textOnly, showCrest: true }"/>
+                          @if (correct) {
+                            <!-- The button fill follows the countdown, which pauses while the full image is open. -->
+                            <button class="primary next-round" type="button" [style.--advance-fill.%]="advanceProgress()" (click)="next()">
+                              {{ questionNumber === game.total ? 'See results' : 'Next' }}
+                              <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+                            </button>
+                          }
+                        </div>
+                      }
+                    }
                   </div>
                 </div>
-                <div class="score-metric score-accuracy" aria-live="polite">
-                  <span class="eyebrow">Success</span>
-                  <span class="score-value">{{ score().percentage === null ? '—' : score().percentage + '%' }}</span>
-                </div>
               </div>
+              <ng-container [ngTemplateOutlet]="gameFooter"/>
             </section>
             <div class="game-tools">
-              <span>{{ score().correct }} correct <span class="middle-dot">·</span> {{ score().answered }} answered</span>
               @if (restartPending()) {
                 <div class="restart-confirm">
-                  <span>Restart the quiz?</span>
+                  <span>Restart this round?</span>
                   <button class="text-button" type="button" (click)="restart()">Restart</button>
                   <button class="text-button" type="button" (click)="restartPending.set(false)">Cancel</button>
                 </div>
               } @else {
                 <button class="quiet-button" type="button" (click)="score().answered ? restartPending.set(true) : restart()">
-                  <svg class="icon"><use href="#restart"/></svg> Restart quiz
+                  <svg class="icon" aria-hidden="true"><use href="#restart"/></svg> Restart round
                 </button>
               }
             </div>
-          } @else if (game.ids.length) {
-            <section class="result">
-              <svg class="result-crest"><use href="#crest"/></svg>
-              <h2 id="round-heading" tabindex="-1">Quiz complete</h2>
-              <div class="result-score">{{ score().percentage }}%</div>
-              <p>{{ format.format(score().correct) }} correct guesses out of {{ format.format(game.ids.length) }} rounds</p>
-              <button class="primary" type="button" (click)="restart()"><svg class="icon"><use href="#restart"/></svg> Play again</button>
+          } @else if (game.total) {
+            @let overall = overallScore();
+            <ng-container [ngTemplateOutlet]="roundProgress" [ngTemplateOutletContext]="{ $implicit: null }"/>
+            <section class="result" aria-labelledby="round-heading" [attr.data-rating]="overall.result.name">
+              <div class="results-heading">
+                <h2 id="round-heading" tabindex="-1">Results</h2>
+                <p>{{ ordinal(overall.rounds) }} round</p>
+              </div>
+              <div>
+                <div class="eyebrow">SUCCESS</div>
+                <div class="result-score">{{ overall.percentage }}%</div>
+                <p class="result-verdict">{{ overall.result.message }}</p>
+              </div>
+              @if (overall.level !== overall.highestLevel) {
+                <ng-container [ngTemplateOutlet]="levelMetric" [ngTemplateOutletContext]="{ $implicit: 'OVERALL LEVEL', level: overall.level }"/>
+              }
+              <ng-container [ngTemplateOutlet]="levelMetric" [ngTemplateOutletContext]="{ $implicit: 'HIGHEST LEVEL REACHED', level: overall.highestLevel }"/>
+              @if (bestHouse(); as house) {
+                <div class="result-house">
+                  @if (sigil(idOf(house.url)); as crest) {
+                    <img [src]="crest.path" alt="" width="52" height="58" (error)="imageFailed(crest.path)">
+                  }
+                  <div class="result-house-name">
+                    <span class="eyebrow">House you know best:</span>
+                    <strong>{{ houseDisplayName(house) }}</strong>
+                  </div>
+                </div>
+              }
+              <button class="primary start-round" type="button" (click)="restart()"><svg class="icon" aria-hidden="true"><use href="#restart"/></svg> Start new round</button>
+              <ng-container [ngTemplateOutlet]="sharePanel"/>
             </section>
           } @else {
             <section class="result">
-              <h2>No photo rounds available</h2>
+              <h2>No quiz questions available</h2>
               <a class="primary" href="#characters">Browse characters</a>
             </section>
           }
         }
       }
+      @case ('info') {
+        <section class="result info-page" aria-labelledby="info-title">
+          <h1 id="info-title">{{ appTitle }}</h1>
+          <p>Tapioca design 2026</p>
+          <div class="detail-links">
+            <a href="https://anapioficeandfire.com/" target="_blank" rel="noopener noreferrer">
+              An API of Ice and Fire <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+            <a href="#audit">Data audit</a>
+          </div>
+          <ng-container [ngTemplateOutlet]="sharePanel"/>
+        </section>
+      }
+      <!-- Archive routes share search and pagination state, with optional record details from the hash. -->
       @case ('characters') {
         <section class="intro">
           <p class="eyebrow">The archives</p>
@@ -396,6 +597,7 @@
       @case ('tree') {
         <app-house-tree [catalog]="data" [missingImages]="missingImages()" (sigilFailed)="imageFailed($event)"/>
       }
+      <!-- Report source-data issues alongside the cleaned hierarchy used by the game. -->
       @case ('audit') {
         <section class="intro">
           <p class="eyebrow">The archives</p>
@@ -452,19 +654,16 @@
   }
 </main>
 
-<footer class="site-footer">
-  <div class="footer-inner">
-    <span class="footer-mark">{{ appTitle }}</span>
-    <a href="https://anapioficeandfire.com/" target="_blank" rel="noopener">An API of Ice and Fire <svg class="icon"><use href="#external"/></svg></a>
-    <a href="#audit">Data audit</a>
-  </div>
-</footer>
+@if (route().view !== 'play' || !round()) {
+  <ng-container [ngTemplateOutlet]="gameFooter"/>
+}
 
-<dialog #previewDialog class="image-dialog" aria-label="Full image" (close)="imagePreview.set(null)">
+<!-- Closing the native dialog clears the preview state and resumes the countdown. -->
+<dialog #previewDialog class="image-dialog" aria-label="Full image" (click)="closeImage()" (close)="imagePreview.set(null)">
   @if (imagePreview(); as image) {
     <img [src]="image.path" [alt]="image.alt">
   }
-  <button type="button" class="close-preview" aria-label="Close image" autofocus (click)="closeImage()">
+  <button type="button" class="close-preview" aria-label="Close image" autofocus>
     <svg class="icon" aria-hidden="true"><use href="#cross"/></svg>
   </button>
 </dialog>

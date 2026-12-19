@@ -1,11 +1,11 @@
 {
-  "name": "game-of-houses",
+  "name": "game-of-game-of-thrones",
   "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "ng serve",
-    "start": "npm run dev",
+    "start": "ng serve",
     "build": "ng build",
     "data:refresh": "node scripts/refresh-data.mjs"
   },

@@ -4,6 +4,7 @@ const recordId = (record) => id(record.url);
 function findCycles(records, fields) {
   const cycles = [];
   const byId = new Map(records.map((record) => [recordId(record), record]));
+  // Only report a cycle from its smallest ID to avoid repeated rotations of the same path.
   for (const start of byId.keys()) {
     const path = new Set([start]);
     function visit(current, edges) {
@@ -43,6 +44,7 @@ function duplicateNames(records) {
     .map((entries) => ({ name: entries[0].name, ids: entries.map(recordId) }));
 }
 
+// Keep the snapshot intact and record issues for the archive and relationship graph builders.
 export function auditData(characters, houses, fetchedAt) {
   const byCharacter = new Map(characters.map((record) => [recordId(record), record]));
   const byHouse = new Map(houses.map((record) => [recordId(record), record]));
@@ -54,6 +56,7 @@ export function auditData(characters, houses, fetchedAt) {
   const parentRoleMismatches = [];
   const linked = new Set();
 
+  // Check the entity in the URL as well as its numeric ID. Different collections can share IDs.
   function check(record, entity, fields, target, targetEntity) {
     for (const field of fields) {
       const values = Array.isArray(record[field]) ? record[field] : [record[field]];

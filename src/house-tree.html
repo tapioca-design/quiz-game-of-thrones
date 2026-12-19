@@ -43,6 +43,7 @@
         </div>
       </div>
     }
+    <!-- Each SVG dot supports focus, hover, and selection. The info card above reflects the active dot. -->
     <div class="tree-viewport" #viewport>
       <svg class="tree-diagram" [class.overlord-diagram]="kind() === 'overlord'" [attr.viewBox]="'0 0 ' + chart.width + ' ' + chart.height"
         role="group" [attr.aria-label]="kind() === 'cadet' ? 'Cadet-branch hierarchy' : 'Overlord hierarchy'">

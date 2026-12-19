@@ -91,19 +91,26 @@ interface NameGroup {
   ids: number[];
 }
 
+// Join records by the numeric ID at the end of their API URLs.
 export const resourceId = (url: string): number => Number(url.match(/\/(\d+)\/?$/)?.[1]) || 0;
 export const characterName = (character: Character): string => character.name || character.aliases.find(Boolean) || 'Unnamed character';
 
+// Keep branch seats available for display while family names remain comparable across branches.
 export function houseLabel(house: House): [string, string] {
   const name = house.name.trim().replace(/^House\s+(?:of\s+)?/i, '').replace(/\s+/g, ' ');
   const split = name.match(/^(.+?) of (.+)$/i);
   return split ? [split[1], split[2]] : [name, ''];
 }
 
+export function houseDisplayName(house: House): string {
+  return houseLabel(house).filter(Boolean).join(' · ');
+}
+
 export function indexById<T extends { url: string }>(items: T[]): Map<number, T> {
   return new Map(items.map((item) => [resourceId(item.url), item]));
 }
 
+// Load the offline snapshot and auxiliary datasets together before building graph and artwork lookups.
 export async function loadCatalog() {
   async function get<T>(file: string): Promise<T> {
     const response = await fetch(`data/${file}.json`);
@@ -126,6 +133,7 @@ export async function loadCatalog() {
     memberships.set(characterId, linked);
   }
 
+  // Either side of the API can record a membership. The sets merge repeated links.
   for (const character of characters) {
     for (const url of character.allegiances) addMembership(resourceId(character.url), resourceId(url));
   }
@@ -140,6 +148,7 @@ export async function loadCatalog() {
     housesById,
     memberships,
     characterRelations: characterRelations(charactersById, audit, supplemental),
+    // Recognition uses every photo. Membership questions use the narrower portraitIds list.
     photoIds: characters.map((character) => resourceId(character.url)).filter((id) => art.portraits[id]?.kind === 'photo'),
     houseFamilyNames: [...new Set(houses.map((house) => houseLabel(house)[0]))].sort((a, b) => b.length - a.length),
     art,
@@ -150,12 +159,12 @@ export async function loadCatalog() {
       .filter((id) => art.portraits[id]?.kind === 'photo' && memberships.has(id)),
     ...buildHouseRelations(housesById, audit),
     ambiguousNames: new Set(audit.duplicateCharacterNames.flatMap((group) => group.ids)),
-    sigilIds: houses.map((house) => resourceId(house.url)).filter((id) => art.sigils[id]),
   };
 }
 
 export type Catalog = Awaited<ReturnType<typeof loadCatalog>>;
 
+// Each house uses its own artwork. Callers can render a neutral shield when the image is unavailable.
 export function houseSigil(catalog: Catalog, id: number, unavailable: ReadonlySet<string>) {
   const art = catalog.art.sigils[id];
   return art && !unavailable.has(art.path) ? art : null;

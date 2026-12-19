@@ -30,6 +30,7 @@ export function buildHouseRelations(houses: Map<number, House>, audit: Audit) {
     }
   }
 
+  // Cadet ancestry is directional in the tree, but the quiz excludes the whole connected family.
   const cadetFamily = new Map<number, Set<number>>();
   for (const root of family.keys()) {
     if (cadetFamily.has(root)) continue;
@@ -40,6 +41,7 @@ export function buildHouseRelations(houses: Map<number, House>, audit: Audit) {
     for (const id of related) cadetFamily.set(id, related);
   }
 
+  // Drop audited cycle edges before recursing through descendants.
   function forest(graph: Map<number, Set<number>>, cycles: Audit['cadetBranchCycles'], reversed = false): HouseNode[] {
     for (const cycle of cycles) {
       for (const { from, to } of cycle) {

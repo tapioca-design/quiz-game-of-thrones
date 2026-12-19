@@ -27,6 +27,7 @@ export class HouseTree {
   protected readonly idOf = resourceId;
 
   protected readonly roots = computed(() => this.catalog().trees[this.kind()]);
+  // Every branch with descendants can be selected as the root of a smaller diagram.
   protected readonly subtrees = computed(() => {
     const branches = new Map<number, HouseNode>();
     function collect(nodes: HouseNode[]) {
@@ -57,6 +58,7 @@ export class HouseTree {
     const dots: Dot[] = [];
     const row = 35;
     const column = 56;
+    // Parent-first order gives each dot a stable keyboard tab position within the selected tree.
     function layout(node: HouseNode, depth: number): Dot {
       const key = dots.length;
       const dot: Dot = { key, house: node.house, depth, y: 26 + row * key, children: [] };
@@ -69,6 +71,7 @@ export class HouseTree {
     const width = Math.max(320, extent + 64);
     const left = (width - extent) / 2;
     const x = (dot: Dot) => left + column * dot.depth;
+    // Draw one vertical connector per parent so siblings share the same trunk.
     const links = dots.flatMap((parent) => {
       if (!parent.children.length) return [];
       const trunk = x(parent) + column / 2;
@@ -87,6 +90,7 @@ export class HouseTree {
     };
   });
 
+  // Pointer and keyboard previews temporarily override the clicked house.
   protected readonly visibleDot = computed(() => {
     const key = this.previewDot() ?? this.selectedDot();
     return this.diagram()?.dots[key] ?? null;

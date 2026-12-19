@@ -7,6 +7,7 @@ export interface CharacterRelation {
   family: boolean;
 }
 
+// Label pairs read from the source character to the target and then in reverse.
 const roleLabels = {
   ally: ['Is allied with', 'Is allied with'],
   advisorOf: ['Advised', 'Was advised by'],
@@ -50,6 +51,7 @@ export function characterRelations(characters: Map<number, Character>, audit: Au
     }
   }
 
+  // Check the merged parent graph before inserting an edge from either data source.
   function containsAncestor(id: number, target: number): boolean {
     const pending = new Set([id]);
     for (const candidate of pending) {
@@ -75,6 +77,7 @@ export function characterRelations(characters: Map<number, Character>, audit: Au
     return `Is ${gendered(character, 'husband', 'wife', 'spouse')} of`;
   }
 
+  // Load API family links first so reviewed supplemental links fill gaps in those records.
   for (const [id, character] of characters) {
     for (const role of ['father', 'mother'] as const) {
       const parent = characters.get(resourceId(character[role]));
@@ -88,6 +91,7 @@ export function characterRelations(characters: Map<number, Character>, audit: Au
     }
   }
 
+  // A supplemental edge needs a known citation and two distinct catalog records.
   for (const { fromId, toId, kind, source } of supplemental.links) {
     const from = characters.get(fromId);
     const to = characters.get(toId);

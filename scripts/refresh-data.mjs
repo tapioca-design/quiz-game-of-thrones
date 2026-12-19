@@ -9,6 +9,7 @@ const api = 'https://anapioficeandfire.com/api';
 const pageSize = 50;
 
 async function loadPage(entity, page) {
+  // Cached API pages make it possible to rebuild the same snapshot and audit offline.
   if (values['pages-dir']) {
     const file = `${values['pages-dir']}/${entity}-${page}.json`;
     return { rows: JSON.parse(await readFile(file, 'utf8')), links: '' };
@@ -32,6 +33,7 @@ async function loadEntity(entity) {
   if (!Array.isArray(first.rows) || !first.rows.length) throw new Error(`Empty ${entity} collection`);
   const all = [...first.rows];
   const last = Number(first.links.match(/<[^>]*[?&]page=(\d+)[^>]*>;\s*rel="last"/i)?.[1]);
+  // Use the API Link header for bounded concurrent batches, or page sequentially until a short page.
   if (last) {
     for (let page = 2; page <= last; page += 6) {
       const batch = await Promise.all(
@@ -61,6 +63,7 @@ async function loadEntity(entity) {
 const [characters, houses] = await Promise.all([loadEntity('characters'), loadEntity('houses')]);
 const audit = auditData(characters, houses, values['fetched-at'] ?? new Date().toISOString().slice(0, 10));
 const outputs = { characters, houses, audit };
+// Stage every output before replacing the bundled files so a failed write leaves the originals available.
 await Promise.all(Object.entries(outputs).map(([name, data]) => writeFile(
   new URL(`../public/data/.${name}.json.tmp`, import.meta.url),
   JSON.stringify(data) + '\n',
